@@ -22,16 +22,8 @@
     "duo": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/Uname_Dejean_Exte6.jpg",
-        "image_2": "shopify://shop_images/Uname_Dejean_Salon3.jpg",
-        "image_size": 80
-      }
-    },
-    "moodboard": {
-      "type": "equipes",
-      "settings": {
-        "title": "",
-        "image": "shopify://shop_images/Uname_Dejean_Exte9.webp",
+        "image_1": "shopify://shop_images/Uname_Dejean_Cuisine6.jpg",
+        "image_2": "shopify://shop_images/Patio_lumineux_aux_coussins_et_cactus.png",
         "image_size": 80
       }
     },
@@ -50,7 +42,7 @@
         "img2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte9.jpg",
+            "image": "shopify://shop_images/Uname_Dejean_Exte10.webp",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -116,17 +108,64 @@
       "type": "project-duo",
       "name": "Duo images",
       "settings": {
-        "image_1": "shopify://shop_images/Uname_Dejean_Cuisine6.webp",
+        "image_1": "shopify://shop_images/Uname_Dejean_Cuisine3.jpg",
         "image_2": "shopify://shop_images/Uname_Dejean_Cuisine1.webp",
         "image_size": 80
       }
     },
-    "equipes_cVWWg4": {
-      "type": "equipes",
-      "name": "Les équipes",
+    "gallery_4W6bY6": {
+      "type": "gallery",
+      "blocks": {
+        "image_HY8j6d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Dejean_Chambre2.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_cJrBUA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Dejean_SDB2.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_4mkVqB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Dejean_Bureau2.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_HY8j6d",
+        "image_cJrBUA",
+        "image_4mkVqB"
+      ],
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Uname_Dejean_Exte5_c4b235b4-836a-4a7e-9d4f-56bbc87cca9d.jpg",
+        "description": "",
+        "desc_size": 20,
+        "desc_width": 480,
+        "desc_align": "left",
+        "padding_top": 64,
+        "padding_bottom": 96,
+        "image_size": 80
+      }
+    },
+    "project_duo_4eMj3P": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/Uname_Dejean_Salon1.jpg",
+        "image_2": "shopify://shop_images/Uname_Dejean_Salon3.jpg",
         "image_size": 80
       }
     }
@@ -134,9 +173,9 @@
   "order": [
     "header",
     "duo",
-    "moodboard",
     "gallery",
     "project_duo_hnJy8M",
-    "equipes_cVWWg4"
+    "gallery_4W6bY6",
+    "project_duo_4eMj3P"
   ]
 }

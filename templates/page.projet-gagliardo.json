@@ -13,7 +13,7 @@
       "type": "project-header",
       "settings": {
         "title": "Gagliardo",
-        "description": "<p>Rénovation complète et aménagement de notre ancien duplex de 100 m², sur les hauteurs du Roucas-Blanc.&nbsp;</p><p>Un projet forcément particulier pour nous, puisque c’est dans cet appartement que nous avons accueilli notre petite fille et commencé à écrire une partie de notre histoire de famille.</p>",
+        "description": "<p>Rénovation complète et aménagement d'un duplex de 100 m², sur les hauteurs du Roucas-Blanc.&nbsp;</p><p>Un projet forcément particulier pour nous, puisque c’est dans cet appartement que nous avons accueilli notre petite fille et commencé à écrire une partie de notre histoire de famille.</p>",
         "desc_size": 20,
         "desc_width": 900,
         "desc_align": "left"
@@ -41,7 +41,7 @@
         "img1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/IMG_9536.jpg",
+            "image": "shopify://shop_images/Tentures_en_lin_ivoire_aux_palmiers.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -59,7 +59,7 @@
         "image_knej4g": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/IMG_9619.jpg",
+            "image": "shopify://shop_images/IMG_9502.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -68,7 +68,7 @@
         "image_NaiKHj": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/mc-unamestudio-g-8.jpg",
+            "image": "shopify://shop_images/mc-unamestudio-g-1_c25e7f7f-4acf-41b3-aaf4-2973b043d368.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -77,7 +77,7 @@
         "img8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/IMG_9578.jpg",
+            "image": "shopify://shop_images/mc-unamestudio-g-5_5cf04757-f42a-4079-b173-64ae4bfa4dfc.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -86,7 +86,7 @@
         "image_JBtVn8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/IMG_9605.jpg",
+            "image": "shopify://shop_images/mc-unamestudio-g-10_db03180a-2d02-4762-a190-360d554a5ec3.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -112,7 +112,92 @@
         "image_size": 80
       }
     },
-    "project_duo_cP6K8d": {
+    "equipes_dqaGdE": {
+      "type": "equipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/IMG_9606.jpg",
+        "image_size": 80
+      }
+    },
+    "gallery_HzxiHP": {
+      "type": "gallery",
+      "blocks": {
+        "image_WcHw97": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9595.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_RTYPRL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9603_9d8a569c-e594-437f-ad46-71a9dec4a465.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_pAq9RA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9605.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_kF4dJe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-14_6aedbb85-b712-423e-8b6a-cfd3a43defe3.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_7wcEDT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-12_d4bcadb3-6ff0-4d90-88a4-e26f198fc06c.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_qKtFXy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-15_78a0c022-aa3b-425c-a7b5-6da7c947b0da.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_WcHw97",
+        "image_RTYPRL",
+        "image_pAq9RA",
+        "image_kF4dJe",
+        "image_7wcEDT",
+        "image_qKtFXy"
+      ],
+      "settings": {
+        "title": "",
+        "description": "",
+        "desc_size": 20,
+        "desc_width": 480,
+        "desc_align": "left",
+        "padding_top": 64,
+        "padding_bottom": 96,
+        "image_size": 80
+      }
+    },
+    "project_duo_U9BrcP": {
       "type": "project-duo",
       "name": "Duo images",
       "settings": {
@@ -127,6 +212,8 @@
     "duo",
     "moodboard",
     "gallery",
-    "project_duo_cP6K8d"
+    "equipes_dqaGdE",
+    "gallery_HzxiHP",
+    "project_duo_U9BrcP"
   ]
 }

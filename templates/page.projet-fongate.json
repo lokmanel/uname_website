@@ -13,7 +13,7 @@
       "type": "project-header",
       "settings": {
         "title": "Fongate",
-        "description": "<p>Rénovation complète d’un appartement situé en plein cœur de Marseille. </p><p>Un projet guidé par la lumière et une écriture épurée, où les lignes contemporaines dialoguent avec la douceur des courbes.</p>",
+        "description": "<p>Rénovation complète d’un appartement de 100 m2 situé en plein cœur de Marseille.&nbsp;</p><p>Un projet guidé par la lumière et une écriture épurée, où les lignes contemporaines dialoguent avec la douceur des courbes.</p>",
         "desc_size": 20,
         "desc_width": 670,
         "desc_align": "left"
@@ -22,16 +22,94 @@
     "duo": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/fong_gvt_42_bd2fa1aa-28c1-451b-9e56-fee97affc0eb.jpg",
+        "image_1": "shopify://shop_images/fong_gvt_175.jpg",
         "image_2": "shopify://shop_images/fong_gvt_91_c05dcb18-fa65-4dc1-9485-edf49f4b9858.jpg",
         "image_size": 80
       }
     },
-    "moodboard": {
-      "type": "equipes",
+    "gallery_8QG9Pj": {
+      "type": "gallery",
+      "blocks": {
+        "image_HnrbhL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_12.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_adyzKY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_69_a6fe53e0-b9a5-47b1-8392-0948d6803bd3.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_xMRm8M": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_173_b635a8b5-4dfe-4efb-9b0b-072232884065.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_hMHjgX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_114_5ddaf329-ff1d-4455-ab1e-bc75d2015cdf.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_8Bebec": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_79_a4278fc8-f5f6-4432-ad6c-3bb41e070451.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_PGaUNe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_155_38836372-89aa-4ed5-aab4-2cf3dda14b91.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_HnrbhL",
+        "image_adyzKY",
+        "image_xMRm8M",
+        "image_hMHjgX",
+        "image_8Bebec",
+        "image_PGaUNe"
+      ],
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/fong_gvt_173_b635a8b5-4dfe-4efb-9b0b-072232884065.jpg",
+        "description": "",
+        "desc_size": 20,
+        "desc_width": 480,
+        "desc_align": "left",
+        "padding_top": 64,
+        "padding_bottom": 96,
+        "image_size": 80
+      }
+    },
+    "project_duo_M7gRPw": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/fong_gvt_258_de84bac6-ebfe-43af-a301-7f1f1796de01.jpg",
+        "image_2": "shopify://shop_images/fong_gvt_268_0ce8d8af-b866-4703-9ea4-6b33b22e0d48.jpg",
         "image_size": 80
       }
     },
@@ -41,7 +119,7 @@
         "img1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fong_gvt_12.jpg",
+            "image": "shopify://shop_images/fong_gvt_123__1_1929bbf0-2b74-4f8d-9726-8910209309a9.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -50,7 +128,7 @@
         "img4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fong_gvt_69_a6fe53e0-b9a5-47b1-8392-0948d6803bd3.jpg",
+            "image": "shopify://shop_images/fong_gvt_231_c7b74e54-31eb-45f6-bac7-1d2a02f3516e.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -59,7 +137,7 @@
         "img5": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fong_gvt_173_b635a8b5-4dfe-4efb-9b0b-072232884065.jpg",
+            "image": "shopify://shop_images/fong_gvt_90_5a386c5a-d4da-45f5-953b-543cf07a3741.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -68,7 +146,7 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fong_gvt_114_5ddaf329-ff1d-4455-ab1e-bc75d2015cdf.jpg",
+            "image": "shopify://shop_images/fong_gvt_281.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -77,7 +155,7 @@
         "img7": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fong_gvt_79_a4278fc8-f5f6-4432-ad6c-3bb41e070451.jpg",
+            "image": "shopify://shop_images/fong_gvt_295_f8ca230e-14ac-459e-b9ab-bd13fd87d1a2.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -86,7 +164,7 @@
         "img8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fong_gvt_155_38836372-89aa-4ed5-aab4-2cf3dda14b91.jpg",
+            "image": "shopify://shop_images/fong_gvt_252_299fbf9a-82d4-4130-99e6-aa2397876662.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -202,21 +280,12 @@
         "image_size": 80
       }
     },
-    "project_duo_7BMNHh": {
-      "type": "project-duo",
-      "name": "Duo images",
-      "settings": {
-        "image_1": "shopify://shop_images/fong_gvt_281_056c792f-b39f-43fd-9870-d6e974d4ee8e.jpg",
-        "image_2": "shopify://shop_images/fong_gvt_295_f8ca230e-14ac-459e-b9ab-bd13fd87d1a2.jpg",
-        "image_size": 80
-      }
-    },
     "equipes_h68w4x": {
       "type": "equipes",
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/fong_gvt_236_debd838f-2170-4e92-b043-3139189ed97f.jpg",
+        "image": "shopify://shop_images/fong_gvt_227.jpg",
         "image_size": 80
       }
     }
@@ -224,10 +293,10 @@
   "order": [
     "header",
     "duo",
-    "moodboard",
+    "gallery_8QG9Pj",
+    "project_duo_M7gRPw",
     "gallery",
     "gallery_2",
-    "project_duo_7BMNHh",
     "equipes_h68w4x"
   ]
 }

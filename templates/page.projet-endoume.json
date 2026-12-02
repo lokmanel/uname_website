@@ -42,7 +42,7 @@
         "img2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Endoume_Cuisine2_850ae08f-5364-4e48-b743-eb4a0d0ef81a.jpg",
+            "image": "shopify://shop_images/Uname_Endoume_Sejour8.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -69,7 +69,16 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Endoume_Sejour8.jpg",
+            "image": "shopify://shop_images/Uname_Endoume_Details4.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_YkGJwF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Endoume_Sejour6.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -78,7 +87,25 @@
         "img7": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Endoume_Sejour6.jpg",
+            "image": "shopify://shop_images/Uname_Endoume_ChambreParentale2.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_CzNWDf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Endoume_SDB1.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_AGLFeK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Endoume_ChambreEnfant2.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -91,7 +118,10 @@
         "img3",
         "img5",
         "img6",
-        "img7"
+        "image_YkGJwF",
+        "img7",
+        "image_CzNWDf",
+        "image_AGLFeK"
       ],
       "settings": {
         "title": "",
@@ -109,7 +139,7 @@
       "name": "Duo images",
       "settings": {
         "image_1": "shopify://shop_images/Uname_Endoume_Sejour7.jpg",
-        "image_2": "shopify://shop_images/Uname_Endoume_Sejour3.jpg",
+        "image_2": "shopify://shop_images/INTERIEUR-EXTERIEUR_d944af72-2dc5-4f5d-829f-2b55382b3005.jpg",
         "image_size": 80
       }
     },
@@ -128,7 +158,7 @@
         "img3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/BASSIN-01.jpg",
+            "image": "shopify://shop_images/Bassin_beige_aux_ombres_diagonales.png",
             "alt": "",
             "link": "",
             "project_name": ""

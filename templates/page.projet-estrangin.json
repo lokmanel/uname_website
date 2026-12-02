@@ -51,7 +51,7 @@
         "img3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/UNAME_Rostand_Sejour7_e95855e3-71e3-4d52-9a4c-6920a39492d9.jpg",
+            "image": "shopify://shop_images/Etageres_en_bois_vases_et_lampe.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -60,7 +60,7 @@
         "img4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/UNAME_Rostand_Sejour3_736908fe-bcda-4715-a427-ed8f68702221.jpg",
+            "image": "shopify://shop_images/Bas-relief_terracotta_agrandi_dans_l_alcove.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -117,8 +117,8 @@
       "type": "project-duo",
       "name": "Duo images",
       "settings": {
-        "image_1": "shopify://shop_images/UNAME_Rostand_Chambre_Sdb2_eb9afd98-14bf-4ad2-a244-b1391cf5c17a.jpg",
-        "image_2": "shopify://shop_images/UNAME_Rostand_Chambre_Sdb5_25224ed0-1b66-4030-9c23-b1f0fcd2e9ed.jpg",
+        "image_1": "shopify://shop_images/Salle_de_bains_ocre_miroirs_jumeaux.png",
+        "image_2": "shopify://shop_images/Lit_en_lin_ivoire_elegance_decontractee.png",
         "image_size": 80
       }
     }
