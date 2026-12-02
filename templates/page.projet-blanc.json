@@ -22,7 +22,7 @@
     "duo": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/Capture_d_ecran_2026-11-11_a_09.46.18.png",
+        "image_1": "shopify://shop_images/Firefly.png",
         "image_2": "shopify://shop_images/ROUCAS-27.jpg",
         "image_size": 80
       }
@@ -41,7 +41,7 @@
         "img1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-27.jpg",
+            "image": "shopify://shop_images/Firefly_seed241604_e739dacc-f17b-472a-bc8b-a29e20ef8bb5.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -59,7 +59,7 @@
         "img3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-26.jpg",
+            "image": "shopify://shop_images/Chloe-cuisine.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -68,7 +68,7 @@
         "img4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Chloe-sejour.png",
+            "image": "shopify://shop_images/Firefly_Gemini_Flash_je_veux_que_tu_t_inspirer_d_une_photo_pour_que_tu_copie_la_retouche_afin_qu_elle_soit_529078_d64f6b7b-e26e-4db5-b0df-02a4327b9cea.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -77,7 +77,7 @@
         "img5": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-16.jpg",
+            "image": "shopify://shop_images/Chloe-sejour.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -86,7 +86,7 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-24.jpg",
+            "image": "shopify://shop_images/ROUCAS-29.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -115,8 +115,8 @@
     "duo_2": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/Chloe-escalier.png",
-        "image_2": "shopify://shop_images/Chloe-escalier_1.png",
+        "image_1": "shopify://shop_images/Escalier_en_pierre_beige_rendu_naturel_afc845a7-72cb-40a2-be48-353143ea50e8.png",
+        "image_2": "shopify://shop_images/Firefly_Ameliorer_uniquement_la_lumiere_et_la_colorimetrie_de_cette_photographie_en_conserva_399496.png",
         "image_size": 80
       }
     },
@@ -153,7 +153,7 @@
         "image_jGP3hd": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-08.jpg",
+            "image": "shopify://shop_images/Chloe-douche.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -171,7 +171,7 @@
         "image_NP9pyH": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-14.jpg",
+            "image": "shopify://shop_images/Chloe-douche-2.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -180,7 +180,7 @@
         "image_UiG4WK": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-13.jpg",
+            "image": "shopify://shop_images/Banquette_rose_et_coussins_olive.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -232,7 +232,7 @@
       "type": "project-duo",
       "name": "Duo images",
       "settings": {
-        "image_1": "shopify://shop_images/ROUCAS-17.jpg",
+        "image_1": "shopify://shop_images/Chambre_cuivree_tete_de_lit_sculptee.png",
         "image_2": "shopify://shop_images/ROUCAS-45.jpg",
         "image_size": 80
       }
@@ -252,7 +252,7 @@
         "image_jhdQKg": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ROUCAS-41.jpg",
+            "image": "shopify://shop_images/ROUCAS-42.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
