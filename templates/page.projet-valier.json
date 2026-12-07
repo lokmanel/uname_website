@@ -22,17 +22,8 @@
     "duo": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/VALIER_1.webp",
+        "image_1": "shopify://shop_images/VALIER_4.webp",
         "image_2": "shopify://shop_images/FOCUS_VALIER_5.webp",
-        "image_size": 80
-      }
-    },
-    "equipes_9ppG7q": {
-      "type": "equipes",
-      "name": "Les équipes",
-      "settings": {
-        "title": "",
-        "image": "shopify://shop_images/VALIER_12.webp",
         "image_size": 80
       }
     },
@@ -60,7 +51,7 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/VALIER_1.webp",
+            "image": "shopify://shop_images/VALIER_5.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -87,7 +78,34 @@
         "img8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/FOCUS_VALIER_4.webp",
+            "image": "shopify://shop_images/FOCUS_VALIER_1.webp",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_DD4amQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ARRONDI_VALIER_1.webp",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_mbmg8w": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/VALIER_7.webp",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_WGKLH4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/FOCUS_VALIER_11.webp",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -100,7 +118,10 @@
         "img6",
         "image_WfyQ4z",
         "img7",
-        "img8"
+        "img8",
+        "image_DD4amQ",
+        "image_mbmg8w",
+        "image_WGKLH4"
       ],
       "settings": {
         "title": "",
@@ -117,16 +138,15 @@
       "type": "project-duo",
       "name": "Duo images",
       "settings": {
-        "image_1": "shopify://shop_images/OMBRE_VALIER_1.webp",
-        "image_2": "shopify://shop_images/ARRONDI_VALIER_1.webp",
-        "image_size": 100
+        "image_1": "shopify://shop_images/FOCUS_VALIER_8.webp",
+        "image_2": "shopify://shop_images/OMBRE_VALIER_1.webp",
+        "image_size": 80
       }
     }
   },
   "order": [
     "header",
     "duo",
-    "equipes_9ppG7q",
     "gallery",
     "project_duo_4kUFqT"
   ]
