@@ -25,8 +25,24 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/16.jpg",
-        "image_size": 100
+        "image": "shopify://shop_images/Plans_d_amenagement_avant_et_apres.png",
+        "image_size": 80
+      }
+    },
+    "equipes_ByKcEz": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Plans_d_amenagement_avant_et_apres.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_6j8hqQ": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_size": 80
       }
     },
     "equipes_zDG68x": {
@@ -35,7 +51,7 @@
       "settings": {
         "title": "Mooboard",
         "image": "shopify://shop_images/PLANS_ET_MOODBOARDS_-_SITE-4.jpg",
-        "image_size": 100
+        "image_size": 80
       }
     },
     "gallery_EpnWVR": {
@@ -120,6 +136,8 @@
   "order": [
     "project_header_8rCJpi",
     "equipes_WY7Cg8",
+    "equipes_ByKcEz",
+    "project_duo_6j8hqQ",
     "equipes_zDG68x",
     "gallery_EpnWVR"
   ]
