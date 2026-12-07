@@ -29,97 +29,26 @@
         "image_size": 80
       }
     },
-    "equipes_ByKcEz": {
-      "type": "equipes",
-      "name": "Les équipes",
-      "settings": {
-        "title": "",
-        "image": "shopify://shop_images/Plans_d_amenagement_avant_et_apres.png",
-        "image_size": 80
-      }
-    },
-    "project_duo_6j8hqQ": {
-      "type": "project-duo",
-      "name": "Duo images",
-      "settings": {
-        "image_size": 80
-      }
-    },
     "equipes_zDG68x": {
       "type": "equipes",
       "name": "Les équipes",
       "settings": {
         "title": "Mooboard",
-        "image": "shopify://shop_images/PLANS_ET_MOODBOARDS_-_SITE-4.jpg",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_23.47.31.png",
+        "image_size": 80
+      }
+    },
+    "equipes_zjiTwJ": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_23.46.25.png",
         "image_size": 80
       }
     },
     "gallery_EpnWVR": {
       "type": "gallery",
-      "blocks": {
-        "image_Y6Xm8k": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/LIBERATION_RDV_5-2.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_KHEnFF": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/LIBERATION_RDV_5.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_rQw8Ki": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/LIBERATION_RDV_5-4.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_knpKdA": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/LIBERATION_RDV_5.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_e9WYHH": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/LIBERATION_RDV_5-3.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_JhjzUA": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/LIBERATION_RDV_5-4.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_Y6Xm8k",
-        "image_KHEnFF",
-        "image_rQw8Ki",
-        "image_knpKdA",
-        "image_e9WYHH",
-        "image_JhjzUA"
-      ],
       "name": "Galerie",
       "settings": {
         "title": "Approche 3D",
@@ -131,14 +60,63 @@
         "padding_bottom": 96,
         "image_size": 80
       }
+    },
+    "equipes_gAJXkd": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/LIBERATION_RDV_5-2.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_BiwMHi": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/LIBERATION_RDV_5-2.jpg",
+        "image_2": "shopify://shop_images/LIBERATION_RDV_5-3.webp",
+        "image_size": 80
+      }
+    },
+    "equipes_hEdcMV": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/LIBERATION_RDV_5.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_npY6rk": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/LIBERATION_RDV_4.png",
+        "image_2": "shopify://shop_images/LIBERATION_RDV_5.jpg",
+        "image_size": 80
+      }
+    },
+    "equipes_i7bmwm": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/LIBERATION_RDV_5.png",
+        "image_size": 80
+      }
     }
   },
   "order": [
     "project_header_8rCJpi",
     "equipes_WY7Cg8",
-    "equipes_ByKcEz",
-    "project_duo_6j8hqQ",
     "equipes_zDG68x",
-    "gallery_EpnWVR"
+    "equipes_zjiTwJ",
+    "gallery_EpnWVR",
+    "equipes_gAJXkd",
+    "project_duo_BiwMHi",
+    "equipes_hEdcMV",
+    "project_duo_npY6rk",
+    "equipes_i7bmwm"
   ]
 }
