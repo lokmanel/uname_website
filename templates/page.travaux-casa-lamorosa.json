@@ -34,8 +34,17 @@
       "name": "Les équipes",
       "settings": {
         "title": "Moodboard",
-        "image": "shopify://shop_images/PLANS_ET_MOODBOARDS_-_SITE-3.jpg",
-        "image_size": 100
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.13.03.png",
+        "image_size": 80
+      }
+    },
+    "equipes_gUPMgY": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.14.34.png",
+        "image_size": 80
       }
     },
     "gallery": {
@@ -65,7 +74,7 @@
       "name": "Duo images",
       "settings": {
         "image_1": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09.png",
-        "image_2": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-2.png",
+        "image_2": "shopify://shop_images/CASA_L_AMOROSSA_RDV5.png",
         "image_size": 80
       }
     },
@@ -110,6 +119,7 @@
     "project_header_BTaLUV",
     "equipes_XrjAEp",
     "equipes_Wapthx",
+    "equipes_gUPMgY",
     "gallery",
     "equipes_986Jd9",
     "project_duo_EmHmHe",
