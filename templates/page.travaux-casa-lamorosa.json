@@ -25,15 +25,8 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/UNAME_Amorossa_Avant_Apres.png",
+        "image": "shopify://shop_images/Deux_plans_Amorossa_sur_fond_blanc.png",
         "image_size": 80
-      }
-    },
-    "project_duo_YfjqrD": {
-      "type": "project-duo",
-      "name": "Duo images",
-      "settings": {
-        "image_size": 100
       }
     },
     "equipes_Wapthx": {
@@ -47,100 +40,6 @@
     },
     "gallery": {
       "type": "gallery",
-      "blocks": {
-        "img1": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img2": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09-2.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img3": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img4": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-7.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img5": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-6.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img6": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-2.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img7": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-3.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img8": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-9.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_R7bGH6": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-8.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        }
-      },
-      "block_order": [
-        "img1",
-        "img2",
-        "img3",
-        "img4",
-        "img5",
-        "img6",
-        "img7",
-        "img8",
-        "image_R7bGH6"
-      ],
       "settings": {
         "title": "Approche 3D",
         "description": "<p>L’aménagement a été subtilement repensé pour fluidifier les espaces et les adapter au mode de vie de la cliente. Jeux de contrastes, lignes épurées et partis pris expressifs rythment l’intérieur avec équilibre.&nbsp;</p>",
@@ -157,7 +56,52 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09-3.jpg",
+        "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_EmHmHe": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09.png",
+        "image_2": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-2.png",
+        "image_size": 80
+      }
+    },
+    "equipes_cfyRWL": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/CASA_L_AMOROSSA_RDV6bis-2.webp",
+        "image_size": 80
+      }
+    },
+    "project_duo_Pbb7Fe": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-9.png",
+        "image_2": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-8.png",
+        "image_size": 80
+      }
+    },
+    "equipes_R8RFMQ": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/WhatsApp_Image_2026-12-07_at_14.57.48.jpg",
+        "image_size": 80
+      }
+    },
+    "project_duo_mW6ybH": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09-3.jpg",
+        "image_2": "shopify://shop_images/WhatsApp_Image_2026-12-07_at_15.40.18.jpg",
         "image_size": 80
       }
     }
@@ -165,9 +109,13 @@
   "order": [
     "project_header_BTaLUV",
     "equipes_XrjAEp",
-    "project_duo_YfjqrD",
     "equipes_Wapthx",
     "gallery",
-    "equipes_986Jd9"
+    "equipes_986Jd9",
+    "project_duo_EmHmHe",
+    "equipes_cfyRWL",
+    "project_duo_Pbb7Fe",
+    "equipes_R8RFMQ",
+    "project_duo_mW6ybH"
   ]
 }
