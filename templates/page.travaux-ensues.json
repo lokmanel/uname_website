@@ -34,8 +34,17 @@
       "name": "Les équipes",
       "settings": {
         "title": "Moodboard",
-        "image": "shopify://shop_images/Design_sans_titre_3.webp",
-        "image_size": 100
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.45.22.png",
+        "image_size": 80
+      }
+    },
+    "equipes_BNX3EB": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.53.56.png",
+        "image_size": 80
       }
     },
     "gallery": {
@@ -115,13 +124,58 @@
         "image_size": 80
       }
     },
-    "equipes_3QicrF": {
+    "equipes_rQpNVV": {
       "type": "equipes",
       "name": "Les équipes",
       "settings": {
-        "title": "Plan éclairage",
-        "image": "shopify://shop_images/20.jpg",
-        "image_size": 100
+        "title": "",
+        "image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
+        "image_size": 80
+      }
+    },
+    "project_duo_YCPMHx": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/Interieur_aux_poutres_ocre_et_terre_cuite.png",
+        "image_2": "shopify://shop_images/Chambre_chaleureuse_lin_naturel_et_cannage.png",
+        "image_size": 80
+      }
+    },
+    "equipes_9AYcNj": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Salon_ivoire_ecran_en_terre_cuite.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_J99czN": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/Texture_naturelle_du_carrelage_vert.png",
+        "image_2": "shopify://shop_images/ENSUES_RDV_4_3D-2.png",
+        "image_size": 80
+      }
+    },
+    "equipes_xiDYzV": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Chambre_chaleureuse_lin_naturel_et_cannage.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_fpPx9M": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/Chambre_paisible_aux_accents_terracotta.png",
+        "image_2": "shopify://shop_images/ENSUES_RDV_4_3D-7.png",
+        "image_size": 80
       }
     }
   },
@@ -129,7 +183,13 @@
     "project_header_3c89hg",
     "equipes_jWnABR",
     "equipes_fBQjX9",
+    "equipes_BNX3EB",
     "gallery",
-    "equipes_3QicrF"
+    "equipes_rQpNVV",
+    "project_duo_YCPMHx",
+    "equipes_9AYcNj",
+    "project_duo_J99czN",
+    "equipes_xiDYzV",
+    "project_duo_fpPx9M"
   ]
 }
