@@ -13,9 +13,9 @@
       "type": "project-header",
       "settings": {
         "title": "Blanc",
-        "description": "<p>Au pied de Notre-Dame de la Garde, une maison ancienne de 160 m² entièrement repensée et surélevée pour ouvrir de nouvelles perspectives sur Marseille, la Méditerranée et les îles.</p><p>Le projet s’articule autour d’une organisation inversée : les espaces nuit, intimistes et enveloppants, prennent place au niveau inférieur, tandis que les pièces de vie se déploient à l’étage, dans le prolongement d’une terrasse panoramique.</p><p>Un escalier sculptural en béton relie ces deux univers, entre l’esprit d’un cocon et celui d’une cabane perchée au-dessus de la ville.</p><p>Un lieu de vie pensé comme un refuge, à la fois ouvert sur Marseille et à l’abri de son effervescence.</p>",
-        "desc_size": 20,
-        "desc_width": 900,
+        "description": "<p>Au pied de Notre-Dame de la Garde, une maison ancienne de 160 m² entièrement repensée et surélevée pour ouvrir de nouvelles perspectives sur Marseille, la Méditerranée et les îles.</p><p>Le projet s’articule autour d’une organisation inversée : les espaces nuit, intimistes et enveloppants, prennent place au niveau inférieur, tandis que les pièces de vie se déploient à l’étage, dans le prolongement d’une terrasse panoramique.&nbsp;</p><p>Un escalier sculptural en béton relie ces deux univers, entre l’esprit d’un cocon et celui d’une cabane perchée au-dessus de la ville. Un lieu de vie pensé comme un refuge, à la fois ouvert sur Marseille et à l’abri de son effervescence.</p>",
+        "desc_size": 18,
+        "desc_width": 770,
         "desc_align": "left"
       }
     },

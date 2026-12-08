@@ -11,11 +11,14 @@
   "sections": {
     "header": {
       "type": "project-header",
+      "custom_css": [
+        "div:has(> h1 + *),div:has(> h2 + *),div:has(> div:first-child h1):has(> div:nth-child(2) p) {display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 20px; width: 80%; margin: 0 auto;}"
+      ],
       "settings": {
         "title": "Bompard",
-        "description": "<p>Création d’un duplex inversé dans un esprit de maison de ville, prolongé par une cour attenante. Un projet pensé pour placer les espaces de vie au plus près de l’extérieur et créer une continuité naturelle avec le jardin.</p>",
-        "desc_size": 20,
-        "desc_width": 790,
+        "description": "<p>Au cœur du quartier de Bompard, une maison de ville à la typologie étroite et tout en longueur, prolongée par un extérieur et une terrasse offrant une vue privilégiée sur Notre-Dame de la Garde.</p><p>L’enjeu du projet résidait dans l’optimisation des volumes et la fluidité des circulations. De l’entrée à la cuisine, en passant par le salon, un aménagement entièrement sur mesure vient structurer les espaces dans une même continuité architecturale.</p><p>Le bois, la terre cuite et les céramiques émaillées composent une palette de matières aux accents méditerranéens, renforçant le lien entre intérieur et extérieur.</p>",
+        "desc_size": 18,
+        "desc_width": 900,
         "desc_align": "left"
       }
     },
@@ -83,6 +86,33 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "image_m7DnHU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TEXTURE-02.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_TpVibA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TEXTURE-01.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_VCfpKk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BONNE-MERE.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
         }
       },
       "block_order": [
@@ -91,7 +121,10 @@
         "image_aAJwCA",
         "img8",
         "image_bRN3e6",
-        "image_XJg4TM"
+        "image_XJg4TM",
+        "image_m7DnHU",
+        "image_TpVibA",
+        "image_VCfpKk"
       ],
       "settings": {
         "title": "",

@@ -13,8 +13,8 @@
       "type": "project-header",
       "settings": {
         "title": "Endoume",
-        "description": "<p>Réunion de deux appartements pour créer un duplex inversé de 100 m² au cœur d’Endoume. Le projet mêle béton, courbes et éléments sur mesure pour créer un lieu pensé pour la vie de famille. À l’extérieur, un bassin et une cuisine d’été prolongent naturellement les espaces de vie.</p>",
-        "desc_size": 20,
+        "description": "<p>Au cœur du quartier d’Endoume, la réunion de deux appartements au sein d’un immeuble ancien a donné naissance à un duplex de 100 m², pensé pour la vie de famille.</p><p>Initialement sombre et peu adapté à l’habitation, le rez-de-chaussée a été entièrement décloisonné et restructuré pour accueillir des espaces de vie généreux et conviviaux, en lien direct avec une cour intimiste où prennent place un bassin et une cuisine d’été. À l’étage, trois chambres composent les espaces nuit.</p><p>Le béton brut, la douceur des courbes, les surfaces carrelées et les jeux de transparence dialoguent avec des influences rétro, empruntées aux intérieurs marseillais d’autrefois.</p>",
+        "desc_size": 18,
         "desc_width": 530,
         "desc_align": "left"
       }
