@@ -11,6 +11,10 @@
   "sections": {
     "project_header_6zYbzA": {
       "type": "project-header",
+      "custom_css": [
+        ".section-project-header__inner {flex-direction: column !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; margin: 0 !important; gap: 20px !important;}",
+        ".section-project-header__desc {max-width: 100% !important; width: 100% !important;}"
+      ],
       "name": "En-tête projet",
       "settings": {
         "title": "Castellet",
@@ -25,7 +29,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Plan_apres___details_interieurs_accentues.png",
+        "image": "shopify://shop_images/Plans_architecturaux_avant-apres_en_traits_fins-3.png",
         "image_size": 80
       }
     },
@@ -33,107 +37,22 @@
       "type": "equipes",
       "name": "Les équipes",
       "settings": {
-        "title": "Moodboard extérieur",
-        "image": "shopify://shop_images/10.jpg",
+        "title": "Moodboard",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.16.00.png",
         "image_size": 100
+      }
+    },
+    "equipes_bRHHCP": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.29.09.png",
+        "image_size": 80
       }
     },
     "gallery_NqkTeV": {
       "type": "gallery",
-      "blocks": {
-        "image_PcTbcx": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_-2.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_rDQTQn": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_-3.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_KPBjrC": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_-4.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_BqhKrJ": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_-3_6caf36f6-9e39-44c4-9ef9-b63f806a4838.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_tEzBhb": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_i7wY8m": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_-2_77c213e2-006e-41f6-b0de-baa38e77ecbc.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_gki9Um": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_5_-_APD-2.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_JdrPHd": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_5_-_APD.webp",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_WAptVr": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_-5.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_PcTbcx",
-        "image_rDQTQn",
-        "image_KPBjrC",
-        "image_BqhKrJ",
-        "image_tEzBhb",
-        "image_i7wY8m",
-        "image_gki9Um",
-        "image_JdrPHd",
-        "image_WAptVr"
-      ],
       "name": "Galerie",
       "settings": {
         "title": "Approche 3D",
@@ -145,12 +64,31 @@
         "padding_bottom": 64,
         "image_size": 80
       }
+    },
+    "equipes_8FFYRf": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.29.09.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_fzyzFj": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_size": 80
+      }
     }
   },
   "order": [
     "project_header_6zYbzA",
     "equipes_KBYVaX",
     "equipes_MekEh7",
-    "gallery_NqkTeV"
+    "equipes_bRHHCP",
+    "gallery_NqkTeV",
+    "equipes_8FFYRf",
+    "project_duo_fzyzFj"
   ]
 }

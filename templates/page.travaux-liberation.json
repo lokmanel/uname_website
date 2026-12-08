@@ -11,10 +11,14 @@
   "sections": {
     "project_header_8rCJpi": {
       "type": "project-header",
+      "custom_css": [
+        ".section-project-header__inner {flex-direction: column !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; margin: 0 !important; gap: 20px !important;}",
+        ".section-project-header__desc {max-width: 100% !important; width: 100% !important;}"
+      ],
       "name": "En-tête projet",
       "settings": {
         "title": "Libération",
-        "description": "<p>Rénovation intégrale d’un appartement marseillais de 85 m². Un projet pensé pour magnifier son charme existant, entre inspirations vintage, confort contemporain et ouverture sur l’extérieur.</p>",
+        "description": "<p>Au cœur de Marseille, cet appartement invite à repenser notre manière d’habiter. À contre-courant d’une recherche systématique d’optimisation de l’espace, le projet privilégie la générosité des volumes, l’ouverture des pièces et l’ampleur des circulations.</p><p>La conservation des tomettes d’origine constitue le point de départ d’un dialogue entre matières anciennes et contemporaines. Marbre, inox, bois d’okoumé, béton ciré et mosaïque se rencontrent dans une palette de teintes chaleureuses, signature de l’agence.</p><p>Un équilibre entre caractère marseillais et liberté créative, pour un intérieur à la fois intemporel et singulier.</p>",
         "desc_size": 20,
         "desc_width": 510,
         "desc_align": "left"
@@ -25,7 +29,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Plans_d_amenagement_avant_et_apres.png",
+        "image": "shopify://shop_images/Plans_architecturaux_avant-apres_elegants.png",
         "image_size": 80
       }
     },
@@ -34,7 +38,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "Mooboard",
-        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_23.47.31.png",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.08.07.png",
         "image_size": 80
       }
     },
@@ -43,7 +47,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_23.46.25.png",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.09.14.png",
         "image_size": 80
       }
     },

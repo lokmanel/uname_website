@@ -11,10 +11,14 @@
   "sections": {
     "project_header_MaVCPG": {
       "type": "project-header",
+      "custom_css": [
+        ".section-project-header__inner {flex-direction: column !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; margin: 0 !important; gap: 20px !important;}",
+        ".section-project-header__desc {max-width: 100% !important; width: 100% !important;}"
+      ],
       "name": "En-tête projet",
       "settings": {
         "title": "Estienne",
-        "description": "<p>Rénovation intégrale d’un appartement marseillais de 92 m². Un projet pensé pour révéler le charme de l’ancien tout en lui apportant une identité contemporaine, graphique et affirmée.</p>",
+        "description": "<p>Rénovation complète et restructuration d’un appartement marseillais de 90 m².</p><p>Le projet prend racine dans l’identité du lieu, avec la volonté de préserver l’ensemble des tomettes anciennes, témoins du caractère marseillais de l’appartement.</p><p>Autour de cet héritage, une palette de matières affirmée se déploie : enduits à la chaux, carrelage vert, inox, revêtements rayés et luminaires contemporains. Les détails de finition, notamment les jeux de listels, viennent rythmer et souligner les lignes de l’architecture intérieure.</p><p>La richesse des matières, des textures et des motifs compose un univers singulier et conceptuel, dans lequel les codes traditionnels marseillais dialoguent avec une écriture résolument contemporaine.</p>",
         "desc_size": 20,
         "desc_width": 510,
         "desc_align": "left"
@@ -25,7 +29,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Plans_architecturaux_avant_et_apres-2.png",
+        "image": "shopify://shop_images/Plans_architecturaux_avant-apres_murs_blancs-5.png",
         "image_size": 80
       }
     },
