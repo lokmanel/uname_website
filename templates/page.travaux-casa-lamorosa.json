@@ -11,12 +11,16 @@
   "sections": {
     "project_header_BTaLUV": {
       "type": "project-header",
+      "custom_css": [
+        ".section-project-header__inner {display: flex !important; flex-direction: column !important; align-items: flex-start !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; padding-left: 4vw !important; padding-right: 4vw !important; box-sizing: border-box !important; gap: 20px !important;}",
+        ".section-project-header__desc {width: 100% !important; max-width: 100% !important; font-size: 16px !important;}"
+      ],
       "name": "En-tête projet",
       "settings": {
         "title": "Amorossa",
-        "description": "<p>Rénovation partielle d’un appartement marseillais avec son extérieur, pensé à partir du charme et des éléments de l’existant. Un projet qui révèle les volumes et la lumière du lieu à travers une écriture plus forte et affirmée.</p>",
+        "description": "<p>Au cœur de Marseille, un appartement en rez-de-jardin dont le charme originel mêle élégance haussmannienne et caractère marseillais. Les parquets anciens et le jardin aux influences italiennes, à la beauté légèrement désuète, constituent le point de départ du projet.</p><p>La rénovation s’oriente vers un univers expressif aux influences maximalistes, où couleurs affirmées, motifs graphiques et jeux de formes viennent dialoguer avec l’existant.</p><p>L’intervention se développe dans sa globalité, de l’appartement au jardin, jusqu’aux cabanons qui en occupent le fond, dans une recherche de cohérence entre intérieur et extérieur. Un projet qui cultive le charme de l’ancien tout en y insufflant une identité audacieuse, joyeuse et résolument personnelle.</p>",
         "desc_size": 20,
-        "desc_width": 570,
+        "desc_width": 900,
         "desc_align": "left"
       }
     },
@@ -25,7 +29,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Deux_plans_Amorossa_sur_fond_blanc.png",
+        "image": "shopify://shop_images/Plans_architecturaux_avant-apres_murs_blancs-1.png",
         "image_size": 80
       }
     },
@@ -34,7 +38,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "Moodboard",
-        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.13.03.png",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_21.29.32.png",
         "image_size": 80
       }
     },
@@ -43,7 +47,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.14.34.png",
+        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_21.30.57.png",
         "image_size": 80
       }
     },

@@ -11,10 +11,14 @@
   "sections": {
     "project_header_3c89hg": {
       "type": "project-header",
+      "custom_css": [
+        ".section-project-header__inner {display: flex !important; flex-direction: column !important; align-items: flex-start !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; padding-left: 4vw !important; padding-right: 4vw !important; box-sizing: border-box !important; gap: 20px !important;}",
+        ".section-project-header__desc {width: 100% !important; max-width: 100% !important; font-size: 16px !important;}"
+      ],
       "name": "En-tête projet",
       "settings": {
         "title": "Ensues",
-        "description": "<p>Conception de la rénovation d’un bas de villa de 100 m² et de sa terrasse, à Ensuès-la-Redonne. Un projet pensé pour révéler la lumière du lieu, ouvrir les espaces et renforcer leur lien avec le jardin.</p>",
+        "description": "<p>Rénovation complète et restructuration d’un bas de villa de 100 m² à Ensuès-la-Redonne, de son jardin et de sa piscine existante.</p><p>L’enjeu était de s’affranchir des codes de cette maison provençale pour lui insuffler une nouvelle identité, adaptée au quotidien et aux usages d’une vie de famille.</p><p>L’architecture intérieure a été entièrement repensée afin de fluidifier les circulations, d’ouvrir les espaces et de renforcer le dialogue entre intérieur et extérieur.</p><p>Une palette de teintes terreuses et de matières aux accents méditerranéens vient rencontrer des touches de couleurs plus pop, dessinant un univers chaleureux, singulier et vivant.</p>",
         "desc_size": 20,
         "desc_width": 600,
         "desc_align": "left"
@@ -25,7 +29,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/UNAME_Ensues_Comparatif_Shopify.png",
+        "image": "shopify://shop_images/Plans_avant-apres_murs_blancs_au_trait_fin-4.png",
         "image_size": 80
       }
     },
