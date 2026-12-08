@@ -12,18 +12,18 @@
     "header": {
       "type": "project-header",
       "settings": {
-        "title": "Dejean",
-        "description": "<p>Projet Dejean<br/>Rénovation complète & aménagement – Marseille 06<br/>Un appartement de 80 m² repensé autour du dialogue des matières : pierre d’Égypte, bois chaleureux et une crédence conçue comme un tableau en collaboration avec La Dame Céramique, qui capte la lumière au fil de la journée.<br/>Courbes et transparences structurent les espaces, jusqu’à la cour intérieure où une banquette intégrée au bassin prolonge l’esprit du lieu.<br/>Un équilibre subtil entre modernité et inspiration méditerranéenne.</p>",
+        "title": "MILA",
+        "description": "<p>Rénovation complète & restructuration – 60 m²</p><p>Au cœur d’un immeuble des années 70, cet appartement a été entièrement repensé pour y insuffler l’esprit des intérieurs méditerranéens.</p><p>Le dialogue des matières naturelles constitue le fil conducteur du projet : la douceur des enduits à la chaux, les nuances de la terre cuite brute et les lignes organiques de l’architecture intérieure.</p><p>Pensée comme un élément architectural à part entière, la bibliothèque sur mesure intègre des claustras en terre cuite qui rythment et structurent l’espace.</p>",
         "desc_size": 20,
-        "desc_width": 680,
+        "desc_width": 760,
         "desc_align": "left"
       }
     },
     "duo": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/Uname_Dejean_Exte6.jpg",
-        "image_2": "shopify://shop_images/Uname_Dejean_Salon3.jpg",
+        "image_1": "shopify://shop_images/IMG_0508.jpg",
+        "image_2": "shopify://shop_images/IMG_0526.jpg",
         "image_size": 80
       }
     },
@@ -31,79 +31,35 @@
       "type": "equipes",
       "settings": {
         "title": "",
+        "image": "shopify://shop_images/IMG_0533.jpg",
         "image_size": 80
       }
     },
-    "gallery": {
+    "gallery_aFyHhC": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "image_Xzb7Bf": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Salon2.jpg",
+            "image": "shopify://shop_images/IMG_0511.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
           }
         },
-        "img2": {
+        "image_BWhqdr": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte9.jpg",
+            "image": "shopify://shop_images/IMG_0495.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
           }
         },
-        "image_nzCGaK": {
+        "image_b3jp3q": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte2.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img3": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte11.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img4": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Bureau2.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img5": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte3.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img6": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Cuisine3.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "img7": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Cuisine7.jpg",
+            "image": "shopify://shop_images/IMG_0516.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -111,14 +67,9 @@
         }
       },
       "block_order": [
-        "img1",
-        "img2",
-        "image_nzCGaK",
-        "img3",
-        "img4",
-        "img5",
-        "img6",
-        "img7"
+        "image_Xzb7Bf",
+        "image_BWhqdr",
+        "image_b3jp3q"
       ],
       "settings": {
         "title": "",
@@ -128,96 +79,42 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 100
+        "image_size": 80
       }
     },
-    "hero_split_AJAmx6": {
-      "type": "hero-split",
-      "name": "Hero divisé",
+    "project_duo_wkrqR3": {
+      "type": "project-duo",
       "settings": {
-        "text_size": 16,
-        "panel1_script": "le",
-        "panel1_title": "STUDIO",
-        "panel1_text": "",
-        "panel1_link": "",
-        "panel1_cta": "",
-        "panel2_script": "le",
-        "panel2_title": "CAFÉ",
-        "panel2_text": "",
-        "panel2_link": "",
-        "panel2_cta": "Je découvre"
+        "image_1": "shopify://shop_images/IMG_0554.jpg",
+        "image_2": "shopify://shop_images/IMG_0547.jpg",
+        "image_size": 80
       }
     },
-    "gallery_rr9VBh": {
+    "gallery_AKytnf": {
       "type": "gallery",
       "blocks": {
-        "image_HBmdD8": {
+        "image_Qy3dCQ": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Salon1.jpg",
+            "image": "shopify://shop_images/IMG_0557.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
           }
         },
-        "image_N3VQLt": {
+        "image_QRBzzd": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Cuisine5.jpg",
+            "image": "shopify://shop_images/IMG_0561.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
           }
         },
-        "image_qahTzw": {
+        "image_9cqya4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte5.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_EFAwqH": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_SDB3.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_mLTHxb": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Salon4.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_VUAt87": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte4.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_eHqPnq": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_SDB1.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_AJUw7a": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Salon3.jpg",
+            "image": "shopify://shop_images/IMG_0589.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -225,14 +122,9 @@
         }
       },
       "block_order": [
-        "image_HBmdD8",
-        "image_N3VQLt",
-        "image_qahTzw",
-        "image_EFAwqH",
-        "image_mLTHxb",
-        "image_VUAt87",
-        "image_eHqPnq",
-        "image_AJUw7a"
+        "image_Qy3dCQ",
+        "image_QRBzzd",
+        "image_9cqya4"
       ],
       "settings": {
         "title": "",
@@ -242,7 +134,15 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 100
+        "image_size": 80
+      }
+    },
+    "project_duo_7VbWet": {
+      "type": "project-duo",
+      "settings": {
+        "image_1": "shopify://shop_images/IMG_0578.jpg",
+        "image_2": "shopify://shop_images/IMG_0538_651117e2-a0ac-4581-b137-bb031498cd72.jpg",
+        "image_size": 80
       }
     }
   },
@@ -250,8 +150,9 @@
     "header",
     "duo",
     "moodboard",
-    "gallery",
-    "hero_split_AJAmx6",
-    "gallery_rr9VBh"
+    "gallery_aFyHhC",
+    "project_duo_wkrqR3",
+    "gallery_AKytnf",
+    "project_duo_7VbWet"
   ]
 }

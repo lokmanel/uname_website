@@ -15,7 +15,7 @@
         "img1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte9.webp",
+            "image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
             "alt": "",
             "link": "shopify://pages/dejean",
             "project_name": "Dejean"
@@ -24,7 +24,7 @@
         "img2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/9R1A0375.jpg",
+            "image": "shopify://shop_images/Agrume_en_pot_piscine_turquoise.png",
             "alt": "",
             "link": "shopify://pages/longchamp",
             "project_name": "Longchamp"
@@ -33,7 +33,7 @@
         "img3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Endoume_Sejour7.jpg",
+            "image": "shopify://shop_images/INTERIEUR-EXTERIEUR_d944af72-2dc5-4f5d-829f-2b55382b3005.jpg",
             "alt": "",
             "link": "shopify://pages/endoume",
             "project_name": "Endoume"
@@ -42,7 +42,7 @@
         "img4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Senac_Cuisine1.jpg",
+            "image": "shopify://shop_images/Cuisine_contemporaine_aux_niches_voutees.png",
             "alt": "",
             "link": "shopify://pages/senac",
             "project_name": "Senac"
@@ -60,7 +60,7 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_STCYR_sejour_cuisine_4.jpg",
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_3.jpg",
             "alt": "",
             "link": "shopify://pages/lecques",
             "project_name": "Lecques"
@@ -87,7 +87,7 @@
         "img8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/mc-unamestudio-g-6.jpg",
+            "image": "shopify://shop_images/mc-unamestudio-g-4_9d8f4c40-4cdf-4072-87c2-da8e80f69c2f.jpg",
             "alt": "",
             "link": "shopify://pages/gagliardo",
             "project_name": "Gagliardo"
@@ -105,7 +105,7 @@
         "image_CnrqXa": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_TILSIT_7.jpg",
+            "image": "shopify://shop_images/Uname_TILSIT_4.jpg",
             "alt": "",
             "link": "shopify://pages/mila",
             "project_name": "Tilsit"
@@ -142,7 +142,8 @@
         "desc_width": 650,
         "desc_align": "left",
         "padding_top": 64,
-        "padding_bottom": 96
+        "padding_bottom": 96,
+        "image_size": 100
       }
     }
   },
