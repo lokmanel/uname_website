@@ -44,7 +44,7 @@
         "image_AD3btE": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/9R1A3137-2.jpg",
+            "image": "shopify://shop_images/IMG_5951.jpg",
             "alt": "",
             "link": "shopify://pages/blanc",
             "project_name": "BLANC"
@@ -53,7 +53,7 @@
         "img1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Dejean_Exte9.webp",
+            "image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
             "alt": "",
             "link": "shopify://pages/dejean",
             "project_name": "Dejean"
@@ -62,7 +62,7 @@
         "img2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/9R1A0376.jpg",
+            "image": "shopify://shop_images/Agrume_en_pot_piscine_turquoise.png",
             "alt": "",
             "link": "shopify://pages/longchamp",
             "project_name": "Longchamp"
@@ -80,7 +80,7 @@
         "img4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_Endoume_Sejour7.jpg",
+            "image": "shopify://shop_images/INTERIEUR-EXTERIEUR_d944af72-2dc5-4f5d-829f-2b55382b3005.jpg",
             "alt": "",
             "link": "shopify://pages/endoume",
             "project_name": "Endoume"
@@ -98,7 +98,7 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_STCYR_sejour_cuisine_4.jpg",
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_3.jpg",
             "alt": "",
             "link": "shopify://pages/lecques",
             "project_name": "Lecques"
@@ -125,7 +125,7 @@
         "image_KNhEDC": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/UNAME_Rostand_Sejour13_9a5220cb-5f0b-42ae-a869-0354e4f06361.jpg",
+            "image": "shopify://shop_images/UNAME_Rostand_Sejour11_95b1ee79-6913-4159-b044-fc2d75328155.jpg",
             "alt": "",
             "link": "shopify://pages/estrangin",
             "project_name": "Estrangin"
@@ -143,7 +143,7 @@
         "image_bFbN73": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/CASA_L_AMOROSSA_RDV6-3.webp",
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-4.jpg",
             "alt": "",
             "link": "shopify://pages/sauve",
             "project_name": "amorossa"
