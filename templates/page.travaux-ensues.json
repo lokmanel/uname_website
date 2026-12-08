@@ -35,6 +35,7 @@
     },
     "equipes_fBQjX9": {
       "type": "equipes",
+      "custom_css": [],
       "name": "Les équipes",
       "settings": {
         "title": "Moodboard",
