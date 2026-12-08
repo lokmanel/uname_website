@@ -1,15 +1,49 @@
+<style>
+  #shopify-section-{{ section.id }} .section-equipes__image-wrap {
+    width: var(--img-size, 100%);
+    max-width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  #shopify-section-{{ section.id }} .section-equipes__image-wrap img {
+    display: block;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    margin: 0 !important;
+  }
+
+  @media screen and (max-width: 749px) {
+    #shopify-section-{{ section.id }} .section-equipes__image-wrap {
+      width: 100% !important;
+    }
+  }
+</style>
+
 <section class="section-equipes">
 
   {%- if section.settings.title != blank -%}
-    <h2 class="section-equipes__title">{{ section.settings.title }}</h2>
+    <h2 class="section-equipes__title">
+      {{ section.settings.title }}
+    </h2>
   {%- endif -%}
 
   <div class="section-equipes__image-wrap" style="--img-size: {{ section.settings.image_size | default: 100 }}%;">
     {%- if section.settings.image != blank -%}
       <img
-        src="{{ section.settings.image | image_url: width: 1600 }}"
-        style="object-position: {{ section.settings.image.presentation.focal_point | default: 'center' }};"
-        alt="{{ section.settings.image.alt | default: section.settings.title }}"
+        src="{{ section.settings.image | image_url: width: 2400 }}"
+        width="{{ section.settings.image.width }}"
+        height="{{ section.settings.image.height }}"
+        alt="{{ section.settings.image.alt | default: section.settings.title | escape }}"
         loading="lazy">
     {%- else -%}
       <div class="section-equipes__placeholder"></div>
@@ -32,9 +66,12 @@
     {
       "type": "image_picker",
       "id": "image",
-      "label": "Image (format paysage recommandé)"
+      "label": "Image"
     },
-    { "type": "header", "content": "Taille des images" },
+    {
+      "type": "header",
+      "content": "Taille des images"
+    },
     {
       "type": "range",
       "id": "image_size",
@@ -48,7 +85,10 @@
     }
   ],
   "presets": [
-    { "name": "Les équipes" }
+    {
+      "name": "Les équipes"
+    }
   ]
 }
 {% endschema %}
+
