@@ -1,3 +1,36 @@
+<style>
+.section-project-header {
+  padding-bottom: 25px;
+}
+
+.section-project-header .section-project-header__inner {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 20px;
+  width: 80%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.section-project-header .section-project-header__desc {
+  font-size: 18px !important;
+  max-width: 750px !important;
+  width: 100%;
+  text-align: left !important;
+}
+
+@media screen and (max-width: 749px) {
+  .section-project-header .section-project-header__inner {
+    width: 90%;
+    gap: 15px;
+  }
+
+  .section-project-header .section-project-header__desc {
+    font-size: 16px !important;
+  }
+}
+</style>
 <section class="section-project-header">
   <div class="section-project-header__inner">
     {%- if section.settings.title != blank -%}
