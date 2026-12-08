@@ -22,17 +22,8 @@
     "duo": {
       "type": "project-duo",
       "settings": {
-        "image_1": "shopify://shop_images/Uname_TILSIT_7.jpg",
+        "image_1": "shopify://shop_images/Uname_TILSIT_4.jpg",
         "image_2": "shopify://shop_images/Uname_TILSIT_19.jpg",
-        "image_size": 80
-      }
-    },
-    "equipes_QJcmjf": {
-      "type": "equipes",
-      "name": "Les équipes",
-      "settings": {
-        "title": "",
-        "image": "shopify://shop_images/Uname_TILSIT_8.jpg",
         "image_size": 80
       }
     },
@@ -40,6 +31,60 @@
       "type": "gallery",
       "blocks": {
         "img1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_7_7dac09a8-7359-45d3-b0d2-c19644002479.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_9BryDj": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_3.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_UkXQGd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_8_5e2e69b3-8ebe-46e0-86a6-4d113ce33945.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_Xng6z8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_5.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_qUr8cA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_4.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_wzY7EX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_2.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_Rbn4j3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_TILSIT_14.jpg",
@@ -51,7 +96,7 @@
         "image_H34aEp": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_TILSIT_23.jpg",
+            "image": "shopify://shop_images/Uname_TILSIT_6.jpg",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -78,7 +123,7 @@
         "img4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_TILSIT_16.jpg",
+            "image": "shopify://shop_images/Mosaique_cobalt_et_chrome_impeccables-2.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -87,7 +132,7 @@
         "img6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Uname_TILSIT_20.jpg",
+            "image": "shopify://shop_images/Salle_de_bain_cobalt_finitions_soignees-3.png",
             "alt": "",
             "link": "",
             "project_name": ""
@@ -96,6 +141,12 @@
       },
       "block_order": [
         "img1",
+        "image_9BryDj",
+        "image_UkXQGd",
+        "image_Xng6z8",
+        "image_qUr8cA",
+        "image_wzY7EX",
+        "image_Rbn4j3",
         "image_H34aEp",
         "img2",
         "img3",
@@ -112,12 +163,20 @@
         "padding_bottom": 96,
         "image_size": 80
       }
+    },
+    "project_duo_QfJXem": {
+      "type": "project-duo",
+      "settings": {
+        "image_1": "shopify://shop_images/Uname_TILSIT_1.jpg",
+        "image_2": "shopify://shop_images/Uname_TILSIT_10_61fae1b7-6e3c-4b85-89d0-7a44276b8673.jpg",
+        "image_size": 80
+      }
     }
   },
   "order": [
     "header",
     "duo",
-    "equipes_QJcmjf",
-    "gallery"
+    "gallery",
+    "project_duo_QfJXem"
   ]
 }
