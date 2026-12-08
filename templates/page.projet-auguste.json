@@ -12,13 +12,14 @@
     "header": {
       "type": "project-header",
       "custom_css": [
-        "div:has(> h1 + *),div:has(> h2 + *),div:has(> div:first-child h1):has(> div:nth-child(2) p) {display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 20px; width: 80%; margin: 0 auto;}"
+        "div:has(> h1 + *),div:has(> h2 + *),div:has(> div:first-child h1):has(> div:nth-child(2) p) {display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 20px; width: 80%; margin: 0 auto;}",
+        "& {padding-bottom: 25px;}"
       ],
       "settings": {
         "title": "Auguste",
-        "description": "<p>Rénovation complète et aménagement d’un appartement de 60 m² dans le 5ᵉ arrondissement de Marseille, au sein d’un immeuble des années 50.</p><p>Un projet pensé comme un dialogue entre héritage marseillais, influences vintage et lignes contemporaines. La distribution d’origine et certains éléments existants ont été préservés afin de conserver l’identité du lieu.</p><p>La douceur des lignes arrondies contraste avec une palette chromatique affirmée : une cuisine aux nuances prune et une chambre habillée de rouge.</p><p>Un équilibre entre le caractère de l’ancien, la douceur des formes et l’audace de la couleur.</p>",
+        "description": "<p>Rénovation complète et aménagement d’un appartement de 60 m² dans le 5ᵉ arrondissement de Marseille, au sein d’un immeuble des années 50.</p><p>Un projet pensé comme un dialogue entre héritage marseillais, influences vintage et lignes contemporaines. La distribution d’origine et certains éléments existants ont été préservés afin de conserver l’identité du lieu.</p><p>La douceur des lignes arrondies contraste avec une palette chromatique affirmée : une cuisine aux nuances prune et une chambre habillée de rouge.</p><p>Un équilibre entre le caractère de l’ancien, la douceur des formes et l’audace de la couleur.</p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p>",
         "desc_size": 18,
-        "desc_width": 900,
+        "desc_width": 750,
         "desc_align": "left"
       }
     },
