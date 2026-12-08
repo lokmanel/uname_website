@@ -18,7 +18,7 @@
       "name": "En-tête projet",
       "settings": {
         "title": "Castellet",
-        "description": "<p>Rénovation intégrale d’un appartement de 120 m², nichée dans un écrin de verdure sur les hauteurs de Marseille.&nbsp;</p><p>Un projet pensé pour révéler son potentiel architectural, moderniser ses usages et renforcer son ouverture sur l’extérieur.</p>",
+        "description": "<p>Rénovation complète et restructuration d’un haut de maison de 120 m², niché dans un écrin de verdure sur les hauteurs de Marseille.</p><p>Initialement fragmenté en une succession de petites pièces, l’espace a été entièrement repensé pour accueillir une vie de famille. Un important travail structurel a permis de décloisonner les volumes, de fluidifier les circulations et de prolonger les espaces de vie vers la terrasse.</p><p>La partie nuit a été pensée dans un esprit hôtelier, où chaque chambre bénéficie de sa propre salle de bain, privilégiant ainsi le confort et l’intimité.</p><p>Le choix des matières s’inscrit dans une palette de teintes naturelles et intemporelles, ponctuée de matériaux de caractère, à l’image de la pierre de lave.</p><p>Une architecture intérieure sobre et singulière, où la générosité des volumes et la noblesse des matières dialoguent avec l’environnement végétal.</p>",
         "desc_size": 20,
         "desc_width": 650,
         "desc_align": "left"
@@ -56,7 +56,7 @@
       "name": "Galerie",
       "settings": {
         "title": "Approche 3D",
-        "description": "<p>Le projet puise dans l’architecture méditerranéenne et les années 70 pour créer un intérieur chaleureux, brut et intemporel. Pierre naturelle, cannage, lin et teintes terreuses composent une palette organique. Une rénovation qui conserve l’âme conviviale de la maison tout en affirmant son caractère.</p>",
+        "description": "<p>Le projet s’articule autour d’une palette de matières nobles et intemporelles, où les nuances naturelles dialoguent avec la singularité de la pierre de lave. Les lignes épurées et la générosité des volumes dessinent un intérieur aux accents méditerranéens, mêlant élégance, douceur et caractère. Une atmosphère raffinée, en continuité avec la végétation environnante.</p>",
         "desc_size": 15,
         "desc_width": 570,
         "desc_align": "left",
