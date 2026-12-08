@@ -42,10 +42,10 @@
         "image_jfiCHY": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/MEYREUIL_-_RDV_10_HARMONISATION_6d3c07f9-1660-4fd7-9388-5e377499a5b7.webp",
+            "image": "shopify://shop_images/ROUX_-_RDV_5-3.png",
             "alt": "",
             "link": "shopify://pages/meyreuil",
-            "project_name": "Meyreuil"
+            "project_name": "Castellet"
           }
         },
         "image_4rnHWp": {
@@ -83,7 +83,8 @@
         "desc_width": 650,
         "desc_align": "left",
         "padding_top": 64,
-        "padding_bottom": 96
+        "padding_bottom": 96,
+        "image_size": 100
       }
     }
   },
