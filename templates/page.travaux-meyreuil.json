@@ -70,7 +70,7 @@
       "name": "Les équipes",
       "settings": {
         "title": "",
-        "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.29.09.png",
+        "image": "shopify://shop_images/ROUX_-_RDV_5-4.png",
         "image_size": 80
       }
     },
@@ -78,6 +78,53 @@
       "type": "project-duo",
       "name": "Duo images",
       "settings": {
+        "image_1": "shopify://shop_images/ROUX_-_RDV_5-5.png",
+        "image_2": "shopify://shop_images/ROUX_-_RDV_5-6.png",
+        "image_size": 80
+      }
+    },
+    "equipes_QqGak9": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/ROUX_-_RDV_5-8.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_bWPqaJ": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/ROUX_-_RDV_5-9.png",
+        "image_2": "shopify://shop_images/ROUX_-_RDV_5-10.png",
+        "image_size": 80
+      }
+    },
+    "equipes_rehHJb": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/ROUX_-_RDV_5-7.png",
+        "image_size": 80
+      }
+    },
+    "project_duo_gAUVyc": {
+      "type": "project-duo",
+      "name": "Duo images",
+      "settings": {
+        "image_1": "shopify://shop_images/ROUX_-_RDV_5-12.png",
+        "image_2": "shopify://shop_images/ROUX_-_RDV_5-11.png",
+        "image_size": 80
+      }
+    },
+    "equipes_AfdQez": {
+      "type": "equipes",
+      "name": "Les équipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/ROUX_-_RDV_5-3.png",
         "image_size": 80
       }
     }
@@ -89,6 +136,11 @@
     "equipes_bRHHCP",
     "gallery_NqkTeV",
     "equipes_8FFYRf",
-    "project_duo_fzyzFj"
+    "project_duo_fzyzFj",
+    "equipes_QqGak9",
+    "project_duo_bWPqaJ",
+    "equipes_rehHJb",
+    "project_duo_gAUVyc",
+    "equipes_AfdQez"
   ]
 }
