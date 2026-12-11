@@ -1,4 +1,4 @@
-<section class="section-gallery" style="padding-top: {{ section.settings.padding_top | default: 64 }}px; padding-bottom: {{ section.settings.padding_bottom | default: 96 }}px;">
+<section {% if template.suffix == "projets" %}id="realisations"{% elsif template.suffix == "travaux" %}id="projets-en-cours"{% endif %} class="section-gallery" style="padding-top: {{ section.settings.padding_top | default: 64 }}px; padding-bottom: {{ section.settings.padding_bottom | default: 96 }}px;">
   {%- if section.settings.title != blank or section.settings.description != blank -%}
     <div class="section-gallery__header">
       {%- if section.settings.title != blank -%}

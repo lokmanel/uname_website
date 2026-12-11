@@ -15,7 +15,7 @@
         "hs1": {
           "type": "hotspot",
           "settings": {
-            "label": "Projets",
+            "label": "Les projets",
             "link": "shopify://pages/projets",
             "pos_x": 44,
             "pos_y": 65
@@ -24,8 +24,8 @@
         "hs2": {
           "type": "hotspot",
           "settings": {
-            "label": "Travaux",
-            "link": "shopify://pages/travaux",
+            "label": "L’équipe",
+            "link": "shopify://pages/agence-1",
             "pos_x": 30,
             "pos_y": 28
           }

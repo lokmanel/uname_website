@@ -1952,3 +1952,23 @@ ul, ol { list-style: none; }
     margin-inline: auto;
   }
 }
+
+/* Project navigation */
+#realisations { scroll-margin-top: var(--header-h); }
+.header__nav-item--has-children:focus-within .header__dropdown { display: block; opacity: 1; visibility: visible; pointer-events: auto; }
+
+/* The two editorial project entrances have longer titles than the homepage. */
+[id$="__project_choices"] .hero-split__title { font-size: clamp(24px, 3.2vw, 48px); white-space: normal; text-wrap: balance; }
+[id$="__project_choices"] .hero-split__content { padding-inline: 24px; }
+@media (max-width: 767px) {
+  #realisations .section-gallery__title { font-size: clamp(32px, 10vw, 46px); line-height: 1.08; white-space: normal; }
+  [id$="__project_choices"] .hero-split__title { font-size: clamp(26px, 7vw, 36px); }
+}
+
+#projets-en-cours .section-gallery__header { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: var(--sp-md); align-items: start; }
+#projets-en-cours .section-gallery__title { font-size: clamp(40px, 6vw, 84px); line-height: 1.02; white-space: normal; min-width: 0; }
+#projets-en-cours .section-gallery__desc { min-width: 0; }
+@media (max-width: 767px) {
+  #projets-en-cours .section-gallery__header { grid-template-columns: minmax(0, 1fr); }
+  #projets-en-cours .section-gallery__title { font-size: clamp(32px, 10vw, 46px); }
+}
