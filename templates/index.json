@@ -9,6 +9,13 @@
  */
 {
   "sections": {
+    "home-intro-video": {
+      "type": "home-intro-video",
+      "settings": {
+        "cta_label": "Entrer dans notre univers",
+        "cta_link": "#hero-split"
+      }
+    },
     "hero-split": {
       "type": "hero-split",
       "settings": {
@@ -212,6 +219,7 @@
     }
   },
   "order": [
+    "home-intro-video",
     "hero-split",
     "approche",
     "gallery",
