@@ -12,9 +12,9 @@
     "home-intro-video": {
       "type": "home-intro-video",
       "settings": {
-        "video": "shopify://files/videos/Copie de coming soon (1920 x 1080 px).mp4",
         "cta_label": "Entrer dans notre univers",
-        "cta_link": "#hero-split"
+        "cta_link": "#hero-split",
+        "video": "shopify://files/videos/UNAME-intro-test.mp4"
       }
     },
     "hero-split": {

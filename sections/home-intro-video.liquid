@@ -2,7 +2,7 @@
   {% if section.settings.video != blank %}
     <video class="home-intro-video__media" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true">{% for source in section.settings.video.sources %}{% if source.format == 'mp4' %}<source src="{{ source.url | escape }}" type="video/mp4">{% endif %}{% endfor %}</video>
   {% else %}
-    <div class="home-intro-video__empty"></div>
+    <video class="home-intro-video__media" autoplay muted loop playsinline preload="auto" aria-hidden="true" src="https://cdn.shopify.com/videos/c/o/v/28f5a303a6394f95879ca669d96e3fd5.mp4"></video>
   {% endif %}
   <div class="home-intro-video__shade"></div>
   {% if section.settings.cta_label != blank %}
