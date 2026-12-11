@@ -13,15 +13,15 @@
 </section>
 <script> (function(){const root=document.currentScript.previousElementSibling;const v=root.querySelector("video");if(!v)return;v.muted=true;v.defaultMuted=true;v.playsInline=true;v.controls=false;const start=()=>v.play().catch(()=>{});v.addEventListener("canplay",start,{once:true});start();})(); </script>
 <style>
-  .home-intro-video{position:relative;height:min(86vh,900px);min-height:520px;overflow:hidden;background:#2c211c}
+  .home-intro-video{position:relative;height:100vh;height:100dvh;min-height:0;overflow:hidden;background:#2c211c}
   .home-intro-video__media,.home-intro-video__empty,.home-intro-video__shade{position:absolute;inset:0;width:100%;height:100%}
-  .home-intro-video__media{object-fit:contain;object-position:center}
+  .home-intro-video__media{object-fit:cover;object-position:center}
   .home-intro-video__shade{background:linear-gradient(180deg,rgba(0,0,0,.02) 45%,rgba(0,0,0,.28))}
   .home-intro-video__empty{background:#2c211c}
   .home-intro-video__content{position:absolute;inset:auto 0 8%;display:flex;justify-content:center}
   .home-intro-video__link{display:inline-flex;align-items:center;justify-content:center;padding:15px 32px;border:1px solid rgba(255,255,255,.8);border-radius:999px;color:#fff;text-decoration:none;transition:background .25s ease,color .25s ease}
   .home-intro-video__link:hover{background:#fff;color:#1a1a1a}
-  @media(max-width:749px){.home-intro-video{height:78vh}.home-intro-video__media{object-position:center}.home-intro-video__content{bottom:7%}}
+  @media(max-width:749px){.home-intro-video{height:100vh;height:100dvh}.home-intro-video__media{object-position:center}.home-intro-video__content{bottom:7%}}
 </style>
 {% schema %}
 {

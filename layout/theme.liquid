@@ -18,14 +18,14 @@
   {{ 'theme.css' | asset_url | stylesheet_tag }}
 </head>
 <body class="{% if template.suffix == 'projet' or template.suffix contains 'projet-' or template.suffix contains 'travaux-' %}is-project{% endif %}">
-  {%- section 'header' -%}
+  {% unless request.page_type == 'index' %}{%- section 'header' -%}{% endunless %}
   {%- section 'cart-drawer' -%}
 
-  <main id="main-content" role="main">
+  <main id="main-content" role="main" {% if request.page_type == 'index' %}style="padding-top:0;margin:0;"{% endif %}>
     {{ content_for_layout }}
   </main>
 
-  {%- section 'footer' -%}
+  {% unless request.page_type == 'index' %}{%- section 'footer' -%}{% endunless %}
 
   <script src="{{ 'theme.js' | asset_url }}" defer></script>
 </body>
