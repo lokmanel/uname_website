@@ -119,6 +119,41 @@
             "link": "shopify://pages/auguste",
             "project_name": "Auguste"
           }
+        },
+        "image_blanc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-sejour.png",
+            "alt": "Projet Blanc",
+            "link": "shopify://pages/blanc",
+            "project_name": "Blanc"
+          }
+        },
+        "image_bompard": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/P1146450.jpg",
+            "alt": "Projet Bompard",
+            "link": "shopify://pages/bompard",
+            "project_name": "Bompard"
+          }
+        },
+        "image_mila": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0508.jpg",
+            "alt": "Projet Mila",
+            "link": "shopify://pages/mila-1",
+            "project_name": "Mila"
+          }
+        },
+        "image_meyreuil": {
+          "type": "image",
+          "settings": {
+            "alt": "",
+            "link": "shopify://pages/meyreuil",
+            "project_name": "Meyreuil"
+          }
         }
       },
       "block_order": [
@@ -133,7 +168,11 @@
         "img8",
         "image_AF8yck",
         "image_CnrqXa",
-        "image_tM8jXm"
+        "image_tM8jXm",
+        "image_blanc",
+        "image_bompard",
+        "image_mila",
+        "image_meyreuil"
       ],
       "settings": {
         "title": "Les réalisations",
