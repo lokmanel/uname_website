@@ -1,6 +1,6 @@
 <section class="home-intro-video" aria-label="UNAMÉ Studio">
   {% if section.settings.video != blank %}
-    {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, playsinline: true, preload: 'auto', class: 'home-intro-video__media' }}
+    <video class="home-intro-video__media" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true">{% for source in section.settings.video.sources %}{% if source.format == 'mp4' %}<source src="{{ source.url | escape }}" type="video/mp4">{% endif %}{% endfor %}</video>
   {% else %}
     <div class="home-intro-video__empty"></div>
   {% endif %}
@@ -11,10 +11,11 @@
     </div>
   {% endif %}
 </section>
+<script> (function(){const root=document.currentScript.previousElementSibling;const v=root.querySelector("video");if(!v)return;v.muted=true;v.defaultMuted=true;v.playsInline=true;v.controls=false;const start=()=>v.play().catch(()=>{});v.addEventListener("canplay",start,{once:true});start();})(); </script>
 <style>
   .home-intro-video{position:relative;height:min(86vh,900px);min-height:520px;overflow:hidden;background:#2c211c}
   .home-intro-video__media,.home-intro-video__empty,.home-intro-video__shade{position:absolute;inset:0;width:100%;height:100%}
-  .home-intro-video__media{object-fit:cover;object-position:center}
+  .home-intro-video__media{object-fit:contain;object-position:center}
   .home-intro-video__shade{background:linear-gradient(180deg,rgba(0,0,0,.02) 45%,rgba(0,0,0,.28))}
   .home-intro-video__empty{background:#2c211c}
   .home-intro-video__content{position:absolute;inset:auto 0 8%;display:flex;justify-content:center}
