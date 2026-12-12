@@ -76,41 +76,41 @@
         "portrait_1": {
           "type": "portrait",
           "settings": {
-            "photo": "shopify://shop_images/SDB_ENDOUME-RDV1.png",
-            "name": "",
-            "role": ""
+            "photo": "shopify://shop_images/Portrait_solo_en_lumiere_douce.png",
+            "name": "Chloé",
+            "role": "Fondatrice"
           }
         },
         "portrait_2": {
           "type": "portrait",
           "settings": {
             "photo": "shopify://shop_images/Portrait_masculin_en_noir_et_blanc.png",
-            "name": "",
-            "role": ""
+            "name": "Romain",
+            "role": "Responsable travaux"
           }
         },
         "portrait_3": {
           "type": "portrait",
           "settings": {
             "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1-3.png",
-            "name": "",
-            "role": ""
+            "name": "Julietta",
+            "role": "Cheffe de projet"
           }
         },
         "portrait_4": {
           "type": "portrait",
           "settings": {
             "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1.png",
-            "name": "",
-            "role": ""
+            "name": "Carla",
+            "role": "Cheffe de projet"
           }
         },
         "portrait_5": {
           "type": "portrait",
           "settings": {
             "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1-2.png",
-            "name": "",
-            "role": ""
+            "name": "Alice",
+            "role": "Assistante cheffe de projet"
           }
         }
       },
@@ -121,7 +121,10 @@
         "portrait_4",
         "portrait_5"
       ],
-      "settings": {}
+      "settings": {
+        "script_text": "Decouvrir",
+        "title": "L’ÉQUIPE"
+      }
     }
   },
   "order": [
