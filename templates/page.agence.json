@@ -119,6 +119,10 @@
         "title": "Nous",
         "submit_label": "Envoyer"
       }
+    },
+    "estienne_compare": {
+      "type": "comparaison-estienne",
+      "settings": {}
     }
   },
   "order": [
@@ -127,6 +131,7 @@
     "audit",
     "conception",
     "travaux",
+    "estienne_compare",
     "contact_form_mfPEtJ"
   ]
 }
