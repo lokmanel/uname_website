@@ -33,6 +33,18 @@
         "panel3_cta": ""
       }
     },
+    "approche_CXXaFr": {
+      "type": "approche",
+      "name": "Notre Approche",
+      "settings": {
+        "script_text": "notre",
+        "title": "APPROCHE",
+        "content": "<p>Vous hésitez avant un achat, vous souhaitez repenser vos espaces ou vous avez déjà des plans et cherchez une équipe pour les réaliser ? Nous intervenons à l’étape qui vous convient. Vous pouvez nous confier un audit, une mission de conception, les travaux ou l’ensemble du projet, de la première visite aux finitions.</p>",
+        "text_size": 20,
+        "content_width": 600,
+        "text_align": "center"
+      }
+    },
     "audit": {
       "type": "service-block",
       "settings": {
@@ -47,11 +59,11 @@
         "link_2": "",
         "project_name_3": "",
         "link_3": "",
-        "description": "<p>Vous avez un projet, mais vous ne savez pas encore précisément ce qu’il est possible de réaliser ?&nbsp;</p><p>L’audit intervient en amont de la conception et des travaux pour évaluer sa faisabilité, identifier les éventuelles démarches à prévoir et établir un premier chiffrage. Un regard expert pour poser les bonnes bases avant de vous lancer.</p>",
+        "description": "<p><strong>Un premier regard pour donner une direction à votre projet.</strong></p><p>Avant un achat, pour débloquer un plan ou repenser une pièce avec un budget défini, nous ciblons la question qui vous fera avancer. Selon vos besoins, le travail peut prendre la forme d’une esquisse, de pistes d’aménagement ou d’une sélection de matières et de mobilier.</p><p>Vous repartez avec une direction claire et des idées concrètes pour la suite. Les plans techniques relèvent de la mission de conception.</p>",
         "desc_size": 16,
         "text_align": "left",
         "text_position": "bottom",
-        "btn_text": "En savoir plus",
+        "btn_text": "Parlons de votre projet",
         "btn_url": "shopify://pages/contact"
       }
     },
@@ -69,11 +81,11 @@
         "link_2": "",
         "project_name_3": "",
         "link_3": "",
-        "description": "<p>Nous imaginons avec vous un projet entièrement sur mesure, adapté au lieu, à vos usages et à votre manière de vivre.&nbsp;</p><p>Premières intentions, moodboards, plans, choix des matériaux, visualisations 3D et shopping list : chaque étape vous permet d’affiner le projet et de vous projeter concrètement dans votre futur intérieur ou extérieur.</p>",
+        "description": "<p><strong>Dessiner un lieu à partir de la façon dont vous allez y vivre.</strong></p><p>Nous explorons plusieurs pistes d’agencement, de matières et de couleurs, puis nous affinons chaque choix avec vous. En mission complète, nous préparons les plans techniques, la liste d’achats et le budget, et nous vous accompagnons jusqu’à la consultation des entreprises.</p><p>Si vous souhaitez approfondir seulement une partie du lieu, la conception peut se concentrer sur les espaces concernés.</p>",
         "desc_size": 16,
         "text_align": "right",
         "text_position": "bottom",
-        "btn_text": "En savoir plus",
+        "btn_text": "Parlons de votre projet",
         "btn_url": "shopify://pages/contact"
       }
     },
@@ -91,28 +103,30 @@
         "image_3": "shopify://shop_images/WhatsApp_Image_2026-12-02_at_12.42.13_1.jpg",
         "project_name_3": "",
         "link_3": "",
-        "description": "<p>Avec ou sans accompagnement en conception, nous prenons en charge la réalisation de votre projet, qu’il concerne un appartement, une maison, un espace intérieur ou extérieur.&nbsp;</p><p>Du gros œuvre aux finitions, nous coordonnons des experts spécialisés dans chaque corps de métier afin de garantir une exécution soignée, un suivi attentif et le meilleur niveau de finition possible.</p>",
-        "desc_size": 16,
+        "description": "<p><strong>Faire passer le projet du dessin à la réalisation.</strong></p><p>UNAMÉ Travaux réalise aussi bien les projets conçus par le Studio que ceux pour lesquels vous avez déjà des plans. L’entreprise coordonne les artisans et veille à la mise en œuvre, avec une attention particulière aux détails de finition.</p><p>Vous pouvez nous confier l’ensemble du projet pour être accompagnés par un interlocuteur principal, de la conception à la livraison. Vous restez libre de choisir l’entreprise qui réalisera vos travaux.</p>",
+        "desc_size": 15,
         "text_align": "left",
         "text_position": "bottom",
-        "btn_text": "En savoir plus",
+        "btn_text": "Parlons de votre projet",
         "btn_url": "shopify://pages/contact"
       }
     },
-    "equipes": {
-      "type": "equipes",
+    "contact_form_mfPEtJ": {
+      "type": "contact-form",
+      "name": "Formulaire de contact",
       "settings": {
-        "title": "Les équipes",
-        "image": "shopify://shop_images/Portrait_d_equipe_devant_un_studio_d_architecture.png",
-        "image_size": 100
+        "script": "écrivez-",
+        "title": "Nous",
+        "submit_label": "Envoyer"
       }
     }
   },
   "order": [
     "hero",
+    "approche_CXXaFr",
     "audit",
     "conception",
     "travaux",
-    "equipes"
+    "contact_form_mfPEtJ"
   ]
 }
