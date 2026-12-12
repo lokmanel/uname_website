@@ -48,9 +48,21 @@
       "settings": {
         "image": "shopify://shop_images/Femme_de_dos_entre_les_rideaux_creme.png"
       }
+    },
+    "approche": {
+      "type": "approche",
+      "settings": {
+        "script_text": "notre",
+        "title": "APPROCHE",
+        "content": "<p>Uname imagine des lieux singuliers, pensés pour révéler une histoire, une façon de vivre, une identité. Notre approche mêle exigence esthétique, sens du détail et accompagnement sur mesure, de la première intention jusqu’à la réalisation.<br/>À travers chaque projet, nous cherchons l’équilibre entre beauté, usage et émotion : créer des espaces sensibles, durables, profondément incarnés.</p>",
+        "text_size": 20,
+        "content_width": 750,
+        "text_align": "center"
+      }
     }
   },
   "order": [
-    "studio-image"
+    "studio-image",
+    "approche"
   ]
 }
