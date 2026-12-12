@@ -1,5 +1,5 @@
 <section id="equipe" class="uname-team">
-  <h2 class="uname-team__title"><span>Découvrir</span> L’ÉQUIPE</h2>
+  <h2 class="uname-team__title"><span>{{ section.settings.script_text | escape }}</span> {{ section.settings.title | escape }}</h2>
   <div class="uname-team__grid">
     {% for block in section.blocks %}
       {% if block.settings.photo != blank or request.design_mode %}
@@ -34,5 +34,5 @@
   }
 </style>
 {% schema %}
-{"name":"Découvrir l’équipe","max_blocks":5,"blocks":[{"type":"portrait","name":"Portrait","settings":[{"type":"image_picker","id":"photo","label":"Portrait"},{"type":"text","id":"name","label":"Prénom"},{"type":"text","id":"role","label":"Rôle"}]}],"presets":[{"name":"Découvrir l’équipe"}]}
+{"name":"Découvrir l’équipe","settings":[{"type":"text","id":"script_text","label":"Texte manuscrit","default":"Découvrir"},{"type":"text","id":"title","label":"Titre principal","default":"L’ÉQUIPE"}],"max_blocks":5,"blocks":[{"type":"portrait","name":"Portrait","settings":[{"type":"image_picker","id":"photo","label":"Portrait"},{"type":"text","id":"name","label":"Prénom"},{"type":"text","id":"role","label":"Rôle"}]}],"presets":[{"name":"Découvrir l’équipe"}]}
 {% endschema %}
