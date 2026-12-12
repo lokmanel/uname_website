@@ -81,6 +81,14 @@
         "text_align": "center"
       }
     },
+    "equipes_HRjJBM": {
+      "type": "equipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/Portrait_d_equipe_en_noir_et_blanc.png",
+        "image_size": 80
+      }
+    },
     "team_portraits": {
       "type": "team-portraits",
       "blocks": {
@@ -142,6 +150,7 @@
     "studio-image",
     "approche",
     "approche_dJjGrN",
+    "equipes_HRjJBM",
     "team_portraits"
   ]
 }
