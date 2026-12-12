@@ -21,6 +21,15 @@
             "pos_y": 32
           }
         },
+        "hotspot_P8hhEt": {
+          "type": "hotspot",
+          "settings": {
+            "label": "Parler de mon projet",
+            "link": "",
+            "pos_x": 60,
+            "pos_y": 50
+          }
+        },
         "hs2": {
           "type": "hotspot",
           "settings": {
@@ -42,6 +51,7 @@
       },
       "block_order": [
         "hs1",
+        "hotspot_P8hhEt",
         "hs2",
         "hotspot_7geMQH"
       ],
