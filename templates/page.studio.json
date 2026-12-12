@@ -75,23 +75,43 @@
       "blocks": {
         "portrait_1": {
           "type": "portrait",
-          "settings": {}
+          "settings": {
+            "photo": "shopify://shop_images/SDB_ENDOUME-RDV1.png",
+            "name": "",
+            "role": ""
+          }
         },
         "portrait_2": {
           "type": "portrait",
-          "settings": {}
+          "settings": {
+            "photo": "shopify://shop_images/Portrait_masculin_en_noir_et_blanc.png",
+            "name": "",
+            "role": ""
+          }
         },
         "portrait_3": {
           "type": "portrait",
-          "settings": {}
+          "settings": {
+            "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1-3.png",
+            "name": "",
+            "role": ""
+          }
         },
         "portrait_4": {
           "type": "portrait",
-          "settings": {}
+          "settings": {
+            "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1.png",
+            "name": "",
+            "role": ""
+          }
         },
         "portrait_5": {
           "type": "portrait",
-          "settings": {}
+          "settings": {
+            "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1-2.png",
+            "name": "",
+            "role": ""
+          }
         }
       },
       "block_order": [
