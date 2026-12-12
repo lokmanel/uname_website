@@ -22,7 +22,7 @@
     <input type="range" min="0" max="100" value="50" aria-label="Comparer l’avant travaux et le projet en 3D" oninput="this.parentElement.style.setProperty('--split', this.value + '%')">
   </div>
 <style>
-  .estienne-compare__frame { --split: 50%; grid-column: 1 / -1; width: 100%; position: relative; aspect-ratio: 3 / 2; overflow: hidden; }
+  .estienne-compare__frame { --split: 50%; grid-column: 1 / -1; grid-row: 1 / -1; width: 100%; min-height: 0; align-self: start; position: relative; aspect-ratio: var(--sb-ratio, 3 / 2); overflow: hidden; }
   .estienne-compare__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .estienne-compare__before { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
   .estienne-compare__label { position: absolute; top: 12px; left: 12px; background: #30251f; color: white; padding: 4px 10px; }
