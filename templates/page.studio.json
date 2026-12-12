@@ -17,8 +17,8 @@
           "settings": {
             "label": "Les projets",
             "link": "shopify://pages/projets",
-            "pos_x": 44,
-            "pos_y": 65
+            "pos_x": 22,
+            "pos_y": 32
           }
         },
         "hs2": {
@@ -26,17 +26,27 @@
           "settings": {
             "label": "L’équipe",
             "link": "shopify://pages/agence-1",
-            "pos_x": 30,
+            "pos_x": 82,
             "pos_y": 28
+          }
+        },
+        "hotspot_7geMQH": {
+          "type": "hotspot",
+          "settings": {
+            "label": "Nos prestations",
+            "link": "",
+            "pos_x": 43,
+            "pos_y": 67
           }
         }
       },
       "block_order": [
         "hs1",
-        "hs2"
+        "hs2",
+        "hotspot_7geMQH"
       ],
       "settings": {
-        "image": "shopify://shop_images/Scene_8.png"
+        "image": "shopify://shop_images/Femme_de_dos_entre_les_rideaux_creme.png"
       }
     }
   },
