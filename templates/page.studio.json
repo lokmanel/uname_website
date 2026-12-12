@@ -78,7 +78,7 @@
           "settings": {
             "photo": "shopify://shop_images/Portrait_monochrome_au_flash_direct.png",
             "name": "Chloé",
-            "role": "Fondatrice"
+            "role": "Fondatrice & architecte d'intérieur"
           }
         },
         "portrait_2": {
@@ -86,7 +86,7 @@
           "settings": {
             "photo": "shopify://shop_images/Portrait_masculin_en_noir_et_blanc.png",
             "name": "Romain",
-            "role": "Responsable travaux"
+            "role": "Responsable travaux & maitre d'oeuvre"
           }
         },
         "portrait_3": {
@@ -94,7 +94,7 @@
           "settings": {
             "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1-3.png",
             "name": "Julietta",
-            "role": "Cheffe de projet"
+            "role": "Architecte & cheffe de projet"
           }
         },
         "portrait_4": {
@@ -102,7 +102,7 @@
           "settings": {
             "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1.png",
             "name": "Carla",
-            "role": "Cheffe de projet"
+            "role": "Architecte d'intérieur & cheffe de projet"
           }
         },
         "portrait_5": {
@@ -110,7 +110,7 @@
           "settings": {
             "photo": "shopify://shop_images/UNAME-TYPE-MCOMPLETE-RDV1-2.png",
             "name": "Alice",
-            "role": "Assistante cheffe de projet"
+            "role": "Architecte d'intérieur & assistante cheffe de projet"
           }
         }
       },
