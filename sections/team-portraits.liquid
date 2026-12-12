@@ -11,7 +11,7 @@
           </div>
           <figcaption>
             {% if block.settings.name != blank %}<em class="uname-team__name">{{ block.settings.name | escape }}</em>{% endif %}
-            {% if block.settings.role != blank %}<span>{{ block.settings.role | escape }}</span>{% endif %}
+            {% if block.settings.role != blank %}<span>{{ block.settings.role | escape | newline_to_br }}</span>{% endif %}
           </figcaption>
         </figure>
       {% endif %}
@@ -35,5 +35,5 @@
   }
 </style>
 {% schema %}
-{"name":"Découvrir l’équipe","settings":[{"type":"text","id":"script_text","label":"Texte manuscrit","default":"Découvrir"},{"type":"text","id":"title","label":"Titre principal","default":"L’ÉQUIPE"}],"max_blocks":5,"blocks":[{"type":"portrait","name":"Portrait","settings":[{"type":"image_picker","id":"photo","label":"Portrait"},{"type":"text","id":"name","label":"Prénom"},{"type":"text","id":"role","label":"Rôle"}]}],"presets":[{"name":"Découvrir l’équipe"}]}
+{"name":"Découvrir l’équipe","settings":[{"type":"text","id":"script_text","label":"Texte manuscrit","default":"Découvrir"},{"type":"text","id":"title","label":"Titre principal","default":"L’ÉQUIPE"}],"max_blocks":5,"blocks":[{"type":"portrait","name":"Portrait","settings":[{"type":"image_picker","id":"photo","label":"Portrait"},{"type":"text","id":"name","label":"Prénom"},{"type":"textarea","id":"role","label":"Rôle"}]}],"presets":[{"name":"Découvrir l’équipe"}]}
 {% endschema %}
