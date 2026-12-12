@@ -91,6 +91,33 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "image_kNFNwm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-26.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_KjQ7qE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-ext_1.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_zYUAXG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-39.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
         }
       },
       "block_order": [
@@ -99,7 +126,10 @@
         "img3",
         "img4",
         "img5",
-        "img6"
+        "img6",
+        "image_kNFNwm",
+        "image_KjQ7qE",
+        "image_zYUAXG"
       ],
       "settings": {
         "title": "",
