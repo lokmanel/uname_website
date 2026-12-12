@@ -12,10 +12,12 @@
   {% endif %}
 </section>
 <script> (function(){const root=document.currentScript.previousElementSibling;const v=root.querySelector("video");if(!v)return;v.muted=true;v.defaultMuted=true;v.playsInline=true;v.controls=false;const start=()=>v.play().catch(()=>{});v.addEventListener("canplay",start,{once:true});start();})(); </script>
+<script> (function(){const root=document.currentScript.previousElementSibling.previousElementSibling;const v=root.querySelector("video");if(!v)return;const bg=v.cloneNode(true);bg.className="home-intro-video__backdrop";bg.muted=true;bg.defaultMuted=true;bg.setAttribute("aria-hidden","true");root.insertBefore(bg,v);const sync=()=>{if(Math.abs(bg.currentTime-v.currentTime)>.2)bg.currentTime=v.currentTime;if(v.paused)bg.pause();else bg.play().catch(()=>{});};v.addEventListener("playing",sync);v.addEventListener("pause",sync);v.addEventListener("seeked",sync);v.addEventListener("timeupdate",sync);})(); </script>
 <style>
   .home-intro-video{position:relative;height:100vh;height:100dvh;min-height:0;overflow:hidden;background:#2c211c}
   .home-intro-video__media,.home-intro-video__empty,.home-intro-video__shade{position:absolute;inset:0;width:100%;height:100%}
-  .home-intro-video__media{object-fit:cover;object-position:center}
+  .home-intro-video__backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(32px) brightness(.85);transform:scale(1.12);pointer-events:none}
+  .home-intro-video__media{object-fit:contain;object-position:center}
   .home-intro-video__shade{background:linear-gradient(180deg,rgba(0,0,0,.02) 45%,rgba(0,0,0,.28))}
   .home-intro-video__empty{background:#2c211c}
   .home-intro-video__content{position:absolute;inset:auto 0 8%;display:flex;justify-content:center}
