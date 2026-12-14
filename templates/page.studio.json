@@ -61,17 +61,17 @@
     },
     "approche": {
       "type": "approche",
+      "custom_css": [
+        ".section-approche__text p + p {margin-top: 1em;}"
+      ],
       "settings": {
         "script_text": "notre",
         "title": "APPROCHE",
-        "content": "<p>UNAMÉ est né à Marseille. Nous aimons les lieux qui ont déjà une histoire, les matières qui se patinent et les détails qu’on remarque en prenant le temps. Quand nous découvrons un espace, nous regardons d’abord ce qui lui donne son caractère et ce qui pourrait changer la façon d’y vivre. Parfois, c’est une circulation à repenser. Parfois, une lumière à retrouver ou des tomettes à conserver.</p><p>C’est de là que part le projet : de ce que le lieu raconte déjà et de la vie qu’on a envie d’y mener.</p><p>On aime les tomettes patinées, les meubles chinés et les détails qu’on découvre en regardant un lieu de plus près. Une poignée ancienne, un bois marqué par le temps ou une couleur retrouvée sous une couche de peinture peuvent suffire à donner une direction au projet.</p>",
+        "content": "<p>UNAMÉ est né à Marseille. Quand on découvre un lieu, on regarde d’abord ce qui lui donne son caractère et ce qui pourrait changer la façon d’y vivre. Parfois, il suffit de repenser une circulation pour retrouver de la lumière. Parfois, ce sont des tomettes patinées ou une couleur retrouvée sous une couche de peinture qui donnent sa direction au projet.</p><p>On part de ce qui existe et de la vie que vous imaginez dans ce lieu. On dessine une banquette pour donner un usage à un renfoncement, on associe un agencement sur mesure à un meuble chiné, on choisit des matières qui se patineront avec le temps. De la conception aux travaux, on veille à ce que ces choix se retrouvent jusque dans les détails de finition.</p><p>On s’intéresse aussi à ce qui se passe avant et après les travaux. Il y a le moment où l’on visite un lieu et où l’on commence à s’y projeter, celui où l’on choisit les meubles qui en feront un chez-soi, et parfois celui où l’on décide de le revendre. C’est vers cet accompagnement plus global qu’on souhaite faire grandir UNAMÉ, en ouvrant à terme notre univers au mobilier chiné et à l’immobilier.</p>",
         "text_size": 20,
         "content_width": 750,
         "text_align": "center"
-      },
-      "custom_css": [
-        ".section-approche__text p + p { margin-top: 1em; }"
-      ]
+      }
     }
   },
   "order": [
