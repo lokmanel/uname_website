@@ -9,24 +9,6 @@
  */
 {
   "sections": {
-    "project_choices": {
-      "type": "hero-split",
-      "settings": {
-        "text_size": 16,
-        "panel1_image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
-        "panel1_script": "les",
-        "panel1_title": "RÉALISATIONS",
-        "panel1_text": "",
-        "panel1_link": "/pages/projets#realisations",
-        "panel1_cta": "découvrir",
-        "panel2_image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
-        "panel2_script": "les",
-        "panel2_title": "PROJETS EN COURS",
-        "panel2_text": "",
-        "panel2_link": "shopify://pages/travaux",
-        "panel2_cta": "découvrir"
-      }
-    },
     "gallery": {
       "type": "gallery",
       "blocks": {
@@ -194,7 +176,7 @@
       ],
       "settings": {
         "title": "Les réalisations",
-        "description": "<p>Chaque lieu a son point de départ. Une lumière à retrouver, des tomettes à préserver, une pièce à ouvrir pour mieux y vivre.</p>",
+        "description": "<p>Chaque lieu a son point de départ. Une lumière à retrouver, des tomettes à préserver, une pièce à ouvrir pour mieux y vivre. À partir de ces détails, on repense les espaces, on choisit les matières et on dessine les aménagements qui rendront le quotidien plus simple. Ces projets racontent autant le caractère des lieux que la manière dont leurs habitants ont choisi de se les approprier.</p>",
         "desc_size": 20,
         "desc_width": 650,
         "desc_align": "left",
@@ -205,7 +187,6 @@
     }
   },
   "order": [
-    "project_choices",
     "gallery"
   ]
 }
