@@ -49,7 +49,7 @@
 }
 </style>
 <section class="section-project-header">
-  <div class="section-project-header__inner"{% if project_photo_width != blank %} style="width: var(--project-photo-width) !important; margin-inline: auto !important;"{% endif %}>
+  <div class="section-project-header__inner"{% if project_photo_width != blank %} style="width: var(--work-content-width, var(--project-photo-width)) !important; margin-inline: auto !important;"{% endif %}>
     {%- if section.settings.title != blank -%}
       <h1 class="section-project-header__title">{{ section.settings.title }}</h1>
     {%- endif -%}

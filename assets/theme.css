@@ -2048,3 +2048,7 @@ body,
   background-image: var(--paper-grain);
   background-blend-mode: soft-light;
 }
+
+@media (min-width: 1024px) {
+  .is-work-project.is-castellet { --work-content-width: 68%; }
+}
