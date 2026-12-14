@@ -41,7 +41,8 @@
         "title": "Moodboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.16.00.png",
         "image_size": 100,
-        "blend_paper": true
+        "blend_paper": true,
+        "intro_text": "<p>Le projet s’articule autour d’une palette de matières nobles et intemporelles, où les nuances naturelles dialoguent avec la singularité de la pierre de lave.</p>"
       }
     },
     "equipes_bRHHCP": {
@@ -62,7 +63,7 @@
       "name": "Galerie",
       "settings": {
         "title": "Approche 3D",
-        "description": "<p>Le projet s’articule autour d’une palette de matières nobles et intemporelles, où les nuances naturelles dialoguent avec la singularité de la pierre de lave. Les lignes épurées et la générosité des volumes dessinent un intérieur aux accents méditerranéens, mêlant élégance, douceur et caractère. Une atmosphère raffinée, en continuité avec la végétation environnante.</p>",
+        "description": "<p>Les lignes épurées et la générosité des volumes dessinent un intérieur aux accents méditerranéens, mêlant élégance, douceur et caractère. Une atmosphère raffinée, en continuité avec la végétation environnante.</p>",
         "desc_size": 15,
         "desc_width": 570,
         "desc_align": "left",

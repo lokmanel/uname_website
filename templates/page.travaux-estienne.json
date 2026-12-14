@@ -41,7 +41,8 @@
         "title": "Moodboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_22.44.26.png",
         "image_size": 80,
-        "blend_paper": true
+        "blend_paper": true,
+        "intro_text": "<p>Inspiré des univers mid-century et des années 70, le projet mêle teintes profondes, lignes graphiques et pièces fortes à des détails plus minimalistes et techniques.&nbsp;</p>"
       }
     },
     "equipes_PaJyrY": {
@@ -59,7 +60,7 @@
       "name": "Galerie",
       "settings": {
         "title": "Approche 3D",
-        "description": "<p>L’aménagement a été entièrement repensé pour fluidifier les circulations, valoriser les volumes et renforcer le lien avec la cour extérieure. Inspiré des univers mid-century et des années 70, le projet mêle teintes profondes, lignes graphiques et pièces fortes à des détails plus minimalistes et techniques.&nbsp;</p>",
+        "description": "<p>L’aménagement a été entièrement repensé pour fluidifier les circulations, valoriser les volumes et renforcer le lien avec la cour extérieure.</p>",
         "desc_size": 21,
         "desc_width": 570,
         "desc_align": "left",
