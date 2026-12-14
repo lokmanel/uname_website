@@ -9,6 +9,24 @@
  */
 {
   "sections": {
+    "project_choices": {
+      "type": "hero-split",
+      "settings": {
+        "text_size": 16,
+        "panel1_image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
+        "panel1_script": "les",
+        "panel1_title": "RÉALISATIONS",
+        "panel1_text": "",
+        "panel1_link": "/pages/projets#realisations",
+        "panel1_cta": "découvrir",
+        "panel2_image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
+        "panel2_script": "les",
+        "panel2_title": "PROJETS EN COURS",
+        "panel2_text": "",
+        "panel2_link": "shopify://pages/travaux",
+        "panel2_cta": "découvrir"
+      }
+    },
     "gallery": {
       "type": "gallery",
       "blocks": {
@@ -184,37 +202,9 @@
         "padding_bottom": 96,
         "image_size": 100
       }
-    },
-    "project_intro": {
-      "type": "approche",
-      "settings": {
-        "script_text": "les",
-        "title": "PROJETS",
-        "content": "<p>Des lieux imaginés, transformés et habités.</p>",
-        "text_size": 20,
-        "content_width": 750,
-        "text_align": "center"
-      }
-    },
-    "project_choices": {
-      "type": "hero-split",
-      "settings": {
-        "text_size": 16,
-        "panel1_image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
-        "panel1_script": "les",
-        "panel1_title": "RÉALISATIONS",
-        "panel1_link": "/pages/projets#realisations",
-        "panel1_cta": "découvrir",
-        "panel2_image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
-        "panel2_script": "les",
-        "panel2_title": "PROJETS EN COURS",
-        "panel2_link": "shopify://pages/travaux",
-        "panel2_cta": "découvrir"
-      }
     }
   },
   "order": [
-    "project_intro",
     "project_choices",
     "gallery"
   ]
