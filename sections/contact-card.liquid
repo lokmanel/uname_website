@@ -16,6 +16,7 @@
       {%- assign logo_key = 'logo_' | append: i -%}
       {%- assign script_key = 'script_' | append: i -%}
       {%- assign email_key = 'email_' | append: i -%}
+      {%- assign phone_key = 'phone_' | append: i -%}
       {%- assign address_key = 'address_' | append: i -%}
 
       <div class="contact-card">
@@ -39,6 +40,12 @@
         {%- if section.settings[email_key] != blank -%}
           <a class="contact-card__email" href="mailto:{{ section.settings[email_key] }}">
             {{ section.settings[email_key] }}
+          </a>
+        {%- endif -%}
+
+        {%- if section.settings[phone_key] != blank -%}
+          <a class="contact-card__email" href="tel:{{ section.settings[phone_key] | remove: ' ' | escape }}">
+            {{ section.settings[phone_key] | escape }}
           </a>
         {%- endif -%}
 
@@ -107,6 +114,7 @@
       "default": 14
     },
     { "type": "header", "content": "Bloc 1" },
+    { "type": "text", "id": "phone_1", "label": "Téléphone Studio" },
     {
       "type": "image_picker",
       "id": "logo_1",
@@ -131,6 +139,7 @@
       "default": "22 rue Saint-Jacques, 13006 Marseille"
     },
     { "type": "header", "content": "Bloc 2" },
+    { "type": "text", "id": "phone_2", "label": "Téléphone Travaux" },
     {
       "type": "image_picker",
       "id": "logo_2",

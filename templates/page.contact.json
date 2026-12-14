@@ -19,9 +19,11 @@
         "address_size": 14,
         "script_1": "Studio",
         "email_1": "contact@unamestudio.fr",
+        "phone_1": "06 45 49 79 93",
         "address_1": "22 rue Saint-Jacques, 13006 Marseille",
         "script_2": "Travaux",
         "email_2": "contact@unametravaux.fr",
+        "phone_2": "06 23 66 63 10",
         "address_2": "22 rue Saint-Jacques, 13006 Marseille"
       }
     },
