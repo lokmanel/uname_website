@@ -11,7 +11,13 @@
   {%- endif -%}
 
   {%- if section.blocks.size > 0 -%}
-    <div class="gallery-grid" style="--img-size: {{ section.settings.image_size | default: 100 }}%;">
+    {% if section.settings.horizontal %}
+      <div class="gallery-strip__controls">
+        <button type="button" aria-label="Photos précédentes" aria-controls="GalleryStrip-{{ section.id }}" onclick="this.parentElement.nextElementSibling.scrollBy({left: -this.parentElement.nextElementSibling.clientWidth * .7})">←</button>
+        <button type="button" aria-label="Photos suivantes" aria-controls="GalleryStrip-{{ section.id }}" onclick="this.parentElement.nextElementSibling.scrollBy({left: this.parentElement.nextElementSibling.clientWidth * .7})">→</button>
+      </div>
+    {% endif %}
+    <div class="gallery-grid{% if section.settings.horizontal %} gallery-strip{% endif %}"{% if section.settings.horizontal %} id="GalleryStrip-{{ section.id }}" tabindex="0" role="region" aria-label="Galerie photos du projet"{% endif %} style="--img-size: {{ section.settings.image_size | default: 100 }}%;">
       {%- for block in section.blocks -%}
         <div class="gallery-grid__item gallery-grid__item--{{ forloop.index }}" {{ block.shopify_attributes }}>
           <a
@@ -47,6 +53,22 @@
   {%- endif -%}
 </section>
 
+{% if section.settings.horizontal %}
+  {% style %}
+    #shopify-section-{{ section.id }} .gallery-strip__controls { display:flex; justify-content:flex-end; gap:12px; margin-bottom:12px; }
+    #shopify-section-{{ section.id }} .gallery-strip__controls button { min-width:44px; min-height:44px; border:1px solid currentColor; border-radius:50%; background:transparent; color:inherit; font-size:22px; cursor:pointer; }
+    #shopify-section-{{ section.id }} .gallery-strip { display:flex; width:100% !important; height:clamp(280px,62vh,740px); gap:12px; overflow-x:auto; scroll-snap-type:x proximity; scroll-behavior:smooth; }
+    #shopify-section-{{ section.id }} .gallery-strip .gallery-grid__item { flex:none; height:100%; min-width:0; scroll-snap-align:start; background:transparent; }
+    #shopify-section-{{ section.id }} .gallery-strip .gallery-grid__link img { width:auto; height:100%; max-width:none; transform:none; }
+    @media (max-width: 749px) {
+      #shopify-section-{{ section.id }} .gallery-strip { height:clamp(220px,70vw,420px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #shopify-section-{{ section.id }} .gallery-strip { scroll-behavior:auto; }
+    }
+  {% endstyle %}
+{% endif %}
+
 {% schema %}
 {
   "name": "Galerie",
@@ -80,6 +102,7 @@
     }
   ],
   "settings": [
+    { "type": "checkbox", "id": "horizontal", "label": "Galerie horizontale", "default": false },
     {
       "type": "text",
       "id": "title",

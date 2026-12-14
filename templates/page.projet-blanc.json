@@ -29,7 +29,8 @@
         "image_1": "shopify://shop_images/Firefly.png",
         "image_2": "shopify://shop_images/Chloe-sejour.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "moodboard": {
       "type": "equipes",
@@ -95,9 +96,23 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "intro_photo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Firefly.png"
+          }
+        },
+        "intro_photo_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-sejour.png"
+          }
         }
       },
       "block_order": [
+        "intro_photo_1",
+        "intro_photo_2",
         "img1",
         "img2",
         "img3",
@@ -113,7 +128,8 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true
       }
     },
     "duo_2": {
@@ -292,9 +308,9 @@
   },
   "order": [
     "header",
+    "gallery",
     "duo",
     "moodboard",
-    "gallery",
     "duo_2",
     "gallery_rGpXf8",
     "project_duo_jMpqLq",
