@@ -41,8 +41,7 @@
         "title": "Moodboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.16.00.png",
         "image_size": 100,
-        "blend_paper": true,
-        "intro_text": "<p>Le projet s’articule autour d’une palette de matières nobles et intemporelles, où les nuances naturelles dialoguent avec la singularité de la pierre de lave.</p>"
+        "blend_paper": true
       }
     },
     "equipes_bRHHCP": {
