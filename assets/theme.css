@@ -1970,9 +1970,9 @@ ul, ol { list-style: none; }
   [id$="__project_choices"] .hero-split__title { font-size: clamp(26px, 7vw, 36px); }
 }
 
-#projets-en-cours .section-gallery__header { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: var(--sp-md); align-items: start; }
+#projets-en-cours .section-gallery__header { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: var(--sp-md); align-items: center; }
 #projets-en-cours .section-gallery__title { font-size: clamp(4rem, 10vw, 12rem); line-height: 0.9; white-space: normal; min-width: 0; margin-right: 0; }
-#projets-en-cours .section-gallery__desc { min-width: 0; }
+#projets-en-cours .section-gallery__desc { min-width: 0; padding-top: 0; }
 @media (max-width: 767px) {
   #projets-en-cours .section-gallery__header { grid-template-columns: minmax(0, 1fr); }
   #projets-en-cours .section-gallery__title { font-size: clamp(32px, 10vw, 46px); line-height: 1.08; }
