@@ -10,7 +10,6 @@
       {% if label != blank and link != blank %}
         <a href="{{ link }}">{{ label | escape }} <span aria-hidden="true">↗</span></a>
       {% endif %}
-      <button type="button" hidden>Pause</button>
     </div>
   </div>
 </div>
@@ -18,26 +17,20 @@
   (() => {
     const root = document.currentScript.previousElementSibling;
     const video = root.querySelector('video');
-    const button = root.querySelector('button');
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    let paused = motion.matches;
     let visible = false;
     function update() {
-      button.textContent = paused ? 'Animer le moodboard' : 'Pause';
-      button.classList.toggle('uname-moodboard__pause', !paused)
-      if (paused || !visible) video.pause();
+      if (motion.matches || !visible) video.pause();
       else {
         video.muted = true;
-        video.play().catch(() => { video.controls = true; });
+        video.play().catch(() => {});
       }
     }
     new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
       update();
     }).observe(video);
-    button.hidden = false;
-    button.addEventListener('click', () => { paused = !paused; update(); });
-    motion.addEventListener('change', () => { paused = motion.matches; update(); });
+    motion.addEventListener('change', update);
     update();
   })();
 </script>
@@ -47,8 +40,6 @@
   .uname-moodboard video{display:block;width:100%;height:auto;aspect-ratio:3/10}
   .uname-moodboard__overlay{position:sticky;top:0;height:100svh;display:grid;place-items:center;pointer-events:none;text-align:center}
   .uname-moodboard h1{font:400 clamp(3.6rem,10vw,8rem)/.87 Georgia,serif;letter-spacing:-.08em;margin:0 0 .24em;color:inherit;text-shadow:0 1px 5px rgba(246,242,232,.75)}
-  .uname-moodboard a,.uname-moodboard button{pointer-events:auto;color:inherit;border:1px solid rgba(35,27,22,.55);border-radius:999px;background:rgba(246,242,232,.72);padding:.7em 1.25em;text-decoration:none}
-  .uname-moodboard button:not([hidden]){display:block;margin:.75rem auto 0;font:inherit;font-size:.8rem;cursor:pointer}
+  .uname-moodboard a{pointer-events:auto;color:inherit;border:1px solid rgba(35,27,22,.55);border-radius:999px;background:rgba(246,242,232,.72);padding:.7em 1.25em;text-decoration:none}
   .uname-moodboard :focus-visible{outline:2px solid;outline-offset:3px}
-  .uname-moodboard__identity button.uname-moodboard__pause:not(:focus-visible){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
 </style>
