@@ -1,3 +1,7 @@
+{% style %}
+  .contact-card__phone { text-decoration: none; }
+  .contact-card__phone:hover { text-decoration: underline; }
+{% endstyle %}
 <section class="section-contact" style="--cc-logo-h: {{ section.settings.logo_height | default: 56 }}px; --cc-script-size: {{ section.settings.script_size | default: 38 }}px; --cc-email-size: {{ section.settings.email_size | default: 18 }}px; --cc-address-size: {{ section.settings.address_size | default: 14 }}px;">
   {%- if section.settings.background != blank -%}
     <img
@@ -43,14 +47,15 @@
           </a>
         {%- endif -%}
 
-        {%- if section.settings[phone_key] != blank -%}
-          <a class="contact-card__email" href="tel:{{ section.settings[phone_key] | remove: ' ' | escape }}">
-            {{ section.settings[phone_key] | escape }}
-          </a>
-        {%- endif -%}
 
         {%- if section.settings[address_key] != blank -%}
           <p class="contact-card__address">{{ section.settings[address_key] }}</p>
+        {%- endif -%}
+
+        {%- if section.settings[phone_key] != blank -%}
+          <a class="contact-card__address contact-card__phone" href="tel:{{ section.settings[phone_key] | remove: ' ' | escape }}">
+            {{ section.settings[phone_key] | escape }}
+          </a>
         {%- endif -%}
       </div>
 
