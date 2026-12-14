@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "travaux": {
+      "type": "service-block",
+      "settings": {
+        "title": "Travaux",
+        "reverse": false,
+        "images_ratio": "3 / 2",
+        "project_name_1": "",
+        "link_1": "",
+        "image_2": "shopify://shop_images/WhatsApp_Image_2026-12-02_at_12.42.13.jpg",
+        "project_name_2": "",
+        "link_2": "",
+        "image_3": "shopify://shop_images/WhatsApp_Image_2026-12-02_at_12.42.13_1.jpg",
+        "project_name_3": "",
+        "link_3": "",
+        "description": "<p><strong>Faire passer le projet du dessin à la réalisation.</strong></p><p>UNAMÉ Travaux réalise aussi bien les projets conçus par le Studio que ceux pour lesquels vous avez déjà des plans. L’entreprise coordonne les artisans et veille à la mise en œuvre, avec une attention particulière aux détails de finition.</p><p>Vous pouvez nous confier l’ensemble du projet pour être accompagnés par un interlocuteur principal, de la conception à la livraison. Vous restez libre de choisir l’entreprise qui réalisera vos travaux.</p>",
+        "desc_size": 15,
+        "text_align": "left",
+        "text_position": "bottom",
+        "btn_text": "Parlons de votre projet",
+        "btn_url": "shopify://pages/contact"
+      }
+    }
+  },
+  "order": [
+    "travaux"
+  ]
+}

@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "audit": {
+      "type": "service-block",
+      "settings": {
+        "title": "Audit",
+        "reverse": false,
+        "images_ratio": "3 / 2",
+        "image_1": "shopify://shop_images/9R1A3255.jpg",
+        "project_name_1": "",
+        "link_1": "",
+        "image_2": "shopify://shop_images/9R1A3268_9fed5f4d-1498-435f-a97e-1c6f2fe3cca7.jpg",
+        "project_name_2": "",
+        "link_2": "",
+        "project_name_3": "",
+        "link_3": "",
+        "description": "<p><strong>Un premier regard pour donner une direction à votre projet.</strong></p><p>Avant un achat, pour débloquer un plan ou repenser une pièce avec un budget défini, nous ciblons la question qui vous fera avancer. Selon vos besoins, le travail peut prendre la forme d’une esquisse, de pistes d’aménagement ou d’une sélection de matières et de mobilier.</p><p>Vous repartez avec une direction claire et des idées concrètes pour la suite. Les plans techniques relèvent de la mission de conception.</p>",
+        "desc_size": 16,
+        "text_align": "left",
+        "text_position": "bottom",
+        "btn_text": "Parlons de votre projet",
+        "btn_url": "shopify://pages/contact"
+      }
+    }
+  },
+  "order": [
+    "audit"
+  ]
+}
