@@ -1,3 +1,4 @@
+{% if section.settings.moodboard_video != blank %}\n  {% render "home-moodboard", video: section.settings.moodboard_video, label: section.settings.cta_label, link: section.settings.cta_link %}\n{% else %}
 {%- assign intro_video = section.settings.video -%}
 {%- assign poster = intro_video.preview_image -%}
 {%- assign mp4_sources = intro_video.sources | where: 'format', 'mp4' -%}
@@ -63,10 +64,12 @@
   .home-intro-video__link:hover{background:#fff;color:#1a1a1a}
   @media(max-width:749px){.home-intro-video{height:100vh;height:100dvh}.home-intro-video__media{object-position:center}.home-intro-video__content{bottom:7%}}
 </style>
+{% endif %}
 {% schema %}
 {
   "name": "Intro vidéo",
   "settings": [
+    {"type":"video","id":"moodboard_video","label":"Vidéo du moodboard vertical"},
     {
       "type": "video",
       "id": "video",
