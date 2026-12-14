@@ -56,11 +56,14 @@
         "hotspot_7geMQH"
       ],
       "settings": {
-        "image": "shopify://shop_images/Femme_de_dos_entre_les_rideaux_creme.png"
+        "image": "shopify://shop_images/Femme_s_eloignant_dans_le_passage_carrele.png"
       }
     },
     "approche": {
       "type": "approche",
+      "custom_css": [
+        ".section-approche__text p + p {margin-top: 1em;}"
+      ],
       "settings": {
         "script_text": "notre",
         "title": "APPROCHE",
@@ -68,10 +71,7 @@
         "text_size": 20,
         "content_width": 750,
         "text_align": "center"
-      },
-      "custom_css": [
-        ".section-approche__text p + p { margin-top: 1em; }"
-      ]
+      }
     }
   },
   "order": [
