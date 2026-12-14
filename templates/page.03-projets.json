@@ -16,11 +16,13 @@
         "panel1_image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
         "panel1_script": "les",
         "panel1_title": "RÉALISATIONS",
+        "panel1_text": "",
         "panel1_link": "/pages/realisations",
         "panel1_cta": "",
-        "panel2_image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
+        "panel2_image": "shopify://shop_images/ROUX_-_RDV_5.png",
         "panel2_script": "les",
         "panel2_title": "PROJETS EN COURS",
+        "panel2_text": "",
         "panel2_link": "/pages/travaux",
         "panel2_cta": ""
       }
