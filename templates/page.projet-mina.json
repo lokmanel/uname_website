@@ -1,0 +1,158 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "header": {
+      "type": "project-header",
+      "settings": {
+        "title": "Mina",
+        "description": "<p>Rénovation complète & restructuration – 60 m²</p><p>Au cœur d’un immeuble des années 70, cet appartement a été entièrement repensé pour y insuffler l’esprit des intérieurs méditerranéens.</p><p>Le dialogue des matières naturelles constitue le fil conducteur du projet : la douceur des enduits à la chaux, les nuances de la terre cuite brute et les lignes organiques de l’architecture intérieure.</p><p>Pensée comme un élément architectural à part entière, la bibliothèque sur mesure intègre des claustras en terre cuite qui rythment et structurent l’espace.</p>",
+        "desc_size": 20,
+        "desc_width": 760,
+        "desc_align": "left"
+      }
+    },
+    "duo": {
+      "type": "project-duo",
+      "settings": {
+        "image_1": "shopify://shop_images/IMG_0508.jpg",
+        "image_2": "shopify://shop_images/IMG_0526.jpg",
+        "image_size": 80
+      }
+    },
+    "moodboard": {
+      "type": "equipes",
+      "settings": {
+        "title": "",
+        "image": "shopify://shop_images/IMG_0533.jpg",
+        "image_size": 80
+      }
+    },
+    "gallery_aFyHhC": {
+      "type": "gallery",
+      "blocks": {
+        "image_Xzb7Bf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0511.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_BWhqdr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0495.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_b3jp3q": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0516.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_Xzb7Bf",
+        "image_BWhqdr",
+        "image_b3jp3q"
+      ],
+      "settings": {
+        "title": "",
+        "description": "",
+        "desc_size": 20,
+        "desc_width": 480,
+        "desc_align": "left",
+        "padding_top": 64,
+        "padding_bottom": 96,
+        "image_size": 80
+      }
+    },
+    "project_duo_wkrqR3": {
+      "type": "project-duo",
+      "settings": {
+        "image_1": "shopify://shop_images/IMG_0554.jpg",
+        "image_2": "shopify://shop_images/IMG_0547.jpg",
+        "image_size": 80
+      }
+    },
+    "gallery_AKytnf": {
+      "type": "gallery",
+      "blocks": {
+        "image_Qy3dCQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0557.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_QRBzzd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0561.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "image_9cqya4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0589.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_Qy3dCQ",
+        "image_QRBzzd",
+        "image_9cqya4"
+      ],
+      "settings": {
+        "title": "",
+        "description": "",
+        "desc_size": 20,
+        "desc_width": 480,
+        "desc_align": "left",
+        "padding_top": 64,
+        "padding_bottom": 96,
+        "image_size": 80
+      }
+    },
+    "project_duo_7VbWet": {
+      "type": "project-duo",
+      "settings": {
+        "image_1": "shopify://shop_images/IMG_0578.jpg",
+        "image_2": "shopify://shop_images/IMG_0538_651117e2-a0ac-4581-b137-bb031498cd72.jpg",
+        "image_size": 80
+      }
+    }
+  },
+  "order": [
+    "header",
+    "duo",
+    "moodboard",
+    "gallery_aFyHhC",
+    "project_duo_wkrqR3",
+    "gallery_AKytnf",
+    "project_duo_7VbWet"
+  ]
+}
