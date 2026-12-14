@@ -1,18 +1,47 @@
+{%- assign intro_video = section.settings.video -%}
+{%- assign poster = intro_video.preview_image -%}
+{%- assign mp4_sources = intro_video.sources | where: 'format', 'mp4' -%}
 <section class="home-intro-video" aria-label="UNAMÉ Studio">
-  {% if section.settings.video != blank %}
-    <video class="home-intro-video__media" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true">{% for source in section.settings.video.sources %}{% if source.format == 'mp4' %}<source src="{{ source.url | escape }}" type="video/mp4">{% endif %}{% endfor %}</video>
-  {% else %}
-    <video class="home-intro-video__media" autoplay muted loop playsinline preload="auto" aria-hidden="true" src="https://cdn.shopify.com/videos/c/o/v/28f5a303a6394f95879ca669d96e3fd5.mp4"></video>
+  {% if poster != blank %}
+    {{ poster | image_url: width: 1200 | image_tag: class: 'home-intro-video__backdrop', alt: '', loading: 'eager' }}
   {% endif %}
+  <video class="home-intro-video__media" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true"
+    {% if poster != blank %}poster="{{ poster | image_url: width: 1800 }}"{% endif %}>
+    {% for source in mp4_sources %}
+      <source src="{{ source.url | escape }}" type="video/mp4">
+    {% else %}
+      <source src="https://cdn.shopify.com/videos/c/o/v/28f5a303a6394f95879ca669d96e3fd5.mp4" type="video/mp4">
+    {% endfor %}
+  </video>
   <div class="home-intro-video__shade"></div>
+  <button class="home-intro-video__play home-intro-video__link" type="button" hidden>Lire la vidéo</button>
   {% if section.settings.cta_label != blank %}
     <div class="home-intro-video__content">
       <a class="home-intro-video__link" href="{{ section.settings.cta_link | default: '#hero-split' }}">{{ section.settings.cta_label | escape }}</a>
     </div>
   {% endif %}
 </section>
-<script> (function(){const root=document.currentScript.previousElementSibling;const v=root.querySelector("video");if(!v)return;v.muted=true;v.defaultMuted=true;v.playsInline=true;v.controls=false;const start=()=>v.play().catch(()=>{});v.addEventListener("canplay",start,{once:true});start();})(); </script>
-<script> (function(){const root=document.currentScript.previousElementSibling.previousElementSibling;const v=root.querySelector("video");if(!v)return;const bg=v.cloneNode(true);bg.className="home-intro-video__backdrop";bg.muted=true;bg.defaultMuted=true;bg.setAttribute("aria-hidden","true");root.insertBefore(bg,v);const sync=()=>{if(Math.abs(bg.currentTime-v.currentTime)>.2)bg.currentTime=v.currentTime;if(v.paused)bg.pause();else bg.play().catch(()=>{});};v.addEventListener("playing",sync);v.addEventListener("pause",sync);v.addEventListener("seeked",sync);v.addEventListener("timeupdate",sync);})(); </script>
+<script>
+  (() => {
+    const section = document.currentScript.previousElementSibling;
+    const video = section.querySelector('video');
+    const playButton = section.querySelector('button');
+    video.defaultMuted = true;
+    video.muted = true;
+
+    const play = async () => {
+      try {
+        await video.play();
+      } catch {
+        playButton.hidden = !video.paused;
+      }
+    };
+
+    video.addEventListener('playing', () => { playButton.hidden = true; });
+    playButton.addEventListener('click', play);
+    play();
+  })();
+</script>
 <style>
   .home-intro-video{position:relative;height:100vh;height:100dvh;min-height:0;overflow:hidden;background:#2c211c}
   .home-intro-video__media,.home-intro-video__empty,.home-intro-video__shade{position:absolute;inset:0;width:100%;height:100%}
@@ -22,6 +51,8 @@
   .home-intro-video__empty{background:#2c211c}
   .home-intro-video__content{position:absolute;inset:auto 0 8%;display:flex;justify-content:center}
   .home-intro-video__link{display:inline-flex;align-items:center;justify-content:center;padding:15px 32px;border:1px solid rgba(255,255,255,.8);border-radius:999px;color:#fff;text-decoration:none;transition:background .25s ease,color .25s ease}
+  .home-intro-video__play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(44,33,28,.65);cursor:pointer}
+  .home-intro-video__play[hidden]{display:none}
   .home-intro-video__link:hover{background:#fff;color:#1a1a1a}
   @media(max-width:749px){.home-intro-video{height:100vh;height:100dvh}.home-intro-video__media{object-position:center}.home-intro-video__content{bottom:7%}}
 </style>
