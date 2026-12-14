@@ -54,6 +54,25 @@
 </section>
 
 {% if section.settings.horizontal %}
+  <script>
+    (() => {
+      const strip = document.getElementById('GalleryStrip-{{ section.id }}');
+      if (!strip) return;
+
+      strip.addEventListener('wheel', (event) => {
+        if (event.ctrlKey || event.shiftKey || !event.cancelable || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
+
+        const maximum = strip.scrollWidth - strip.clientWidth;
+        const atStart = strip.scrollLeft <= 1;
+        const atEnd = strip.scrollLeft >= maximum - 1;
+        if (maximum <= 1 || (event.deltaY < 0 && atStart) || (event.deltaY > 0 && atEnd)) return;
+
+        const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? strip.clientWidth : 1;
+        event.preventDefault();
+        strip.scrollBy({ left: event.deltaY * unit, behavior: 'instant' });
+      }, { passive: false });
+    })();
+  </script>
   {% style %}
     #shopify-section-{{ section.id }} { --gallery-strip-offset: calc((100% - var(--project-column-width, 80%)) / 2); }
     #shopify-section-{{ section.id }} .section-gallery--full-strip { padding-inline: 0 !important; --gallery-strip-offset: 0%; }
