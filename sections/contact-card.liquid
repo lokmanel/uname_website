@@ -63,6 +63,11 @@
         <div class="section-contact__separator" aria-hidden="true"></div>
       {%- endif -%}
     {%- endfor -%}
+    {%- if template.suffix == "06-contact" -%}
+      <a class="section-contact__jump" href="#ecrire-votre-projet">
+        Parlons de votre projet <span aria-hidden="true">↓</span>
+      </a>
+    {%- endif -%}
 
   </div>
 </section>

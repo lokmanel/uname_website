@@ -1,4 +1,4 @@
-<section class="section-contact-form">
+<section class="section-contact-form"{% if template.suffix == "06-contact" %} id="ecrire-votre-projet" tabindex="-1"{% endif %}>
   <div class="section-contact-form__inner">
 
     {%- if section.settings.script != blank or section.settings.title != blank -%}

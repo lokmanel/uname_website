@@ -1972,3 +1972,23 @@ ul, ol { list-style: none; }
   #projets-en-cours .section-gallery__header { grid-template-columns: minmax(0, 1fr); }
   #projets-en-cours .section-gallery__title { font-size: clamp(32px, 10vw, 46px); }
 }
+
+.section-contact__jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: -12px;
+  padding: 10px 20px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--c-black);
+  background: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: background-color 180ms ease;
+}
+.section-contact__jump:hover { background: white; }
+.section-contact__jump:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+#ecrire-votre-projet { scroll-margin-top: var(--header-h); }
+@media (prefers-reduced-motion: reduce) {
+  html:has(#ecrire-votre-projet) { scroll-behavior: auto; }
+}
