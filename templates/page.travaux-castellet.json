@@ -49,7 +49,10 @@
         "title": "",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.29.09.png",
         "image_size": 80
-      }
+      },
+      "custom_css": [
+        ".section-equipes__image-wrap img { clip-path: inset(0 0 1.2% 1.5%); }"
+      ]
     },
     "gallery_NqkTeV": {
       "type": "gallery",
