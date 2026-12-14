@@ -419,7 +419,6 @@ ul, ol { list-style: none; }
   font-weight: 400;
   max-width: 480px;
   padding: 0 24px;
-  line-height: 1.6;
   color: #fff;
 }
 
@@ -595,7 +594,6 @@ ul, ol { list-style: none; }
   font-family: var(--f-body);
   font-size: 16px;
   font-weight: 400;
-  line-height: 26px;
   color: var(--c-black);
 }
 
@@ -811,7 +809,6 @@ ul, ol { list-style: none; }
   font-family: var(--f-body);
   font-size: 20px;
   font-weight: 400;
-  line-height: 30px;
   color: var(--c-black);
 }
 
@@ -839,6 +836,12 @@ ul, ol { list-style: none; }
   margin-right: 75px;
 }
 
+.hero-triple__text,
+.hero-split__text,
+.service-block__desc,
+.section-approche__text,
+.section-services__desc,
+.footer__contact-desc,
 .section-gallery__desc,
 .section-project-header__desc {
   line-height: 1.5;
@@ -972,7 +975,6 @@ ul, ol { list-style: none; }
   font-family: var(--f-body);
   font-size: 20px;
   font-weight: 400;
-  line-height: 30px;
   letter-spacing: 0;
   max-width: 480px;
   padding-bottom: var(--sp-sm);
@@ -1442,7 +1444,6 @@ ul, ol { list-style: none; }
   font-family: var(--f-body);
   font-size: 20px;
   font-weight: 400;
-  line-height: 30px;
   color: var(--c-footer-fg);
   margin-bottom: var(--sp-md);
 }
@@ -1847,7 +1848,7 @@ ul, ol { list-style: none; }
   /* Approche */
   .section-approche__script { font-size: 38px; margin-bottom: -7px; }
   .section-approche__title  { font-size: 26px; }
-  .section-approche__text   { font-size: 16px; line-height: 26px; }
+  .section-approche__text   { font-size: 16px; }
 
   /* Gallery & Services titres */
   .section-gallery__title,
