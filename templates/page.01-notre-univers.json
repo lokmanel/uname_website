@@ -18,7 +18,7 @@
             "label": "Les projets",
             "link": "shopify://pages/projets",
             "pos_x": 22,
-            "pos_y": 32
+            "pos_y": 46
           }
         },
         "hotspot_P8hhEt": {
@@ -26,8 +26,8 @@
           "settings": {
             "label": "Parler de mon projet",
             "link": "/pages/contact",
-            "pos_x": 60,
-            "pos_y": 50
+            "pos_x": 51,
+            "pos_y": 63
           }
         },
         "hs2": {
@@ -36,7 +36,7 @@
             "label": "L’équipe",
             "link": "/pages/equipe",
             "pos_x": 82,
-            "pos_y": 28
+            "pos_y": 35
           }
         },
         "hotspot_7geMQH": {
@@ -44,8 +44,8 @@
           "settings": {
             "label": "Nos prestations",
             "link": "/pages/agence-1",
-            "pos_x": 43,
-            "pos_y": 67
+            "pos_x": 34,
+            "pos_y": 83
           }
         }
       },
