@@ -81,7 +81,8 @@
       ],
       "settings": {
         "script_text": "",
-        "title": ""
+        "title": "",
+        "grid_width": 80
       }
     }
   },

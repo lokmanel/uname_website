@@ -23,6 +23,12 @@
   .uname-team__title { text-align:center; font-weight:400; font-size:clamp(28px,4vw,48px); line-height:1; margin:0 0 32px; }
   .uname-team__title span { display:block; font-family: Canora, Georgia, serif; font-weight:400; }
   .uname-team__grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:clamp(10px,1.3vw,20px); }
+  @media(min-width:750px) {
+    #shopify-section-{{ section.id }} .uname-team__grid {
+      width: {{ section.settings.grid_width | default: 100 }}%;
+      margin-inline: auto;
+    }
+  }
   .uname-team figure { margin:0; }
   .uname-team__portrait { aspect-ratio:3/4; background:#ece8e3; overflow:hidden; }
   .uname-team__portrait img { width:100%; height:100%; object-fit:cover; }
@@ -35,5 +41,5 @@
   }
 </style>
 {% schema %}
-{"name":"Découvrir l’équipe","settings":[{"type":"text","id":"script_text","label":"Texte manuscrit","default":"Découvrir"},{"type":"text","id":"title","label":"Titre principal","default":"L’ÉQUIPE"}],"max_blocks":5,"blocks":[{"type":"portrait","name":"Portrait","settings":[{"type":"image_picker","id":"photo","label":"Portrait"},{"type":"text","id":"name","label":"Prénom"},{"type":"textarea","id":"role","label":"Rôle"}]}],"presets":[{"name":"Découvrir l’équipe"}]}
+{"name":"Découvrir l’équipe","settings":[{"type":"range","id":"grid_width","label":"Largeur de la rangée (%)","min":50,"max":100,"step":5,"default":100},{"type":"text","id":"script_text","label":"Texte manuscrit","default":"Découvrir"},{"type":"text","id":"title","label":"Titre principal","default":"L’ÉQUIPE"}],"max_blocks":5,"blocks":[{"type":"portrait","name":"Portrait","settings":[{"type":"image_picker","id":"photo","label":"Portrait"},{"type":"text","id":"name","label":"Prénom"},{"type":"textarea","id":"role","label":"Rôle"}]}],"presets":[{"name":"Découvrir l’équipe"}]}
 {% endschema %}
