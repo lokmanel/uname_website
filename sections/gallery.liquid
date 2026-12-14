@@ -69,7 +69,7 @@
 
         const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? strip.clientWidth : 1;
         event.preventDefault();
-        strip.scrollBy({ left: event.deltaY * unit, behavior: 'instant' });
+        strip.scrollBy({ left: Math.max(-65, Math.min(65, event.deltaY * unit * 0.4)), behavior: 'instant' });
       }, { passive: false });
     })();
   </script>
