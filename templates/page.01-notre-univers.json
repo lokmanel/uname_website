@@ -1,0 +1,81 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "studio-image": {
+      "type": "studio-image",
+      "blocks": {
+        "hs1": {
+          "type": "hotspot",
+          "settings": {
+            "label": "Les projets",
+            "link": "shopify://pages/projets",
+            "pos_x": 22,
+            "pos_y": 32
+          }
+        },
+        "hotspot_P8hhEt": {
+          "type": "hotspot",
+          "settings": {
+            "label": "Parler de mon projet",
+            "link": "/pages/contact",
+            "pos_x": 60,
+            "pos_y": 50
+          }
+        },
+        "hs2": {
+          "type": "hotspot",
+          "settings": {
+            "label": "L’équipe",
+            "link": "/pages/equipe",
+            "pos_x": 82,
+            "pos_y": 28
+          }
+        },
+        "hotspot_7geMQH": {
+          "type": "hotspot",
+          "settings": {
+            "label": "Nos prestations",
+            "link": "/pages/agence-1",
+            "pos_x": 43,
+            "pos_y": 67
+          }
+        }
+      },
+      "block_order": [
+        "hs1",
+        "hotspot_P8hhEt",
+        "hs2",
+        "hotspot_7geMQH"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Femme_de_dos_entre_les_rideaux_creme.png"
+      }
+    },
+    "approche": {
+      "type": "approche",
+      "settings": {
+        "script_text": "notre",
+        "title": "APPROCHE",
+        "content": "<p>UNAMÉ est né à Marseille. Nous aimons les lieux qui ont déjà une histoire, les matières qui se patinent et les détails qu’on remarque en prenant le temps. Quand nous découvrons un espace, nous regardons d’abord ce qui lui donne son caractère et ce qui pourrait changer la façon d’y vivre. Parfois, c’est une circulation à repenser. Parfois, une lumière à retrouver ou des tomettes à conserver.</p><p>C’est de là que part le projet : de ce que le lieu raconte déjà et de la vie qu’on a envie d’y mener.</p><p>On aime les tomettes patinées, les meubles chinés et les détails qu’on découvre en regardant un lieu de plus près. Une poignée ancienne, un bois marqué par le temps ou une couleur retrouvée sous une couche de peinture peuvent suffire à donner une direction au projet.</p>",
+        "text_size": 20,
+        "content_width": 750,
+        "text_align": "center"
+      },
+      "custom_css": [
+        ".section-approche__text p + p { margin-top: 1em; }"
+      ]
+    }
+  },
+  "order": [
+    "studio-image",
+    "approche"
+  ]
+}

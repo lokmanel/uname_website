@@ -1,0 +1,221 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gallery": {
+      "type": "gallery",
+      "blocks": {
+        "img1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
+            "alt": "",
+            "link": "shopify://pages/dejean",
+            "project_name": "Dejean"
+          }
+        },
+        "img2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Agrume_en_pot_piscine_turquoise.png",
+            "alt": "",
+            "link": "shopify://pages/longchamp",
+            "project_name": "Longchamp"
+          }
+        },
+        "img3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/INTERIEUR-EXTERIEUR_d944af72-2dc5-4f5d-829f-2b55382b3005.jpg",
+            "alt": "",
+            "link": "shopify://pages/endoume",
+            "project_name": "Endoume"
+          }
+        },
+        "img4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Cuisine_contemporaine_aux_niches_voutees.png",
+            "alt": "",
+            "link": "shopify://pages/senac",
+            "project_name": "Senac"
+          }
+        },
+        "img5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_202_w.jpg",
+            "alt": "",
+            "link": "shopify://pages/lices",
+            "project_name": "Lices"
+          }
+        },
+        "img6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_3.jpg",
+            "alt": "",
+            "link": "shopify://pages/lecques",
+            "project_name": "Lecques"
+          }
+        },
+        "image_zzXPQq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/UNAME_Rostand_Sejour11_95b1ee79-6913-4159-b044-fc2d75328155.jpg",
+            "alt": "",
+            "link": "shopify://pages/estrangin",
+            "project_name": "Estrangin"
+          }
+        },
+        "img7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/VALIER_1.webp",
+            "alt": "",
+            "link": "shopify://pages/valier",
+            "project_name": "Vallier"
+          }
+        },
+        "img8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-4_9d8f4c40-4cdf-4072-87c2-da8e80f69c2f.jpg",
+            "alt": "",
+            "link": "shopify://pages/gagliardo",
+            "project_name": "Gagliardo"
+          }
+        },
+        "image_AF8yck": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_77_808c573c-2ea0-4f64-95ca-65a54123a975.jpg",
+            "alt": "",
+            "link": "shopify://pages/fongate",
+            "project_name": "Fongate"
+          }
+        },
+        "image_CnrqXa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_TILSIT_4.jpg",
+            "alt": "",
+            "link": "shopify://pages/mila",
+            "project_name": "Tilsit"
+          }
+        },
+        "image_tM8jXm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_AUGUSTE_7_69a93f6d-f894-4af0-b1f1-cd1d91f46a4e.jpg",
+            "alt": "",
+            "link": "shopify://pages/auguste",
+            "project_name": "Auguste"
+          }
+        },
+        "image_blanc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-sejour.png",
+            "alt": "Projet Blanc",
+            "link": "shopify://pages/blanc",
+            "project_name": "Blanc"
+          }
+        },
+        "image_bompard": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/P1146450.jpg",
+            "alt": "Projet Bompard",
+            "link": "shopify://pages/bompard",
+            "project_name": "Bompard"
+          }
+        },
+        "image_mila": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0508.jpg",
+            "alt": "Projet Mila",
+            "link": "shopify://pages/mila-1",
+            "project_name": "Mila"
+          }
+        },
+        "image_meyreuil": {
+          "type": "image",
+          "settings": {
+            "alt": "",
+            "link": "shopify://pages/meyreuil",
+            "project_name": "Meyreuil"
+          }
+        }
+      },
+      "block_order": [
+        "img1",
+        "img2",
+        "img3",
+        "img4",
+        "img5",
+        "img6",
+        "image_zzXPQq",
+        "img7",
+        "img8",
+        "image_AF8yck",
+        "image_CnrqXa",
+        "image_tM8jXm",
+        "image_blanc",
+        "image_bompard",
+        "image_mila",
+        "image_meyreuil"
+      ],
+      "settings": {
+        "title": "Les réalisations",
+        "description": "<p>Des lieux qui ont pris vie, imaginés sur mesure pour celles et ceux qui les habitent.</p>",
+        "desc_size": 20,
+        "desc_width": 650,
+        "desc_align": "left",
+        "padding_top": 64,
+        "padding_bottom": 96,
+        "image_size": 100
+      }
+    },
+    "project_intro": {
+      "type": "approche",
+      "settings": {
+        "script_text": "les",
+        "title": "PROJETS",
+        "content": "<p>Des lieux imaginés, transformés et habités.</p>",
+        "text_size": 20,
+        "content_width": 750,
+        "text_align": "center"
+      }
+    },
+    "project_choices": {
+      "type": "hero-split",
+      "settings": {
+        "text_size": 16,
+        "panel1_image": "shopify://shop_images/Uname_Dejean_Cuisine4.webp",
+        "panel1_script": "les",
+        "panel1_title": "RÉALISATIONS",
+        "panel1_link": "/pages/projets#realisations",
+        "panel1_cta": "découvrir",
+        "panel2_image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
+        "panel2_script": "les",
+        "panel2_title": "PROJETS EN COURS",
+        "panel2_link": "shopify://pages/travaux",
+        "panel2_cta": "découvrir"
+      }
+    }
+  },
+  "order": [
+    "project_intro",
+    "project_choices",
+    "gallery"
+  ]
+}
