@@ -839,11 +839,15 @@ ul, ol { list-style: none; }
   margin-right: 75px;
 }
 
+.section-gallery__desc,
+.section-project-header__desc {
+  line-height: 1.5;
+}
+
 .section-gallery__desc {
   font-family: var(--f-body);
   font-size: 20px;
   font-weight: 400;
-  line-height: 30px;
   letter-spacing: 0;
   max-width: 480px;
   padding-top: 8px;
@@ -1082,7 +1086,6 @@ ul, ol { list-style: none; }
   font-family: var(--f-body);
   font-size: 20px;
   font-weight: 400;
-  line-height: 30px;
   letter-spacing: 0;
   max-width: 480px;
   padding-top: 8px;
