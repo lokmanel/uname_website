@@ -1998,3 +1998,20 @@ ul, ol { list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   html:has(#ecrire-votre-projet) { scroll-behavior: auto; }
 }
+
+/* Align the headings and media on work-in-progress project pages. */
+.is-work-project { --work-content-width: 80%; }
+.is-work-project--wide { --work-content-width: 100%; }
+
+.is-work-project .section-equipes__title,
+.is-work-project .section-equipes__image-wrap,
+.is-work-project .section-gallery__header,
+.is-work-project .gallery-grid,
+.is-work-project .section-project-duo__grid {
+  width: var(--work-content-width) !important;
+  margin-inline: auto;
+}
+
+@media (max-width: 768px) {
+  .is-work-project { --work-content-width: 100%; }
+}
