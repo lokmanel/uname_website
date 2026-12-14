@@ -1979,7 +1979,7 @@ ul, ol { list-style: none; }
   gap: 12px;
   margin-top: -12px;
   position: relative;
-  top: clamp(12px, 2.5vh, 30px);
+  top: clamp(20px, 5vh, 56px);
   padding: 10px 20px;
   border: 1px solid currentColor;
   border-radius: 999px;
