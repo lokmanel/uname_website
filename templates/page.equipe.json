@@ -18,7 +18,10 @@
         "text_size": 20,
         "content_width": 750,
         "text_align": "center"
-      }
+      },
+      "custom_css": [
+        ".section-approche { border-bottom: 0; }"
+      ]
     },
     "equipes_HRjJBM": {
       "type": "equipes",
