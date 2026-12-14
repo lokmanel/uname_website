@@ -1,4 +1,6 @@
-{% if section.settings.moodboard_video != blank %}\n  {% render "home-moodboard", video: section.settings.moodboard_video, label: section.settings.cta_label, link: section.settings.cta_link %}\n{% else %}
+{% if section.settings.moodboard_video != blank %}
+  {% render "home-moodboard", video: section.settings.moodboard_video, label: section.settings.cta_label, link: section.settings.cta_link %}
+{% else %}
 {%- assign intro_video = section.settings.video -%}
 {%- assign poster = intro_video.preview_image -%}
 {%- assign mp4_sources = intro_video.sources | where: 'format', 'mp4' -%}
