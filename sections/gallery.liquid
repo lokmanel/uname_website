@@ -84,7 +84,8 @@
     #shopify-section-{{ section.id }} .gallery-strip .gallery-grid__link img { width:auto; height:100%; max-width:none; transform:none; }
     @media (max-width: 768px) {
       #shopify-section-{{ section.id }} { --gallery-strip-offset: 0%; }
-      #shopify-section-{{ section.id }} .gallery-strip { height:clamp(220px,70vw,420px); }
+      #shopify-section-{{ section.id }} .gallery-strip { height:clamp(220px,70vw,420px); scroll-snap-type:x mandatory; }
+      #shopify-section-{{ section.id }} .gallery-strip .gallery-grid__item { scroll-snap-stop:always; }
     }
     @media (prefers-reduced-motion: reduce) {
       #shopify-section-{{ section.id }} .gallery-strip { scroll-behavior:auto; }
