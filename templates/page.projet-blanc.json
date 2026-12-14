@@ -17,7 +17,11 @@
         "desc_size": 18,
         "desc_width": 770,
         "desc_align": "left"
-      }
+      },
+      "custom_css": [
+        ".section-project-header .section-project-header__desc { max-width: 100% !important; }",
+        "@media (max-width: 768px) { .section-project-header .section-project-header__inner { width: 100%; } }"
+      ]
     },
     "duo": {
       "type": "project-duo",
@@ -91,33 +95,6 @@
             "link": "",
             "project_name": ""
           }
-        },
-        "image_kNFNwm": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ROUCAS-26.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_KjQ7qE": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Chloe-ext_1.png",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
-        },
-        "image_zYUAXG": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ROUCAS-39.jpg",
-            "alt": "",
-            "link": "",
-            "project_name": ""
-          }
         }
       },
       "block_order": [
@@ -126,10 +103,7 @@
         "img3",
         "img4",
         "img5",
-        "img6",
-        "image_kNFNwm",
-        "image_KjQ7qE",
-        "image_zYUAXG"
+        "img6"
       ],
       "settings": {
         "title": "",
