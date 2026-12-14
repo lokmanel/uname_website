@@ -13,14 +13,16 @@
       "type": "project-header",
       "settings": {
         "title": "Blanc",
-        "description": "<p>Au pied de Notre-Dame de la Garde, une maison ancienne de 160 m² entièrement repensée et surélevée pour ouvrir de nouvelles perspectives sur Marseille, la Méditerranée et les îles.</p><p>Le projet s’articule autour d’une organisation inversée : les espaces nuit, intimistes et enveloppants, prennent place au niveau inférieur, tandis que les pièces de vie se déploient à l’étage, dans le prolongement d’une terrasse panoramique.&nbsp;</p><p>Un escalier sculptural en béton relie ces deux univers, entre l’esprit d’un cocon et celui d’une cabane perchée au-dessus de la ville. Un lieu de vie pensé comme un refuge, à la fois ouvert sur Marseille et à l’abri de son effervescence.</p>",
+        "description": "",
         "desc_size": 18,
         "desc_width": 770,
         "desc_align": "left"
       },
       "custom_css": [
         ".section-project-header .section-project-header__desc { max-width: 100% !important; }",
-        "@media (max-width: 768px) { .section-project-header .section-project-header__inner { width: 100%; } }"
+        "@media (max-width: 768px) { .section-project-header .section-project-header__inner { width: 100%; } }",
+        ".section-project-header { padding-top: clamp(24px, 4vw, 56px); }",
+        ".section-project-header__title { font-size: clamp(3rem, 6vw, 6rem); }"
       ]
     },
     "duo": {
@@ -285,7 +287,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80,
-        "horizontal": true
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "duo_2": {
@@ -464,11 +467,27 @@
         "image_size": 80
       },
       "disabled": true
+    },
+    "project_description": {
+      "type": "project-header",
+      "settings": {
+        "title": "",
+        "description": "<p>Au pied de Notre-Dame de la Garde, une maison ancienne de 160 m² entièrement repensée et surélevée pour ouvrir de nouvelles perspectives sur Marseille, la Méditerranée et les îles.</p><p>Le projet s’articule autour d’une organisation inversée : les espaces nuit, intimistes et enveloppants, prennent place au niveau inférieur, tandis que les pièces de vie se déploient à l’étage, dans le prolongement d’une terrasse panoramique.&nbsp;</p><p>Un escalier sculptural en béton relie ces deux univers, entre l’esprit d’un cocon et celui d’une cabane perchée au-dessus de la ville. Un lieu de vie pensé comme un refuge, à la fois ouvert sur Marseille et à l’abri de son effervescence.</p>",
+        "desc_size": 18,
+        "desc_width": 770,
+        "desc_align": "left"
+      },
+      "custom_css": [
+        ".section-project-header .section-project-header__desc { max-width: 100% !important; }",
+        "@media (max-width: 768px) { .section-project-header .section-project-header__inner { width: 100%; } }",
+        ".section-project-header { padding-top: 0; }"
+      ]
     }
   },
   "order": [
     "header",
     "gallery",
+    "project_description",
     "duo",
     "moodboard",
     "duo_2",
