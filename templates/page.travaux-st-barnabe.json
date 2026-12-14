@@ -34,7 +34,7 @@
       "type": "equipes",
       "name": "Les équipes",
       "settings": {
-        "title": "Moodboard",
+        "title": "Intentions",
         "image": "shopify://shop_images/Design_sans_titre_3.webp",
         "image_size": 100,
         "blend_paper": true
