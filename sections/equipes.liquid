@@ -1,4 +1,5 @@
 <style>
+  .section-equipes__image-wrap--paper { mix-blend-mode: multiply; }
   #shopify-section-{{ section.id }} .section-equipes__image-wrap {
     width: var(--img-size, 100%);
     max-width: 100%;
@@ -37,7 +38,7 @@
     </h2>
   {%- endif -%}
 
-  <div class="section-equipes__image-wrap" style="--img-size: {{ section.settings.image_size | default: 100 }}%;">
+  <div class="section-equipes__image-wrap{% if section.settings.blend_paper %} section-equipes__image-wrap--paper{% endif %}" style="--img-size: {{ section.settings.image_size | default: 100 }}%;">
     {%- if section.settings.image != blank -%}
       <img
         src="{{ section.settings.image | image_url: width: 2400 }}"
@@ -57,6 +58,7 @@
   "name": "Les équipes",
   "tag": "section",
   "settings": [
+    { "type": "checkbox", "id": "blend_paper", "label": "Fond clair fondu dans le fond du site", "default": false },
     {
       "type": "text",
       "id": "title",

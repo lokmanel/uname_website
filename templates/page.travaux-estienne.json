@@ -30,7 +30,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Plans_architecturaux_avant-apres_murs_blancs-5.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_J7tbna": {
@@ -39,7 +40,8 @@
       "settings": {
         "title": "Moodboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_22.44.26.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_PaJyrY": {
@@ -48,7 +50,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_23.19.37.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "gallery_m7rCaK": {

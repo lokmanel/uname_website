@@ -30,7 +30,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Plans_architecturaux_avant-apres_en_traits_fins-3.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_MekEh7": {
@@ -39,7 +40,8 @@
       "settings": {
         "title": "Moodboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.16.00.png",
-        "image_size": 100
+        "image_size": 100,
+        "blend_paper": true
       }
     },
     "equipes_bRHHCP": {
@@ -48,7 +50,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.29.09.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       },
       "custom_css": [
         ".section-equipes__image-wrap img { clip-path: inset(0 0 1.2% 1.5%); }"

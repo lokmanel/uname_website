@@ -30,7 +30,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Plans_architecturaux_avant-apres_elegants.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_zDG68x": {
@@ -39,7 +40,8 @@
       "settings": {
         "title": "Mooboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.08.07.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_zjiTwJ": {
@@ -48,7 +50,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-08_a_22.09.14.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "gallery_EpnWVR": {

@@ -30,7 +30,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Plans_avant-apres_murs_blancs_au_trait_fin-4.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_fBQjX9": {
@@ -40,7 +41,8 @@
       "settings": {
         "title": "Moodboard",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.45.22.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "equipes_BNX3EB": {
@@ -49,7 +51,8 @@
       "settings": {
         "title": "",
         "image": "shopify://shop_images/Capture_d_ecran_2026-12-07_a_21.53.56.png",
-        "image_size": 80
+        "image_size": 80,
+        "blend_paper": true
       }
     },
     "gallery": {
