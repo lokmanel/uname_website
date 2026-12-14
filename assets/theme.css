@@ -189,6 +189,7 @@ ul, ol { list-style: none; }
 }
 
 .header__logo img {
+  mix-blend-mode: multiply;
   height: 44px;
   width: auto;
 }
