@@ -24,6 +24,7 @@
     let visible = false;
     function update() {
       button.textContent = paused ? 'Animer le moodboard' : 'Pause';
+      button.classList.toggle('uname-moodboard__pause', !paused)
       if (paused || !visible) video.pause();
       else {
         video.muted = true;
@@ -49,4 +50,5 @@
   .uname-moodboard a,.uname-moodboard button{pointer-events:auto;color:inherit;border:1px solid rgba(35,27,22,.55);border-radius:999px;background:rgba(246,242,232,.72);padding:.7em 1.25em;text-decoration:none}
   .uname-moodboard button:not([hidden]){display:block;margin:.75rem auto 0;font:inherit;font-size:.8rem;cursor:pointer}
   .uname-moodboard :focus-visible{outline:2px solid;outline-offset:3px}
+  .uname-moodboard__identity button.uname-moodboard__pause:not(:focus-visible){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
 </style>
