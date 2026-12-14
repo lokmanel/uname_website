@@ -17,19 +17,19 @@
         "panel1_script": "l'",
         "panel1_title": "AUDIT",
         "panel1_text": "",
-        "panel1_link": "/pages/audit",
+        "panel1_link":  "#audit",
         "panel1_cta": "",
         "panel2_image": "shopify://shop_images/9R1A3268.jpg",
         "panel2_script": "la",
         "panel2_title": "CONCEPTION",
         "panel2_text": "",
-        "panel2_link": "/pages/conception",
+        "panel2_link":  "#conception",
         "panel2_cta": "",
         "panel3_image": "shopify://shop_images/9R1A3157.jpg",
         "panel3_script": "les",
         "panel3_title": "TRAVAUX",
         "panel3_text": "",
-        "panel3_link": "/pages/prestation-travaux",
+        "panel3_link":  "#travaux",
         "panel3_cta": ""
       }
     },
@@ -64,7 +64,8 @@
         "text_align": "left",
         "text_position": "bottom",
         "btn_text": "Parlons de votre projet",
-        "btn_url": "shopify://pages/contact"
+        "btn_url": "shopify://pages/contact",
+        "anchor_id": "audit"
       }
     },
     "conception": {
@@ -86,7 +87,8 @@
         "text_align": "right",
         "text_position": "bottom",
         "btn_text": "Parlons de votre projet",
-        "btn_url": "shopify://pages/contact"
+        "btn_url": "shopify://pages/contact",
+        "anchor_id": "conception"
       }
     },
     "travaux": {
@@ -108,7 +110,8 @@
         "text_align": "left",
         "text_position": "bottom",
         "btn_text": "Parlons de votre projet",
-        "btn_url": "shopify://pages/contact"
+        "btn_url": "shopify://pages/contact",
+        "anchor_id": "travaux"
       }
     },
     "contact_form_mfPEtJ": {
