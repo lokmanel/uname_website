@@ -83,7 +83,10 @@
         "script_text": "",
         "title": "",
         "grid_width": 80
-      }
+      },
+      "custom_css": [
+        ".uname-team { padding-top: clamp(16px, 3.3vw, 48px); }"
+      ]
     }
   },
   "order": [

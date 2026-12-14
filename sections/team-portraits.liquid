@@ -1,5 +1,7 @@
 <section id="equipe" class="uname-team">
-  <h2 class="uname-team__title"><span>{{ section.settings.script_text | escape }}</span> {{ section.settings.title | escape }}</h2>
+  {% if section.settings.script_text != blank or section.settings.title != blank %}
+    <h2 class="uname-team__title"><span>{{ section.settings.script_text | escape }}</span> {{ section.settings.title | escape }}</h2>
+  {% endif %}
   <div class="uname-team__grid">
     {% for block in section.blocks %}
       {% if block.settings.photo != blank or request.design_mode %}
