@@ -20,7 +20,8 @@
         "text_align": "center"
       },
       "custom_css": [
-        ".section-approche { border-bottom: 0; }"
+        ".section-approche { border-bottom: 0; }",
+        ".section-approche__text p + p { margin-top: 1em; }"
       ]
     },
     "equipes_HRjJBM": {
