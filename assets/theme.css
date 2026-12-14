@@ -1394,7 +1394,7 @@ ul, ol { list-style: none; }
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--sp-xl) var(--gutter);
+  padding: clamp(32px, 4vw, 64px) var(--gutter);
   border-right: 2px solid var(--c-footer-fg);
 }
 
@@ -1428,7 +1428,7 @@ ul, ol { list-style: none; }
 
 /* Colonne droite — contact */
 .footer__col--contact {
-  padding: var(--sp-xl) var(--gutter);
+  padding: clamp(32px, 4vw, 64px) var(--gutter);
 }
 
 .footer__contact-title {
@@ -2014,4 +2014,23 @@ ul, ol { list-style: none; }
 
 @media (max-width: 768px) {
   .is-work-project { --work-content-width: 100%; }
+}
+
+.footer__project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  margin-bottom: var(--sp-md);
+  padding: 10px 20px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--c-footer-fg);
+  text-decoration: none;
+}
+
+.footer__project-link:hover,
+.footer__project-link:focus-visible {
+  background: var(--c-footer-fg);
+  color: var(--c-footer-bg);
 }

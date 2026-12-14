@@ -7,9 +7,6 @@
       <nav aria-label="Navigation pied de page">
         <ul class="footer__nav-list">
           {%- for link in linklists[section.settings.footer_menu].links -%}
-            {%- comment -%} Boutique masquée tant que la boutique n'est pas lancée {%- endcomment -%}
-            {%- assign link_title = link.title | strip | downcase -%}
-            {%- if link_title == 'boutique' -%}{%- continue -%}{%- endif -%}
             <li>
               <a class="footer__nav-link" href="{{ link.url }}">{{ link.title }}</a>
             </li>
@@ -26,6 +23,10 @@
       {%- if section.settings.contact_desc != blank -%}
         <div class="footer__contact-desc" style="font-size: {{ section.settings.contact_desc_size | default: 16 }}px; text-align: {{ section.settings.contact_desc_align | default: 'left' }};">{{ section.settings.contact_desc }}</div>
       {%- endif -%}
+
+      <a class="footer__project-link" href="{{ pages.contact.url | default: '/pages/contact' }}#ecrire-votre-projet">
+        Parlons de votre projet <span aria-hidden="true">↗</span>
+      </a>
 
       {%- if section.settings.show_newsletter != false -%}
         {%- form 'customer', id: 'footer-newsletter-form' -%}
@@ -122,7 +123,7 @@
       "type": "richtext",
       "id": "contact_desc",
       "label": "Description contact",
-      "default": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>"
+      "default": "<p>Vous avez un projet en tête ? Racontez-nous ce que vous imaginez.</p>"
     },
     {
       "type": "range",

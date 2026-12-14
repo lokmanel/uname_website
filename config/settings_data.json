@@ -30,10 +30,10 @@
         "settings": {
           "footer_menu": "uname-navigation-v2",
           "contact_title": "Écrivez-nous",
-          "contact_desc": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+          "contact_desc": "<p>Vous avez un projet en tête ? Racontez-nous ce que vous imaginez.</p>",
           "contact_desc_size": 16,
           "contact_desc_align": "left",
-          "show_newsletter": true,
+          "show_newsletter": false,
           "facebook_url": "https://youtube.fr",
           "linkedin_url": "https://youtube.fr",
           "instagram_url": "https://youtube.fr",
