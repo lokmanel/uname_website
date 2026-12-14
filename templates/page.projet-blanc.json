@@ -21,7 +21,8 @@
       "custom_css": [
         ".section-project-header .section-project-header__desc { max-width: 100% !important; }",
         "@media (max-width: 768px) { .section-project-header .section-project-header__inner { width: 100%; } }",
-        ".section-project-header__inner { --project-column-width: 100%; }"
+        ".section-project-header__inner { --project-column-width: 100%; }",
+        "@media (min-width: 769px) { .section-project-header__desc { width: min(100%, var(--blanc-intro-width, 68%)); } }"
       ]
     },
     "duo": {

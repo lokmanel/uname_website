@@ -59,6 +59,23 @@
       const strip = document.getElementById('GalleryStrip-{{ section.id }}');
       if (!strip) return;
 
+      {% if template.suffix == 'projet-blanc' %}
+        const main = strip.closest('main');
+        const intro = main?.querySelector('.section-project-header__desc');
+        const secondPhoto = strip.children[1];
+        if (intro && secondPhoto) {
+          const alignIntro = () => {
+            const end = secondPhoto.getBoundingClientRect().right + strip.scrollLeft;
+            const width = end - intro.getBoundingClientRect().left;
+            if (width > 0) intro.style.setProperty('--blanc-intro-width', width + 'px');
+          };
+          const observer = new ResizeObserver(alignIntro);
+          observer.observe(strip);
+          observer.observe(secondPhoto);
+          alignIntro();
+        }
+      {% endif %}
+
       strip.addEventListener('wheel', (event) => {
         if (event.ctrlKey || event.shiftKey || !event.cancelable || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
 
