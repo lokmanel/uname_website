@@ -1,5 +1,5 @@
 {% if section.settings.moodboard_video != blank %}
-  {% render "home-moodboard", video: section.settings.moodboard_video, label: section.settings.cta_label, link: section.settings.cta_link %}
+  {% render "home-moodboard", video: section.settings.moodboard_video, source_url: section.settings.moodboard_source_url, label: section.settings.cta_label, link: section.settings.cta_link %}
 {% else %}
 {%- assign intro_video = section.settings.video -%}
 {%- assign poster = intro_video.preview_image -%}
@@ -72,6 +72,7 @@
   "name": "Intro vidéo",
   "settings": [
     {"type":"video","id":"moodboard_video","label":"Vidéo du moodboard vertical"},
+    {"type":"url","id":"moodboard_source_url","label":"MP4 du moodboard en pleine résolution"},
     {
       "type": "video",
       "id": "video",

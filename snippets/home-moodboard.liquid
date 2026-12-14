@@ -1,5 +1,9 @@
 <div class="uname-moodboard">
+  {% if source_url != blank %}
+    <video src="{{ source_url | escape }}" poster="{{ video.preview_image | image_url: width: 1200 }}" muted loop playsinline preload="metadata"></video>
+  {% else %}
   {{ video | video_tag: muted: true, loop: true, playsinline: true, preload: 'none', image_size: '960x' }}
+  {% endif %}
   <div class="uname-moodboard__overlay">
     <div>
       <h1>UNAMÉ</h1>
