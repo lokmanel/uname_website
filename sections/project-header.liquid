@@ -1,3 +1,20 @@
+{%- liquid
+  assign project_photo_width = blank
+  if template.suffix contains 'projet-' or template.suffix contains 'travaux-'
+    assign project_photo_width = '80%'
+    if template.suffix == 'travaux-sauve' or template.suffix == 'travaux-st-barnabe'
+      assign project_photo_width = '100%'
+    endif
+  endif
+-%}
+{%- if project_photo_width != blank -%}
+  {% style %}
+    #shopify-section-{{ section.id }} { --project-photo-width: {{ project_photo_width }}; }
+    @media (max-width: 768px) {
+      #shopify-section-{{ section.id }} { --project-photo-width: 100%; }
+    }
+  {% endstyle %}
+{%- endif -%}
 <style>
 .section-project-header {
   padding-bottom: 25px;
@@ -32,12 +49,12 @@
 }
 </style>
 <section class="section-project-header">
-  <div class="section-project-header__inner">
+  <div class="section-project-header__inner"{% if project_photo_width != blank %} style="width: var(--project-photo-width) !important; margin-inline: auto !important;"{% endif %}>
     {%- if section.settings.title != blank -%}
       <h1 class="section-project-header__title">{{ section.settings.title }}</h1>
     {%- endif -%}
     {%- if section.settings.description != blank -%}
-      <div class="section-project-header__desc" style="font-size: {{ section.settings.desc_size | default: 20 }}px; max-width: {{ section.settings.desc_width | default: 480 }}px; text-align: {{ section.settings.desc_align | default: 'left' }};">{{ section.settings.description }}</div>
+      <div class="section-project-header__desc" style="font-size: {{ section.settings.desc_size | default: 20 }}px; {% if project_photo_width != blank %}max-width: 100% !important;{% else %}max-width: {{ section.settings.desc_width | default: 480 }}px;{% endif %} text-align: {{ section.settings.desc_align | default: 'left' }};">{{ section.settings.description }}</div>
     {%- endif -%}
   </div>
 </section>
