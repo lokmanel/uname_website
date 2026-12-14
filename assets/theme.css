@@ -1978,15 +1978,17 @@ ul, ol { list-style: none; }
   align-items: center;
   gap: 12px;
   margin-top: -12px;
+  position: relative;
+  top: clamp(12px, 2.5vh, 30px);
   padding: 10px 20px;
   border: 1px solid currentColor;
   border-radius: 999px;
   color: var(--c-black);
-  background: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.24);
   text-decoration: none;
   transition: background-color 180ms ease;
 }
-.section-contact__jump:hover { background: white; }
+.section-contact__jump:hover { background: rgba(255, 255, 255, 0.42); }
 .section-contact__jump:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 #ecrire-votre-projet { scroll-margin-top: var(--header-h); }
 @media (prefers-reduced-motion: reduce) {
