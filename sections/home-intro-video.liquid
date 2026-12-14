@@ -37,6 +37,13 @@
       }
     };
 
+    const resumeWhenVisible = () => {
+      if (!document.hidden && video.paused) play();
+    };
+
+    window.addEventListener('pageshow', resumeWhenVisible);
+    document.addEventListener('visibilitychange', resumeWhenVisible);
+    video.addEventListener('canplay', resumeWhenVisible, { once: true });
     video.addEventListener('playing', () => { playButton.hidden = true; });
     playButton.addEventListener('click', play);
     play();
