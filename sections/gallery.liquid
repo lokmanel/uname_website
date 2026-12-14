@@ -59,7 +59,7 @@
       const strip = document.getElementById('GalleryStrip-{{ section.id }}');
       if (!strip) return;
 
-      {% if template.suffix == 'projet-blanc' %}
+      {% if template.suffix contains 'projet-' and section.settings.horizontal_full_width %}
         const main = strip.closest('main');
         const intro = main?.querySelector('.section-project-header__desc');
         const secondPhoto = strip.children[1];
@@ -78,6 +78,12 @@
     })();
   </script>
   {% style %}
+    {% if template.suffix contains 'projet-' and section.settings.horizontal_full_width %}
+      @media (min-width: 769px) {
+        main:has(#GalleryStrip-{{ section.id }}) .section-project-header__inner { --project-column-width: 100%; }
+        main:has(#GalleryStrip-{{ section.id }}) .section-project-header__desc { width: min(100%, var(--blanc-intro-width, 68%)); }
+      }
+    {% endif %}
     #shopify-section-{{ section.id }} { --gallery-strip-offset: calc((100% - var(--project-column-width, 80%)) / 2); }
     #shopify-section-{{ section.id }} .section-gallery--full-strip { padding-inline: 0 !important; --gallery-strip-offset: 0%; }
     #shopify-section-{{ section.id }} .section-gallery--full-strip .gallery-strip__controls { padding-inline: var(--gutter); }

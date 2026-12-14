@@ -25,7 +25,8 @@
         "image_1": "shopify://shop_images/IMG_0508.jpg",
         "image_2": "shopify://shop_images/IMG_0526.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "moodboard": {
       "type": "equipes",
@@ -33,12 +34,31 @@
         "title": "",
         "image": "shopify://shop_images/IMG_0533.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_aFyHhC": {
       "type": "gallery",
       "blocks": {
-        "image_Xzb7Bf": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0508.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0526.jpg"
+          }
+        },
+        "strip_moodboard_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0533.jpg"
+          }
+        },
+        "strip_gallery_aFyHhC_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/IMG_0511.jpg",
@@ -47,7 +67,7 @@
             "project_name": ""
           }
         },
-        "image_BWhqdr": {
+        "strip_gallery_aFyHhC_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/IMG_0495.jpg",
@@ -56,7 +76,7 @@
             "project_name": ""
           }
         },
-        "image_b3jp3q": {
+        "strip_gallery_aFyHhC_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/IMG_0516.jpg",
@@ -64,12 +84,73 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_wkrqR3_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0554.jpg"
+          }
+        },
+        "strip_project_duo_wkrqR3_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0547.jpg"
+          }
+        },
+        "strip_gallery_AKytnf_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0557.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_AKytnf_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0561.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_AKytnf_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0589.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_project_duo_7VbWet_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0578.jpg"
+          }
+        },
+        "strip_project_duo_7VbWet_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0538_651117e2-a0ac-4581-b137-bb031498cd72.jpg"
+          }
         }
       },
       "block_order": [
-        "image_Xzb7Bf",
-        "image_BWhqdr",
-        "image_b3jp3q"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_moodboard_0",
+        "strip_gallery_aFyHhC_0",
+        "strip_gallery_aFyHhC_1",
+        "strip_gallery_aFyHhC_2",
+        "strip_project_duo_wkrqR3_0",
+        "strip_project_duo_wkrqR3_1",
+        "strip_gallery_AKytnf_0",
+        "strip_gallery_AKytnf_1",
+        "strip_gallery_AKytnf_2",
+        "strip_project_duo_7VbWet_0",
+        "strip_project_duo_7VbWet_1"
       ],
       "settings": {
         "title": "",
@@ -79,7 +160,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_wkrqR3": {
@@ -88,7 +171,8 @@
         "image_1": "shopify://shop_images/IMG_0554.jpg",
         "image_2": "shopify://shop_images/IMG_0547.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_AKytnf": {
       "type": "gallery",
@@ -135,7 +219,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_7VbWet": {
       "type": "project-duo",
@@ -143,14 +228,15 @@
         "image_1": "shopify://shop_images/IMG_0578.jpg",
         "image_2": "shopify://shop_images/IMG_0538_651117e2-a0ac-4581-b137-bb031498cd72.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
+    "gallery_aFyHhC",
     "duo",
     "moodboard",
-    "gallery_aFyHhC",
     "project_duo_wkrqR3",
     "gallery_AKytnf",
     "project_duo_7VbWet"

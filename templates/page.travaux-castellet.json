@@ -68,8 +68,84 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 64,
-        "image_size": 80
-      }
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
+      },
+      "blocks": {
+        "strip_equipes_8FFYRf_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-4.png"
+          }
+        },
+        "strip_project_duo_fzyzFj_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-5.png"
+          }
+        },
+        "strip_project_duo_fzyzFj_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-6.png"
+          }
+        },
+        "strip_equipes_QqGak9_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-8.png"
+          }
+        },
+        "strip_project_duo_bWPqaJ_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-9.png"
+          }
+        },
+        "strip_project_duo_bWPqaJ_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-10.png"
+          }
+        },
+        "strip_equipes_rehHJb_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-7.png"
+          }
+        },
+        "strip_project_duo_gAUVyc_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-12.png"
+          }
+        },
+        "strip_project_duo_gAUVyc_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-11.png"
+          }
+        },
+        "strip_equipes_AfdQez_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUX_-_RDV_5-3.png"
+          }
+        }
+      },
+      "block_order": [
+        "strip_equipes_8FFYRf_0",
+        "strip_project_duo_fzyzFj_0",
+        "strip_project_duo_fzyzFj_1",
+        "strip_equipes_QqGak9_0",
+        "strip_project_duo_bWPqaJ_0",
+        "strip_project_duo_bWPqaJ_1",
+        "strip_equipes_rehHJb_0",
+        "strip_project_duo_gAUVyc_0",
+        "strip_project_duo_gAUVyc_1",
+        "strip_equipes_AfdQez_0"
+      ]
     },
     "equipes_8FFYRf": {
       "type": "equipes",
@@ -78,7 +154,8 @@
         "title": "",
         "image": "shopify://shop_images/ROUX_-_RDV_5-4.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_fzyzFj": {
       "type": "project-duo",
@@ -87,7 +164,8 @@
         "image_1": "shopify://shop_images/ROUX_-_RDV_5-5.png",
         "image_2": "shopify://shop_images/ROUX_-_RDV_5-6.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_QqGak9": {
       "type": "equipes",
@@ -96,7 +174,8 @@
         "title": "",
         "image": "shopify://shop_images/ROUX_-_RDV_5-8.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_bWPqaJ": {
       "type": "project-duo",
@@ -105,7 +184,8 @@
         "image_1": "shopify://shop_images/ROUX_-_RDV_5-9.png",
         "image_2": "shopify://shop_images/ROUX_-_RDV_5-10.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_rehHJb": {
       "type": "equipes",
@@ -114,7 +194,8 @@
         "title": "",
         "image": "shopify://shop_images/ROUX_-_RDV_5-7.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_gAUVyc": {
       "type": "project-duo",
@@ -123,7 +204,8 @@
         "image_1": "shopify://shop_images/ROUX_-_RDV_5-12.png",
         "image_2": "shopify://shop_images/ROUX_-_RDV_5-11.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_AfdQez": {
       "type": "equipes",
@@ -132,7 +214,8 @@
         "title": "",
         "image": "shopify://shop_images/ROUX_-_RDV_5-3.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

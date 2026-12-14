@@ -25,7 +25,8 @@
         "image_1": "shopify://shop_images/UNAME_Rostand_Sejour9_0981821e-9528-4061-b98b-8e6d2c8949ad.jpg",
         "image_2": "shopify://shop_images/UNAME_Rostand_Sejour13_8f00293d-25c2-475f-9a46-4cec9ca75247.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_DbNAcz": {
       "type": "equipes",
@@ -34,12 +35,31 @@
         "title": "",
         "image": "shopify://shop_images/UNAME_Rostand_Sejour12_c32cb81d-fa0c-4e15-b949-5b26827a7cd3.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/UNAME_Rostand_Sejour9_0981821e-9528-4061-b98b-8e6d2c8949ad.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/UNAME_Rostand_Sejour13_8f00293d-25c2-475f-9a46-4cec9ca75247.jpg"
+          }
+        },
+        "strip_equipes_DbNAcz_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/UNAME_Rostand_Sejour12_c32cb81d-fa0c-4e15-b949-5b26827a7cd3.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/UNAME_Rostand_Sejour1_59fa8cbe-768d-4bb0-a020-72bf21e9c510.jpg",
@@ -48,7 +68,7 @@
             "project_name": ""
           }
         },
-        "img3": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Etageres_en_bois_vases_et_lampe.png",
@@ -57,7 +77,7 @@
             "project_name": ""
           }
         },
-        "img4": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Bas-relief_terracotta_agrandi_dans_l_alcove.png",
@@ -66,7 +86,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/UNAME_Rostand_Escalier1_8777e27f-4f7d-4bf5-801a-5d5253db0a9d.jpg",
@@ -75,7 +95,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/UNAME_Rostand_Sejour10_372787f8-55e5-4e68-854b-fd048a6769ce.jpg",
@@ -84,7 +104,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/UNAME_Rostand_Sejour11_95b1ee79-6913-4159-b044-fc2d75328155.jpg",
@@ -92,15 +112,32 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_JK8nxm_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Salle_de_bains_ocre_miroirs_jumeaux.png"
+          }
+        },
+        "strip_project_duo_JK8nxm_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Lit_en_lin_ivoire_elegance_decontractee.png"
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img3",
-        "img4",
-        "img5",
-        "img6",
-        "img8"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_equipes_DbNAcz_0",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_project_duo_JK8nxm_0",
+        "strip_project_duo_JK8nxm_1"
       ],
       "settings": {
         "title": "",
@@ -110,7 +147,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_JK8nxm": {
@@ -120,14 +159,15 @@
         "image_1": "shopify://shop_images/Salle_de_bains_ocre_miroirs_jumeaux.png",
         "image_2": "shopify://shop_images/Lit_en_lin_ivoire_elegance_decontractee.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
+    "gallery",
     "duo",
     "equipes_DbNAcz",
-    "gallery",
     "project_duo_JK8nxm"
   ]
 }

@@ -25,12 +25,25 @@
         "image_1": "shopify://shop_images/27.jpg",
         "image_2": "shopify://shop_images/12_e1eadb07-6499-40f0-a479-52088d7dbc74.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "galerie": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/27.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/12_e1eadb07-6499-40f0-a479-52088d7dbc74.jpg"
+          }
+        },
+        "strip_galerie_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/29.jpg",
@@ -39,7 +52,7 @@
             "project_name": ""
           }
         },
-        "img2": {
+        "strip_galerie_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/11.jpg",
@@ -48,7 +61,7 @@
             "project_name": ""
           }
         },
-        "img3": {
+        "strip_galerie_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/8.jpg",
@@ -57,7 +70,7 @@
             "project_name": ""
           }
         },
-        "img4": {
+        "strip_galerie_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/2.jpg",
@@ -66,7 +79,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_galerie_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/6.jpg",
@@ -75,7 +88,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_galerie_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/10_b1d76261-9a49-45b0-8091-293d149e26ec.jpg",
@@ -84,7 +97,7 @@
             "project_name": ""
           }
         },
-        "image_zQ94Gc": {
+        "strip_galerie_6": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/17_dbcf7577-a39c-4651-95de-c6d4dd018458.jpg",
@@ -93,7 +106,7 @@
             "project_name": ""
           }
         },
-        "image_QCPPGc": {
+        "strip_galerie_7": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/1.jpg",
@@ -102,7 +115,7 @@
             "project_name": ""
           }
         },
-        "image_xhNJj3": {
+        "strip_galerie_8": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/16_58149805-cfa4-4da6-81ef-af301022b243.jpg",
@@ -110,18 +123,64 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_9TqHBD_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/26.jpg"
+          }
+        },
+        "strip_project_duo_9TqHBD_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Capture_d_ecran_2026-12-14_a_13.04.00.png"
+          }
+        },
+        "strip_gallery_PTLNVi_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Capture_d_ecran_2026-12-14_a_13.04.13.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_PTLNVi_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/22.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_PTLNVi_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/9_9a8c905d-3607-42ac-b92d-8470a5cf88a9.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img2",
-        "img3",
-        "img4",
-        "img5",
-        "img6",
-        "image_zQ94Gc",
-        "image_QCPPGc",
-        "image_xhNJj3"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_galerie_0",
+        "strip_galerie_1",
+        "strip_galerie_2",
+        "strip_galerie_3",
+        "strip_galerie_4",
+        "strip_galerie_5",
+        "strip_galerie_6",
+        "strip_galerie_7",
+        "strip_galerie_8",
+        "strip_project_duo_9TqHBD_0",
+        "strip_project_duo_9TqHBD_1",
+        "strip_gallery_PTLNVi_0",
+        "strip_gallery_PTLNVi_1",
+        "strip_gallery_PTLNVi_2"
       ],
       "settings": {
         "title": "",
@@ -131,7 +190,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_9TqHBD": {
@@ -140,7 +201,8 @@
         "image_1": "shopify://shop_images/26.jpg",
         "image_2": "shopify://shop_images/Capture_d_ecran_2026-12-14_a_13.04.00.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_PTLNVi": {
       "type": "gallery",
@@ -187,13 +249,14 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "presentation",
-    "duo",
     "galerie",
+    "duo",
     "project_duo_9TqHBD",
     "gallery_PTLNVi"
   ]

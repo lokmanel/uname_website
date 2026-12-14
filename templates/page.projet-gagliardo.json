@@ -25,7 +25,8 @@
         "image_1": "shopify://shop_images/mc-unamestudio-g-2.jpg",
         "image_2": "shopify://shop_images/mc-unamestudio-g-6.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "moodboard": {
       "type": "equipes",
@@ -33,12 +34,31 @@
         "title": "",
         "image": "shopify://shop_images/mc-unamestudio-g-3.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-2.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-6.jpg"
+          }
+        },
+        "strip_moodboard_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-3.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Tentures_en_lin_ivoire_aux_palmiers.png",
@@ -47,7 +67,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/IMG_9587.jpg",
@@ -56,7 +76,7 @@
             "project_name": ""
           }
         },
-        "image_knej4g": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/IMG_9502.jpg",
@@ -65,7 +85,7 @@
             "project_name": ""
           }
         },
-        "image_NaiKHj": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/mc-unamestudio-g-1_c25e7f7f-4acf-41b3-aaf4-2973b043d368.jpg",
@@ -74,7 +94,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/mc-unamestudio-g-5_5cf04757-f42a-4079-b173-64ae4bfa4dfc.jpg",
@@ -83,7 +103,7 @@
             "project_name": ""
           }
         },
-        "image_JBtVn8": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/mc-unamestudio-g-10_db03180a-2d02-4762-a190-360d554a5ec3.jpg",
@@ -91,15 +111,99 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_equipes_dqaGdE_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9606.jpg"
+          }
+        },
+        "strip_gallery_HzxiHP_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9595.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HzxiHP_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9603_9d8a569c-e594-437f-ad46-71a9dec4a465.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HzxiHP_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9605.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HzxiHP_3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-14_6aedbb85-b712-423e-8b6a-cfd3a43defe3.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HzxiHP_4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-12_d4bcadb3-6ff0-4d90-88a4-e26f198fc06c.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HzxiHP_5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mc-unamestudio-g-15_78a0c022-aa3b-425c-a7b5-6da7c947b0da.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_project_duo_U9BrcP_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9572.jpg"
+          }
+        },
+        "strip_project_duo_U9BrcP_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9568.jpg"
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img7",
-        "image_knej4g",
-        "image_NaiKHj",
-        "img8",
-        "image_JBtVn8"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_moodboard_0",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_equipes_dqaGdE_0",
+        "strip_gallery_HzxiHP_0",
+        "strip_gallery_HzxiHP_1",
+        "strip_gallery_HzxiHP_2",
+        "strip_gallery_HzxiHP_3",
+        "strip_gallery_HzxiHP_4",
+        "strip_gallery_HzxiHP_5",
+        "strip_project_duo_U9BrcP_0",
+        "strip_project_duo_U9BrcP_1"
       ],
       "settings": {
         "title": "",
@@ -109,7 +213,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "equipes_dqaGdE": {
@@ -118,7 +224,8 @@
         "title": "",
         "image": "shopify://shop_images/IMG_9606.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_HzxiHP": {
       "type": "gallery",
@@ -195,7 +302,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_U9BrcP": {
       "type": "project-duo",
@@ -204,14 +312,15 @@
         "image_1": "shopify://shop_images/IMG_9572.jpg",
         "image_2": "shopify://shop_images/IMG_9568.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
+    "gallery",
     "duo",
     "moodboard",
-    "gallery",
     "equipes_dqaGdE",
     "gallery_HzxiHP",
     "project_duo_U9BrcP"

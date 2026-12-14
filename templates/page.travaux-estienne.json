@@ -65,8 +65,77 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
-      }
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
+      },
+      "blocks": {
+        "strip_equipes_Q4ULjd_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV5.png"
+          }
+        },
+        "strip_project_duo_eGELNW_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV4_3D.png"
+          }
+        },
+        "strip_project_duo_eGELNW_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV5-3.png"
+          }
+        },
+        "strip_equipes_yUzc4k_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV4_3D-3.png"
+          }
+        },
+        "strip_project_duo_kWfaA7_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV4_3D-5.png"
+          }
+        },
+        "strip_project_duo_kWfaA7_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV5-7.png"
+          }
+        },
+        "strip_equipes_wwnXqX_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV5-6.png"
+          }
+        },
+        "strip_project_duo_7LabJi_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV5-5.png"
+          }
+        },
+        "strip_project_duo_7LabJi_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ESTIENNE_RDV5-11.webp"
+          }
+        }
+      },
+      "block_order": [
+        "strip_equipes_Q4ULjd_0",
+        "strip_project_duo_eGELNW_0",
+        "strip_project_duo_eGELNW_1",
+        "strip_equipes_yUzc4k_0",
+        "strip_project_duo_kWfaA7_0",
+        "strip_project_duo_kWfaA7_1",
+        "strip_equipes_wwnXqX_0",
+        "strip_project_duo_7LabJi_0",
+        "strip_project_duo_7LabJi_1"
+      ]
     },
     "equipes_Q4ULjd": {
       "type": "equipes",
@@ -75,7 +144,8 @@
         "title": "",
         "image": "shopify://shop_images/ESTIENNE_RDV5.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_eGELNW": {
       "type": "project-duo",
@@ -84,7 +154,8 @@
         "image_1": "shopify://shop_images/ESTIENNE_RDV4_3D.png",
         "image_2": "shopify://shop_images/ESTIENNE_RDV5-3.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_yUzc4k": {
       "type": "equipes",
@@ -93,7 +164,8 @@
         "title": "",
         "image": "shopify://shop_images/ESTIENNE_RDV4_3D-3.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_kWfaA7": {
       "type": "project-duo",
@@ -102,7 +174,8 @@
         "image_1": "shopify://shop_images/ESTIENNE_RDV4_3D-5.png",
         "image_2": "shopify://shop_images/ESTIENNE_RDV5-7.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_wwnXqX": {
       "type": "equipes",
@@ -111,7 +184,8 @@
         "title": "",
         "image": "shopify://shop_images/ESTIENNE_RDV5-6.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_7LabJi": {
       "type": "project-duo",
@@ -120,7 +194,8 @@
         "image_1": "shopify://shop_images/ESTIENNE_RDV5-5.png",
         "image_2": "shopify://shop_images/ESTIENNE_RDV5-11.webp",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

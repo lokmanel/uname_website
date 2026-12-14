@@ -29,12 +29,25 @@
         "image_1": "shopify://shop_images/Uname_AUGUSTE_6_3607067b-9776-4b61-9050-2a6180c45957.jpg",
         "image_2": "shopify://shop_images/Uname_AUGUSTE_2_0f788235-8b86-4aad-b8ad-13c3905b3b0c.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_AUGUSTE_6_3607067b-9776-4b61-9050-2a6180c45957.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_AUGUSTE_2_0f788235-8b86-4aad-b8ad-13c3905b3b0c.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_AUGUSTE_12_0fec5816-6290-4683-8275-84d4cee0a319.jpg",
@@ -43,7 +56,7 @@
             "project_name": ""
           }
         },
-        "img4": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_AUGUSTE_10.jpg",
@@ -52,7 +65,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_AUGUSTE_7_69a93f6d-f894-4af0-b1f1-cd1d91f46a4e.jpg",
@@ -61,7 +74,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_AUGUSTE_1_c8863dba-dfc9-4395-8c22-c6015e9ed716.jpg",
@@ -70,7 +83,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_AUGUSTE_2_0f788235-8b86-4aad-b8ad-13c3905b3b0c.jpg",
@@ -79,7 +92,7 @@
             "project_name": ""
           }
         },
-        "image_fmPAa9": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_AUGUSTE_3_0d63b3b2-3122-427a-a9a6-0083450bfe24.jpg",
@@ -87,15 +100,24 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_moodboard_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_AUGUSTE_5_15d97f41-4508-4615-a07a-08224360ecf1.jpg"
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img4",
-        "img5",
-        "img6",
-        "img8",
-        "image_fmPAa9"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_moodboard_0"
       ],
       "settings": {
         "title": "",
@@ -105,7 +127,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 0,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "moodboard": {
@@ -114,13 +138,14 @@
         "title": "",
         "image": "shopify://shop_images/Uname_AUGUSTE_5_15d97f41-4508-4615-a07a-08224360ecf1.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
-    "duo",
     "gallery",
+    "duo",
     "moodboard"
   ]
 }

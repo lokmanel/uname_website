@@ -25,12 +25,25 @@
         "image_1": "shopify://shop_images/Cuisine_lumineuse_mur_peint_continu.png",
         "image_2": "shopify://shop_images/Uname_STCYR_escaliers_1.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "image_PgcMgk": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Cuisine_lumineuse_mur_peint_continu.png"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_escaliers_1.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_sejour_cuisine_3.jpg",
@@ -39,7 +52,7 @@
             "project_name": ""
           }
         },
-        "img1": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_outside_2.jpg",
@@ -48,7 +61,7 @@
             "project_name": ""
           }
         },
-        "image_weFzXc": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_sejour_cuisine_4.jpg",
@@ -57,7 +70,7 @@
             "project_name": ""
           }
         },
-        "image_K4Wwam": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_escaliers_2.jpg",
@@ -66,7 +79,7 @@
             "project_name": ""
           }
         },
-        "img2": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_sejour_cuisine_5.jpg",
@@ -75,7 +88,7 @@
             "project_name": ""
           }
         },
-        "img3": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_escaliers_1.jpg",
@@ -84,7 +97,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_6": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_sejour_cuisine_1.jpg",
@@ -93,7 +106,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_7": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB3_2.jpg",
@@ -102,7 +115,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_8": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB3_1.jpg",
@@ -111,7 +124,7 @@
             "project_name": ""
           }
         },
-        "image_wE4UMM": {
+        "strip_gallery_9": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_outside_1.jpg",
@@ -120,7 +133,7 @@
             "project_name": ""
           }
         },
-        "image_HRQm8R": {
+        "strip_gallery_10": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_outside_3.jpg",
@@ -129,7 +142,7 @@
             "project_name": ""
           }
         },
-        "image_EaQwYm": {
+        "strip_gallery_11": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_STCYR_outside_4.jpg",
@@ -137,21 +150,111 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_JPk8jq_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_3.jpg"
+          }
+        },
+        "strip_project_duo_JPk8jq_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_2.jpg"
+          }
+        },
+        "strip_gallery_crYAjP_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_9.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_crYAjP_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_8.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_crYAjP_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_7.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_crYAjP_3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_10.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_crYAjP_4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB_5.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_crYAjP_5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB_6.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_project_duo_J4mQ8w_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB_4.jpg"
+          }
+        },
+        "strip_project_duo_J4mQ8w_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_STCYR_Chambre_SDB_3.jpg"
+          }
         }
       },
       "block_order": [
-        "image_PgcMgk",
-        "img1",
-        "image_weFzXc",
-        "image_K4Wwam",
-        "img2",
-        "img3",
-        "img5",
-        "img7",
-        "img8",
-        "image_wE4UMM",
-        "image_HRQm8R",
-        "image_EaQwYm"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_gallery_6",
+        "strip_gallery_7",
+        "strip_gallery_8",
+        "strip_gallery_9",
+        "strip_gallery_10",
+        "strip_gallery_11",
+        "strip_project_duo_JPk8jq_0",
+        "strip_project_duo_JPk8jq_1",
+        "strip_gallery_crYAjP_0",
+        "strip_gallery_crYAjP_1",
+        "strip_gallery_crYAjP_2",
+        "strip_gallery_crYAjP_3",
+        "strip_gallery_crYAjP_4",
+        "strip_gallery_crYAjP_5",
+        "strip_project_duo_J4mQ8w_0",
+        "strip_project_duo_J4mQ8w_1"
       ],
       "settings": {
         "title": "",
@@ -161,7 +264,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_JPk8jq": {
@@ -171,7 +276,8 @@
         "image_1": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_3.jpg",
         "image_2": "shopify://shop_images/Uname_STCYR_Chambre_SDB2_2.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_crYAjP": {
       "type": "gallery",
@@ -248,7 +354,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_J4mQ8w": {
       "type": "project-duo",
@@ -257,13 +364,14 @@
         "image_1": "shopify://shop_images/Uname_STCYR_Chambre_SDB_4.jpg",
         "image_2": "shopify://shop_images/Uname_STCYR_Chambre_SDB_3.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
-    "duo",
     "gallery",
+    "duo",
     "project_duo_JPk8jq",
     "gallery_crYAjP",
     "project_duo_J4mQ8w"

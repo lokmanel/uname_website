@@ -25,12 +25,25 @@
         "image_1": "shopify://shop_images/fong_gvt_175.jpg",
         "image_2": "shopify://shop_images/fong_gvt_91_c05dcb18-fa65-4dc1-9485-edf49f4b9858.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_8QG9Pj": {
       "type": "gallery",
       "blocks": {
-        "image_HnrbhL": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_175.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_91_c05dcb18-fa65-4dc1-9485-edf49f4b9858.jpg"
+          }
+        },
+        "strip_gallery_8QG9Pj_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/fong_gvt_12.jpg",
@@ -39,7 +52,7 @@
             "project_name": ""
           }
         },
-        "image_adyzKY": {
+        "strip_gallery_8QG9Pj_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/fong_gvt_69_a6fe53e0-b9a5-47b1-8392-0948d6803bd3.jpg",
@@ -48,7 +61,7 @@
             "project_name": ""
           }
         },
-        "image_xMRm8M": {
+        "strip_gallery_8QG9Pj_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/fong_gvt_173_b635a8b5-4dfe-4efb-9b0b-072232884065.jpg",
@@ -57,7 +70,7 @@
             "project_name": ""
           }
         },
-        "image_hMHjgX": {
+        "strip_gallery_8QG9Pj_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/fong_gvt_114_5ddaf329-ff1d-4455-ab1e-bc75d2015cdf.jpg",
@@ -66,7 +79,7 @@
             "project_name": ""
           }
         },
-        "image_8Bebec": {
+        "strip_gallery_8QG9Pj_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/fong_gvt_79_a4278fc8-f5f6-4432-ad6c-3bb41e070451.jpg",
@@ -75,7 +88,7 @@
             "project_name": ""
           }
         },
-        "image_PGaUNe": {
+        "strip_gallery_8QG9Pj_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/fong_gvt_155_38836372-89aa-4ed5-aab4-2cf3dda14b91.jpg",
@@ -83,15 +96,98 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_M7gRPw_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_258_de84bac6-ebfe-43af-a301-7f1f1796de01.jpg"
+          }
+        },
+        "strip_project_duo_M7gRPw_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_268_0ce8d8af-b866-4703-9ea4-6b33b22e0d48.jpg"
+          }
+        },
+        "strip_gallery_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_123__1_1929bbf0-2b74-4f8d-9726-8910209309a9.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_231_c7b74e54-31eb-45f6-bac7-1d2a02f3516e.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_90_5a386c5a-d4da-45f5-953b-543cf07a3741.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_281.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_295_f8ca230e-14ac-459e-b9ab-bd13fd87d1a2.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_252_299fbf9a-82d4-4130-99e6-aa2397876662.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_equipes_h68w4x_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fong_gvt_227.jpg"
+          }
         }
       },
       "block_order": [
-        "image_HnrbhL",
-        "image_adyzKY",
-        "image_xMRm8M",
-        "image_hMHjgX",
-        "image_8Bebec",
-        "image_PGaUNe"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_gallery_8QG9Pj_0",
+        "strip_gallery_8QG9Pj_1",
+        "strip_gallery_8QG9Pj_2",
+        "strip_gallery_8QG9Pj_3",
+        "strip_gallery_8QG9Pj_4",
+        "strip_gallery_8QG9Pj_5",
+        "strip_project_duo_M7gRPw_0",
+        "strip_project_duo_M7gRPw_1",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_equipes_h68w4x_0"
       ],
       "settings": {
         "title": "",
@@ -101,7 +197,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_M7gRPw": {
@@ -111,7 +209,8 @@
         "image_1": "shopify://shop_images/fong_gvt_258_de84bac6-ebfe-43af-a301-7f1f1796de01.jpg",
         "image_2": "shopify://shop_images/fong_gvt_268_0ce8d8af-b866-4703-9ea4-6b33b22e0d48.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
@@ -188,7 +287,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_2": {
       "type": "gallery",
@@ -287,13 +387,14 @@
         "title": "",
         "image": "shopify://shop_images/fong_gvt_227.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
-    "duo",
     "gallery_8QG9Pj",
+    "duo",
     "project_duo_M7gRPw",
     "gallery",
     "gallery_2",

@@ -28,12 +28,25 @@
         "image_1": "shopify://shop_images/P1146450.jpg",
         "image_2": "shopify://shop_images/P1146340.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img3": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/P1146450.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/P1146340.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/P1146521.jpg",
@@ -42,7 +55,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/P1146385.jpg",
@@ -51,7 +64,7 @@
             "project_name": ""
           }
         },
-        "image_aAJwCA": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/P1146492-Edit.jpg",
@@ -60,7 +73,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/BONNE-MERE-02.jpg",
@@ -69,7 +82,7 @@
             "project_name": ""
           }
         },
-        "image_bRN3e6": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/P1146471.jpg",
@@ -78,7 +91,7 @@
             "project_name": ""
           }
         },
-        "image_XJg4TM": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/P1146410_09d35716-5fdd-4b71-87db-95f34cb5be9c.jpg",
@@ -87,7 +100,7 @@
             "project_name": ""
           }
         },
-        "image_m7DnHU": {
+        "strip_gallery_6": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/TEXTURE-02.jpg",
@@ -96,7 +109,7 @@
             "project_name": ""
           }
         },
-        "image_TpVibA": {
+        "strip_gallery_7": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/TEXTURE-01.jpg",
@@ -105,7 +118,7 @@
             "project_name": ""
           }
         },
-        "image_VCfpKk": {
+        "strip_gallery_8": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/BONNE-MERE.jpg",
@@ -113,18 +126,27 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_equipes_VdjktC_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/P1146329.jpg"
+          }
         }
       },
       "block_order": [
-        "img3",
-        "img7",
-        "image_aAJwCA",
-        "img8",
-        "image_bRN3e6",
-        "image_XJg4TM",
-        "image_m7DnHU",
-        "image_TpVibA",
-        "image_VCfpKk"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_gallery_6",
+        "strip_gallery_7",
+        "strip_gallery_8",
+        "strip_equipes_VdjktC_0"
       ],
       "settings": {
         "title": "",
@@ -134,7 +156,9 @@
         "desc_align": "left",
         "padding_top": 0,
         "padding_bottom": 0,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "equipes_VdjktC": {
@@ -144,13 +168,14 @@
         "title": "",
         "image": "shopify://shop_images/P1146329.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
-    "duo",
     "gallery",
+    "duo",
     "equipes_VdjktC"
   ]
 }

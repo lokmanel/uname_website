@@ -43,7 +43,7 @@
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img4": {
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-3.webp",
@@ -52,7 +52,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D.webp",
@@ -61,7 +61,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
@@ -70,7 +70,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-8.webp",
@@ -79,7 +79,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-6.webp",
@@ -88,7 +88,7 @@
             "project_name": ""
           }
         },
-        "image_neartL": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-7.webp",
@@ -99,12 +99,12 @@
         }
       },
       "block_order": [
-        "img4",
-        "img5",
-        "img6",
-        "img7",
-        "img8",
-        "image_neartL"
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5"
       ],
       "settings": {
         "title": "Approche 3D",
@@ -114,7 +114,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "equipes_3QicrF": {

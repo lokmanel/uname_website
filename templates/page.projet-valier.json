@@ -25,12 +25,25 @@
         "image_1": "shopify://shop_images/VALIER_4.webp",
         "image_2": "shopify://shop_images/FOCUS_VALIER_5.webp",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/VALIER_4.webp"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/FOCUS_VALIER_5.webp"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/VALIER_11.webp",
@@ -39,7 +52,7 @@
             "project_name": ""
           }
         },
-        "img3": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/FOCUS_VALIER_10.webp",
@@ -48,7 +61,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/VALIER_5.jpg",
@@ -57,7 +70,7 @@
             "project_name": ""
           }
         },
-        "image_WfyQ4z": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/VALIER_2.webp",
@@ -66,7 +79,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/VALIER_16.webp",
@@ -75,7 +88,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/FOCUS_VALIER_1.webp",
@@ -84,7 +97,7 @@
             "project_name": ""
           }
         },
-        "image_DD4amQ": {
+        "strip_gallery_6": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ARRONDI_VALIER_1.webp",
@@ -93,7 +106,7 @@
             "project_name": ""
           }
         },
-        "image_mbmg8w": {
+        "strip_gallery_7": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/VALIER_7.webp",
@@ -102,7 +115,7 @@
             "project_name": ""
           }
         },
-        "image_WGKLH4": {
+        "strip_gallery_8": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/FOCUS_VALIER_11.webp",
@@ -110,18 +123,34 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_4kUFqT_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/FOCUS_VALIER_8.webp"
+          }
+        },
+        "strip_project_duo_4kUFqT_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/OMBRE_VALIER_1.webp"
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img3",
-        "img6",
-        "image_WfyQ4z",
-        "img7",
-        "img8",
-        "image_DD4amQ",
-        "image_mbmg8w",
-        "image_WGKLH4"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_gallery_6",
+        "strip_gallery_7",
+        "strip_gallery_8",
+        "strip_project_duo_4kUFqT_0",
+        "strip_project_duo_4kUFqT_1"
       ],
       "settings": {
         "title": "",
@@ -131,7 +160,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_4kUFqT": {
@@ -141,13 +172,14 @@
         "image_1": "shopify://shop_images/FOCUS_VALIER_8.webp",
         "image_2": "shopify://shop_images/OMBRE_VALIER_1.webp",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
-    "duo",
     "gallery",
+    "duo",
     "project_duo_4kUFqT"
   ]
 }

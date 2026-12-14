@@ -58,7 +58,7 @@
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img4": {
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-3.webp",
@@ -67,7 +67,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D.webp",
@@ -76,7 +76,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
@@ -85,7 +85,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-8.webp",
@@ -94,7 +94,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-6.webp",
@@ -103,7 +103,7 @@
             "project_name": ""
           }
         },
-        "image_neartL": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/ENSUES_RDV_4_3D-7.webp",
@@ -111,15 +111,78 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_equipes_rQpNVV_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp"
+          }
+        },
+        "strip_project_duo_YCPMHx_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Interieur_aux_poutres_ocre_et_terre_cuite.png"
+          }
+        },
+        "strip_project_duo_YCPMHx_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chambre_chaleureuse_lin_naturel_et_cannage.png"
+          }
+        },
+        "strip_equipes_9AYcNj_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Salon_ivoire_ecran_en_terre_cuite.png"
+          }
+        },
+        "strip_project_duo_J99czN_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Texture_naturelle_du_carrelage_vert.png"
+          }
+        },
+        "strip_project_duo_J99czN_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ENSUES_RDV_4_3D-2.png"
+          }
+        },
+        "strip_equipes_xiDYzV_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chambre_chaleureuse_lin_naturel_et_cannage.png"
+          }
+        },
+        "strip_project_duo_fpPx9M_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chambre_paisible_aux_accents_terracotta.png"
+          }
+        },
+        "strip_project_duo_fpPx9M_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ENSUES_RDV_4_3D-7.png"
+          }
         }
       },
       "block_order": [
-        "img4",
-        "img5",
-        "img6",
-        "img7",
-        "img8",
-        "image_neartL"
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_equipes_rQpNVV_0",
+        "strip_project_duo_YCPMHx_0",
+        "strip_project_duo_YCPMHx_1",
+        "strip_equipes_9AYcNj_0",
+        "strip_project_duo_J99czN_0",
+        "strip_project_duo_J99czN_1",
+        "strip_equipes_xiDYzV_0",
+        "strip_project_duo_fpPx9M_0",
+        "strip_project_duo_fpPx9M_1"
       ],
       "settings": {
         "title": "Approche 3D",
@@ -129,7 +192,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "equipes_rQpNVV": {
@@ -139,7 +204,8 @@
         "title": "",
         "image": "shopify://shop_images/ENSUES_RDV_4_3D-5.webp",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_YCPMHx": {
       "type": "project-duo",
@@ -148,7 +214,8 @@
         "image_1": "shopify://shop_images/Interieur_aux_poutres_ocre_et_terre_cuite.png",
         "image_2": "shopify://shop_images/Chambre_chaleureuse_lin_naturel_et_cannage.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_9AYcNj": {
       "type": "equipes",
@@ -157,7 +224,8 @@
         "title": "",
         "image": "shopify://shop_images/Salon_ivoire_ecran_en_terre_cuite.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_J99czN": {
       "type": "project-duo",
@@ -166,7 +234,8 @@
         "image_1": "shopify://shop_images/Texture_naturelle_du_carrelage_vert.png",
         "image_2": "shopify://shop_images/ENSUES_RDV_4_3D-2.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_xiDYzV": {
       "type": "equipes",
@@ -175,7 +244,8 @@
         "title": "",
         "image": "shopify://shop_images/Chambre_chaleureuse_lin_naturel_et_cannage.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_fpPx9M": {
       "type": "project-duo",
@@ -184,7 +254,8 @@
         "image_1": "shopify://shop_images/Chambre_paisible_aux_accents_terracotta.png",
         "image_2": "shopify://shop_images/ENSUES_RDV_4_3D-7.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

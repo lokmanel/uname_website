@@ -25,12 +25,25 @@
         "image_1": "shopify://shop_images/Uname_Endoume_Cuisine4_52de8613-0a34-4a68-adbc-48613ad0253d.jpg",
         "image_2": "shopify://shop_images/Uname_Endoume_Sejour1.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Endoume_Cuisine4_52de8613-0a34-4a68-adbc-48613ad0253d.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Endoume_Sejour1.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_Sejour5_1fb84b8f-e2c9-430d-bd67-527fe601c436.jpg",
@@ -39,7 +52,7 @@
             "project_name": ""
           }
         },
-        "img2": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_Sejour8.jpg",
@@ -48,7 +61,7 @@
             "project_name": ""
           }
         },
-        "img3": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_Cuisine5_913f9850-f220-4534-8ab0-1c6f6494b167.jpg",
@@ -57,7 +70,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_Sejour4.jpg",
@@ -66,7 +79,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_Details4.jpg",
@@ -75,7 +88,7 @@
             "project_name": ""
           }
         },
-        "image_YkGJwF": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_Sejour6.jpg",
@@ -84,7 +97,7 @@
             "project_name": ""
           }
         },
-        "img7": {
+        "strip_gallery_6": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_ChambreParentale2.jpg",
@@ -93,7 +106,7 @@
             "project_name": ""
           }
         },
-        "image_CzNWDf": {
+        "strip_gallery_7": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_SDB1.jpg",
@@ -102,7 +115,7 @@
             "project_name": ""
           }
         },
-        "image_AGLFeK": {
+        "strip_gallery_8": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Uname_Endoume_ChambreEnfant2.jpg",
@@ -110,18 +123,94 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_m3wnE3_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uname_Endoume_Sejour7.jpg"
+          }
+        },
+        "strip_project_duo_m3wnE3_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/INTERIEUR-EXTERIEUR_d944af72-2dc5-4f5d-829f-2b55382b3005.jpg"
+          }
+        },
+        "strip_gallery_2_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/VILLA-MARINE-02.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_2_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Bassin_beige_aux_ombres_diagonales.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_2_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DETAIL-BANC-01.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_2_3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CUISINE-ETE-02.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_2_4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/VILLA-MARINE-01.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_2_5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CUISINE-ETE-01.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img2",
-        "img3",
-        "img5",
-        "img6",
-        "image_YkGJwF",
-        "img7",
-        "image_CzNWDf",
-        "image_AGLFeK"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_gallery_6",
+        "strip_gallery_7",
+        "strip_gallery_8",
+        "strip_project_duo_m3wnE3_0",
+        "strip_project_duo_m3wnE3_1",
+        "strip_gallery_2_0",
+        "strip_gallery_2_1",
+        "strip_gallery_2_2",
+        "strip_gallery_2_3",
+        "strip_gallery_2_4",
+        "strip_gallery_2_5"
       ],
       "settings": {
         "title": "",
@@ -131,7 +220,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_m3wnE3": {
@@ -141,7 +232,8 @@
         "image_1": "shopify://shop_images/Uname_Endoume_Sejour7.jpg",
         "image_2": "shopify://shop_images/INTERIEUR-EXTERIEUR_d944af72-2dc5-4f5d-829f-2b55382b3005.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_2": {
       "type": "gallery",
@@ -218,13 +310,14 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
-    "duo",
     "gallery",
+    "duo",
     "project_duo_m3wnE3",
     "gallery_2"
   ]

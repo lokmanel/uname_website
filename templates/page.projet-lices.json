@@ -25,7 +25,8 @@
         "image_1": "shopify://shop_images/lices_gvoinot_44_w.jpg",
         "image_2": "shopify://shop_images/lices_gvoinot_8_w.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "moodboard": {
       "type": "equipes",
@@ -33,12 +34,31 @@
         "title": "",
         "image": "shopify://shop_images/lices_gvoinot_202_w.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
       "blocks": {
-        "img1": {
+        "strip_duo_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_44_w.jpg"
+          }
+        },
+        "strip_duo_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_8_w.jpg"
+          }
+        },
+        "strip_moodboard_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_202_w.jpg"
+          }
+        },
+        "strip_gallery_0": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/lices_gvoinot_101_w.jpg",
@@ -47,7 +67,7 @@
             "project_name": ""
           }
         },
-        "img5": {
+        "strip_gallery_1": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/lices_gvoinot_8_w.jpg",
@@ -56,7 +76,7 @@
             "project_name": ""
           }
         },
-        "image_tL8xCw": {
+        "strip_gallery_2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/lices_gvoinot_37_2.jpg",
@@ -65,7 +85,7 @@
             "project_name": ""
           }
         },
-        "img6": {
+        "strip_gallery_3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/lices_gvoinot_90_w.jpg",
@@ -74,7 +94,7 @@
             "project_name": ""
           }
         },
-        "image_kkDwgH": {
+        "strip_gallery_4": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/lices_gvoinot_215_w.jpg",
@@ -83,7 +103,7 @@
             "project_name": ""
           }
         },
-        "img8": {
+        "strip_gallery_5": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/lices_gvoinot_98_w.jpg",
@@ -91,15 +111,39 @@
             "link": "",
             "project_name": ""
           }
+        },
+        "strip_project_duo_RHPgEd_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_192_w.jpg"
+          }
+        },
+        "strip_project_duo_RHPgEd_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_168_w.jpg"
+          }
+        },
+        "strip_equipes_caDVUg_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lices_gvoinot_151_w.jpg"
+          }
         }
       },
       "block_order": [
-        "img1",
-        "img5",
-        "image_tL8xCw",
-        "img6",
-        "image_kkDwgH",
-        "img8"
+        "strip_duo_0",
+        "strip_duo_1",
+        "strip_moodboard_0",
+        "strip_gallery_0",
+        "strip_gallery_1",
+        "strip_gallery_2",
+        "strip_gallery_3",
+        "strip_gallery_4",
+        "strip_gallery_5",
+        "strip_project_duo_RHPgEd_0",
+        "strip_project_duo_RHPgEd_1",
+        "strip_equipes_caDVUg_0"
       ],
       "settings": {
         "title": "",
@@ -109,7 +153,9 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
       }
     },
     "project_duo_RHPgEd": {
@@ -119,7 +165,8 @@
         "image_1": "shopify://shop_images/lices_gvoinot_192_w.jpg",
         "image_2": "shopify://shop_images/lices_gvoinot_168_w.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_caDVUg": {
       "type": "equipes",
@@ -128,14 +175,15 @@
         "title": "",
         "image": "shopify://shop_images/lices_gvoinot_151_w.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
     "header",
+    "gallery",
     "duo",
     "moodboard",
-    "gallery",
     "project_duo_RHPgEd",
     "equipes_caDVUg"
   ]

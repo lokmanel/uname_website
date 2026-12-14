@@ -65,8 +65,63 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
-      }
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
+      },
+      "blocks": {
+        "strip_equipes_gAJXkd_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_5-2.png"
+          }
+        },
+        "strip_project_duo_BiwMHi_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_5-2.jpg"
+          }
+        },
+        "strip_project_duo_BiwMHi_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_5-3.webp"
+          }
+        },
+        "strip_equipes_hEdcMV_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_5.png"
+          }
+        },
+        "strip_project_duo_npY6rk_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_4.png"
+          }
+        },
+        "strip_project_duo_npY6rk_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_5.jpg"
+          }
+        },
+        "strip_equipes_i7bmwm_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LIBERATION_RDV_5.png"
+          }
+        }
+      },
+      "block_order": [
+        "strip_equipes_gAJXkd_0",
+        "strip_project_duo_BiwMHi_0",
+        "strip_project_duo_BiwMHi_1",
+        "strip_equipes_hEdcMV_0",
+        "strip_project_duo_npY6rk_0",
+        "strip_project_duo_npY6rk_1",
+        "strip_equipes_i7bmwm_0"
+      ]
     },
     "equipes_gAJXkd": {
       "type": "equipes",
@@ -75,7 +130,8 @@
         "title": "",
         "image": "shopify://shop_images/LIBERATION_RDV_5-2.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_BiwMHi": {
       "type": "project-duo",
@@ -84,7 +140,8 @@
         "image_1": "shopify://shop_images/LIBERATION_RDV_5-2.jpg",
         "image_2": "shopify://shop_images/LIBERATION_RDV_5-3.webp",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_hEdcMV": {
       "type": "equipes",
@@ -93,7 +150,8 @@
         "title": "",
         "image": "shopify://shop_images/LIBERATION_RDV_5.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_npY6rk": {
       "type": "project-duo",
@@ -102,7 +160,8 @@
         "image_1": "shopify://shop_images/LIBERATION_RDV_4.png",
         "image_2": "shopify://shop_images/LIBERATION_RDV_5.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_i7bmwm": {
       "type": "equipes",
@@ -111,7 +170,8 @@
         "title": "",
         "image": "shopify://shop_images/LIBERATION_RDV_5.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

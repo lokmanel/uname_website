@@ -64,8 +64,77 @@
         "desc_align": "left",
         "padding_top": 64,
         "padding_bottom": 96,
-        "image_size": 80
-      }
+        "image_size": 80,
+        "horizontal": true,
+        "horizontal_full_width": true
+      },
+      "blocks": {
+        "strip_equipes_986Jd9_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE.png"
+          }
+        },
+        "strip_project_duo_EmHmHe_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09.png"
+          }
+        },
+        "strip_project_duo_EmHmHe_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_RDV5.png"
+          }
+        },
+        "strip_equipes_cfyRWL_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_RDV6bis-2.webp"
+          }
+        },
+        "strip_project_duo_Pbb7Fe_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-9.png"
+          }
+        },
+        "strip_project_duo_Pbb7Fe_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-8.png"
+          }
+        },
+        "strip_equipes_R8RFMQ_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2026-12-07_at_14.57.48.jpg"
+          }
+        },
+        "strip_project_duo_mW6ybH_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09-3.jpg"
+          }
+        },
+        "strip_project_duo_mW6ybH_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2026-12-07_at_15.40.18.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "strip_equipes_986Jd9_0",
+        "strip_project_duo_EmHmHe_0",
+        "strip_project_duo_EmHmHe_1",
+        "strip_equipes_cfyRWL_0",
+        "strip_project_duo_Pbb7Fe_0",
+        "strip_project_duo_Pbb7Fe_1",
+        "strip_equipes_R8RFMQ_0",
+        "strip_project_duo_mW6ybH_0",
+        "strip_project_duo_mW6ybH_1"
+      ]
     },
     "equipes_986Jd9": {
       "type": "equipes",
@@ -74,7 +143,8 @@
         "title": "",
         "image": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_EmHmHe": {
       "type": "project-duo",
@@ -83,7 +153,8 @@
         "image_1": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09.png",
         "image_2": "shopify://shop_images/CASA_L_AMOROSSA_RDV5.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_cfyRWL": {
       "type": "equipes",
@@ -92,7 +163,8 @@
         "title": "",
         "image": "shopify://shop_images/CASA_L_AMOROSSA_RDV6bis-2.webp",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_Pbb7Fe": {
       "type": "project-duo",
@@ -101,7 +173,8 @@
         "image_1": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-9.png",
         "image_2": "shopify://shop_images/CASA_L_AMOROSSA_3D_FINALE-8.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "equipes_R8RFMQ": {
       "type": "equipes",
@@ -110,7 +183,8 @@
         "title": "",
         "image": "shopify://shop_images/WhatsApp_Image_2026-12-07_at_14.57.48.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_mW6ybH": {
       "type": "project-duo",
@@ -119,7 +193,8 @@
         "image_1": "shopify://shop_images/CASA_L_AMOROSSA_-_3D_22.09-3.jpg",
         "image_2": "shopify://shop_images/WhatsApp_Image_2026-12-07_at_15.40.18.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
