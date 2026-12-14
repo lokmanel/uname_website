@@ -2050,5 +2050,14 @@ body,
 }
 
 @media (min-width: 1024px) {
-  .is-work-project.is-castellet { --work-content-width: 68%; }
+  .is-project { --project-column-width: 68%; }
+
+  .is-project .section-equipes__title,
+  .is-project .section-equipes__image-wrap,
+  .is-project .section-gallery__header,
+  .is-project .gallery-grid,
+  .is-project .section-project-duo__grid {
+    width: var(--project-column-width) !important;
+    margin-inline: auto;
+  }
 }

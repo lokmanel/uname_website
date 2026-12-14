@@ -17,7 +17,7 @@
 
   {{ 'theme.css' | asset_url | stylesheet_tag }}
 </head>
-<body class="{% if template.suffix == 'projet' or template.suffix contains 'projet-' or template.suffix contains 'travaux-' %}is-project{% endif %}{% if template.suffix contains 'travaux-' %} is-work-project{% if template.suffix == 'travaux-sauve' or template.suffix == 'travaux-st-barnabe' %} is-work-project--wide{% endif %}{% endif %}{% if template.suffix == 'travaux-castellet' %} is-castellet{% endif %}">
+<body class="{% if template.suffix == 'projet' or template.suffix contains 'projet-' or template.suffix contains 'travaux-' %}is-project{% endif %}{% if template.suffix contains 'travaux-' %} is-work-project{% if template.suffix == 'travaux-sauve' or template.suffix == 'travaux-st-barnabe' %} is-work-project--wide{% endif %}{% endif %}">
   {% unless request.page_type == 'index' %}{%- section 'header' -%}{% endunless %}
   {%- section 'cart-drawer' -%}
 
