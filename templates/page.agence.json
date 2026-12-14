@@ -37,8 +37,8 @@
       "type": "approche",
       "name": "Notre Approche",
       "settings": {
-        "script_text": "notre",
-        "title": "APPROCHE",
+        "script_text": "nos",
+        "title": "PRESTATIONS",
         "content": "<p>Vous hésitez avant un achat, vous souhaitez repenser vos espaces ou vous avez déjà des plans et cherchez une équipe pour les réaliser ? Nous intervenons à l’étape qui vous convient. Vous pouvez nous confier un audit, une mission de conception, les travaux ou l’ensemble du projet, de la première visite aux finitions.</p>",
         "text_size": 20,
         "content_width": 600,

@@ -210,7 +210,8 @@
         "panel2_title": "PROJETS EN COURS",
         "panel2_link": "shopify://pages/travaux",
         "panel2_cta": "découvrir"
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
