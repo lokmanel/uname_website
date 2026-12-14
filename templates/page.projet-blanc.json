@@ -38,7 +38,8 @@
         "title": "",
         "image": "shopify://shop_images/Chloe-cuisine_1.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery": {
       "type": "gallery",
@@ -108,6 +109,144 @@
           "settings": {
             "image": "shopify://shop_images/Chloe-sejour.png"
           }
+        },
+        "strip_moodboard_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-cuisine_1.png"
+          }
+        },
+        "strip_duo_2_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Escalier_en_pierre_beige_rendu_naturel_afc845a7-72cb-40a2-be48-353143ea50e8.png"
+          }
+        },
+        "strip_duo_2_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Firefly_Ameliorer_uniquement_la_lumiere_et_la_colorimetrie_de_cette_photographie_en_conserva_399496.png"
+          }
+        },
+        "strip_gallery_rGpXf8_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Capture_d_ecran_2026-11-11_a_09.46.18.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-04.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-chambre.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-douche.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-09.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chloe-douche-2.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Banquette_rose_et_coussins_olive.png",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-12.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_rGpXf8_8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-16.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_project_duo_jMpqLq_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chambre_cuivree_tete_de_lit_sculptee.png"
+          }
+        },
+        "strip_project_duo_jMpqLq_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-45.jpg"
+          }
+        },
+        "strip_gallery_HgEUDN_0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-10.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HgEUDN_1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-42.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
+        },
+        "strip_gallery_HgEUDN_2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ROUCAS-11.jpg",
+            "alt": "",
+            "link": "",
+            "project_name": ""
+          }
         }
       },
       "block_order": [
@@ -118,7 +257,24 @@
         "img3",
         "img4",
         "img5",
-        "img6"
+        "img6",
+        "strip_moodboard_0",
+        "strip_duo_2_0",
+        "strip_duo_2_1",
+        "strip_gallery_rGpXf8_0",
+        "strip_gallery_rGpXf8_1",
+        "strip_gallery_rGpXf8_2",
+        "strip_gallery_rGpXf8_3",
+        "strip_gallery_rGpXf8_4",
+        "strip_gallery_rGpXf8_5",
+        "strip_gallery_rGpXf8_6",
+        "strip_gallery_rGpXf8_7",
+        "strip_gallery_rGpXf8_8",
+        "strip_project_duo_jMpqLq_0",
+        "strip_project_duo_jMpqLq_1",
+        "strip_gallery_HgEUDN_0",
+        "strip_gallery_HgEUDN_1",
+        "strip_gallery_HgEUDN_2"
       ],
       "settings": {
         "title": "",
@@ -138,7 +294,8 @@
         "image_1": "shopify://shop_images/Escalier_en_pierre_beige_rendu_naturel_afc845a7-72cb-40a2-be48-353143ea50e8.png",
         "image_2": "shopify://shop_images/Firefly_Ameliorer_uniquement_la_lumiere_et_la_colorimetrie_de_cette_photographie_en_conserva_399496.png",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_rGpXf8": {
       "type": "gallery",
@@ -246,7 +403,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "project_duo_jMpqLq": {
       "type": "project-duo",
@@ -255,7 +413,8 @@
         "image_1": "shopify://shop_images/Chambre_cuivree_tete_de_lit_sculptee.png",
         "image_2": "shopify://shop_images/ROUCAS-45.jpg",
         "image_size": 80
-      }
+      },
+      "disabled": true
     },
     "gallery_HgEUDN": {
       "type": "gallery",
@@ -303,7 +462,8 @@
         "padding_top": 64,
         "padding_bottom": 96,
         "image_size": 80
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
