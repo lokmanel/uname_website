@@ -2,7 +2,7 @@
   {%- if section.settings.title != blank or section.settings.description != blank -%}
     <div class="section-gallery__header">
       {%- if section.settings.title != blank -%}
-        <h2 class="section-gallery__title">{{ section.settings.title }}</h2>
+        <h2 class="section-gallery__title">{% if template.suffix == '04-projets-en-cours' and section.settings.title == 'Les projets en cours' %}Les projets<br>en cours{% else %}{{ section.settings.title }}{% endif %}</h2>
       {%- endif -%}
       {%- if section.settings.description != blank -%}
         <div class="section-gallery__desc" style="font-size: {{ section.settings.desc_size | default: 20 }}px; max-width: {{ section.settings.desc_width | default: 480 }}px; text-align: {{ section.settings.desc_align | default: 'left' }};">{{ section.settings.description }}</div>
