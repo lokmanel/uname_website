@@ -52,3 +52,8 @@ body.uname-carnet-kraft::before{
 .uname-carnet-kraft .book{border-radius:1px 3px 4px 0;box-shadow:-1px 2px 0 #b8a484,1px 4px 0 #e1d1b5,-2px 6px 0 #cbb698,3px 14px 32px #39261332}
 @media(max-width:749px){.book{width:min(94vw,calc((100svh - 52px) * 1.777))}main h1{font-size:clamp(42px,11vw,76px)}main>a{top:calc(50% + clamp(27px,6.6vw,48px));font-size:.875rem}}
 </style>
+<style>
+.book .page:not(.team){animation:carnet-photo-motion 4.7s ease-in-out both}
+@keyframes carnet-photo-motion{from{transform:scale(1)}to{transform:scale(var(--carnet-zoom,1.025)) translateY(-.1%)}}
+@media(prefers-reduced-motion:reduce){.book .page:not(.team){animation:none}}
+</style>
