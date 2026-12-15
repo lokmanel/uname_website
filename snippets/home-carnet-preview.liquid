@@ -1,30 +1,125 @@
+<template class="uname-carnet-preview">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnet UNAMÉ</title>
+{{ 'uname-kraft.css' | asset_url | stylesheet_tag }}
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;font:16px Arial,sans-serif}
+main{width:80vw;text-align:center;padding:24px 0}
+h1{font:400 clamp(38px,6vw,84px)/.9 Georgia,serif;letter-spacing:-.075em;margin:0 0 18px}
+.book{position:relative;aspect-ratio:1800/1013;perspective:1500px;background:#eee3cf;touch-action:pan-y}
+.page-window{position:absolute;inset:0;overflow:hidden}
+.page{position:absolute;inset:0;background-size:100% 700%;background-repeat:no-repeat}
+.page.panorama{animation:carnet-panorama 18.7s ease-in-out infinite}
+@keyframes carnet-panorama{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.page.team{filter:saturate(.91) sepia(.06)}
+.leaf{position:absolute;top:0;width:50%;height:100%;z-index:4;transform-style:preserve-3d;pointer-events:none}
+.leaf.next{left:50%;transform-origin:left}
+.leaf.prev{left:0;transform-origin:right}
+.face{position:absolute;inset:0;backface-visibility:hidden}
+.front{background-size:200% 700%;background-repeat:no-repeat}
+.back{transform:rotateY(180deg);background:var(--kraft-grain),linear-gradient(90deg,#ac8757,#dfc39b 17%,#d1af80 94%,#aa8459);box-shadow:inset 0 0 30px #73502d55}
+nav{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px 0}
+button,a{color:inherit;border:1px solid #6d5f5077;border-radius:999px;padding:8px 14px;text-decoration:none;font:inherit}
+button{cursor:pointer}button:disabled{opacity:.35;cursor:default}
+button:focus-visible,a:focus-visible{outline:2px solid;outline-offset:3px}
+a{display:inline-block}
+@media(max-width:749px){main{width:94vw}}
+@media(prefers-reduced-motion:reduce){.page.panorama{animation:none}}
+</style>
+<body class="uname-carnet-kraft">
+<main>
+<h1>UNAMÉ</h1>
+<div class="book"><div class="page-window"><div class="page" role="img"></div></div></div>
+<nav aria-label="Feuilleter le carnet"><button class="prev-button" type="button" aria-label="Page précédente">←</button><output aria-live="polite"></output><button class="next-button" type="button" aria-label="Page suivante">→</button></nav>
+<a href="/pages/contact-1" target="_top">Entrer dans notre univers ↗</a>
+</main>
+<script>
+(() => {
+  const sprite = "https://cdn.shopify.com/s/files/1/0963/4522/7591/files/UNAME-carnet-HD-sept-pages.jpg?v=1797330351";
+  const titles = ['Cuisine lumineuse','Salon et détail d’intérieur','Matières et atelier','Intérieur et jardin','Photo de groupe UNAMÉ','Agencements et matières','Lumière et escalier'];
+  const book = document.querySelector('.book');
+  const page = document.querySelector('.page');
+  const previous = document.querySelector('.prev-button');
+  const next = document.querySelector('.next-button');
+  const count = document.querySelector('output');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0, turning = false, auto = true, timer, touch;
+  const image = 'url("' + sprite + '")';
+  const position = i => (i * 100 / (titles.length - 1)) + '%';
+  function show() {
+    page.style.backgroundImage = image;
+    page.style.backgroundPosition = 'center ' + position(index);
+    page.setAttribute('aria-label', titles[index]);
+    page.classList.toggle('panorama', index === 0);
+    page.classList.toggle('team', index === 4);
+    count.value = (index + 1) + ' / ' + titles.length;
+    previous.disabled = index === 0;
+    next.disabled = index === titles.length - 1;
+  }
+  async function turn(target, forward) {
+    if (turning || target < 0 || target >= titles.length) return;
+    const oldIndex = index;
+    index = target;
+    if (motion.matches) { show(); return; }
+    turning = true;
+    const leaf = document.createElement('div');
+    leaf.className = 'leaf ' + (forward ? 'next' : 'prev');
+    leaf.innerHTML = '<div class="face front"></div><div class="face back"></div>';
+    const front = leaf.querySelector('.front');
+    front.style.backgroundImage = image;
+    front.style.backgroundPosition = (forward ? 'right ' : 'left ') + position(oldIndex);
+    book.append(leaf);
+    show();
+    const angle = forward ? -165 : 165;
+    try {
+      await leaf.animate([{transform:'rotateY(0)'},{transform:'rotateY(' + angle + 'deg)'}],{duration:680,easing:'ease-in-out'}).finished;
+    } finally { leaf.remove(); turning = false; }
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if(auto && !motion.matches && !document.hidden) timer = setTimeout(async () => {
+      await turn((index + 1) % titles.length, true);
+      schedule();
+    }, 4000);
+  }
+  function manual(direction) { auto = false; clearTimeout(timer); turn(index + direction, direction > 0); }
+  previous.onclick = () => manual(-1);
+  next.onclick = () => manual(1);
+  book.addEventListener('click', event => {
+    if (event.pointerType === 'touch' || event.sourceCapabilities?.firesTouchEvents) return;
+    const rect = book.getBoundingClientRect();
+    manual(event.clientX < rect.left + rect.width / 2 ? -1 : 1);
+  });
+  book.addEventListener('touchstart', event => { const p = event.changedTouches[0]; touch = [p.clientX,p.clientY]; }, {passive:true});
+  book.addEventListener('touchend', event => {
+    if(!touch) return;
+    const p = event.changedTouches[0], dx = p.clientX - touch[0], dy = p.clientY - touch[1];
+    touch = null;
+    if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)) manual(dx<0?1:-1);
+  }, {passive:true});
+  document.addEventListener('keydown', event => {
+    if(event.key==='ArrowRight') manual(1);
+    if(event.key==='ArrowLeft') manual(-1);
+  });
+  document.addEventListener('visibilitychange', schedule);
+  motion.addEventListener('change', schedule);
+  show(); schedule();
+})();
+</script>
+</body>
+</template>
 <script>
 (() => {
   if (location.hash !== '#carnet') return;
-  const section = document.currentScript.closest('.shopify-section');
+  const marker = document.currentScript;
+  const section = marker.closest('.shopify-section');
   if (!section) return;
-  window.unameCarnetParts = [];
-  const sources = [
-    {% for index in (0..9) %}
-      {% assign filename = 'uname-carnet-media-' | append: index | append: '.js' %}
-      {{ filename | asset_url | json }}{% unless forloop.last %},{% endunless %}
-    {% endfor %}
-  ];
-  Promise.all(sources.map((source, index) => new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = source;
-    script.onload = () => resolve(window.unameCarnetParts[index]);
-    script.onerror = reject;
-    document.head.append(script);
-  }))).then(parts => {
-    if (parts.some(part => typeof part !== 'string')) return;
-    const decoder = new TextDecoder();
-    const frame = document.createElement('iframe');
-    frame.title = 'Carnet UNAMÉ';
-    frame.style.cssText = 'display:block;width:100%;height:100svh;border:0;background:#ded0b7';
-    frame.srcdoc = parts.map(part => decoder.decode(Uint8Array.from(atob(part), char => char.charCodeAt(0)), {stream:true})).join('') + decoder.decode();
-    {% render 'home-carnet-kraft-style' %}
-    section.replaceChildren(frame);
-  }).catch(error => console.warn('Le carnet UNAMÉ n’a pas pu être chargé.', error));
+  const frame = document.createElement('iframe');
+  frame.title = 'Carnet UNAMÉ';
+  frame.style.cssText = 'display:block;width:100%;height:100svh;border:0;background:#e7dbc7';
+  frame.srcdoc = '<!doctype html>' + marker.previousElementSibling.innerHTML;
+  section.replaceChildren(frame);
 })();
 </script>
