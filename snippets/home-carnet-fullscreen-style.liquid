@@ -9,3 +9,12 @@ main>a{position:absolute;top:calc(50% + clamp(24px,4vw,48px));left:50%;transform
 .leaf .back{background-color:#b9905e;background-image:var(--kraft-grain),linear-gradient(100deg,#987043,#d5b68b 25%,#c5a173 78%,#9f7649);box-shadow:inset 0 0 35px #60411f66}
 @media(max-width:749px){.book{width:min(94vw,calc((100svh - 70px) * 1.777))}}
 </style>
+<style>
+main{width:100%;height:100%;box-sizing:border-box;padding:12px 0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:clamp(6px,1.3svh,14px)}
+main h1{position:static;transform:none;margin:0;font:400 clamp(32px,6svh,66px)/.95 Georgia,serif;letter-spacing:-.075em;color:#231b16;text-shadow:none}
+.book{width:min(72vw,calc((100svh - 175px) * 1.777));flex:none}
+main nav{position:static;transform:none;margin:0}
+main>a{position:static;transform:none}
+@media(max-width:749px){.book{width:min(90vw,calc((100svh - 175px) * 1.777))}}
+@media(max-height:400px){main{gap:4px;padding:4px 0}main h1{font-size:26px}.book{width:min(70vw,calc((100svh - 126px) * 1.777))}main nav button,main>a{padding:4px 10px}}
+</style>
