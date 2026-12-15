@@ -53,7 +53,7 @@ body.uname-carnet-kraft::before{
 @media(max-width:749px){.book{width:min(94vw,calc((100svh - 52px) * 1.777))}main h1{font-size:clamp(42px,11vw,76px)}main>a{top:calc(50% + clamp(27px,6.6vw,48px));font-size:.875rem}}
 </style>
 <style>
-.book .page:not(.team){animation:carnet-photo-motion 4.7s ease-in-out both}
-@keyframes carnet-photo-motion{from{transform:scale(1)}to{transform:scale(var(--carnet-zoom,1.025)) translateY(-.1%)}}
+.book .page:not(.team){animation:carnet-photo-motion 6s ease-in-out infinite}
+@keyframes carnet-photo-motion{0%,100%{transform:translate(-.28%,.13%) rotate(-.12deg) scale(1.014)}50%{transform:translate(.28%,-.13%) rotate(.12deg) scale(1.014)}}
 @media(prefers-reduced-motion:reduce){.book .page:not(.team){animation:none}}
 </style>

@@ -55,7 +55,6 @@ a{display:inline-block}
     page.setAttribute('aria-label', titles[index]);
     page.classList.toggle('panorama', index === 0);
     page.classList.toggle('team', index === 4);
-    page.style.setProperty("--carnet-zoom", index === 0 ? "1.045" : "1.025");
     page.getAnimations().forEach(animation => { animation.currentTime = 0; });
     count.value = (index + 1) + ' / ' + titles.length;
     previous.disabled = index === 0;
