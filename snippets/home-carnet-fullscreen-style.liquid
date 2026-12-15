@@ -35,3 +35,20 @@ main h1{font-size:clamp(34px,6.6svh,78px)}
 @media(max-height:400px){main h1{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.book .page.panorama{animation:none}}
 </style>
+<style>
+main{display:grid;place-items:center;padding:0}
+.book{width:min(86vw,calc((100svh - 52px) * 1.777))}
+main h1{position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);z-index:5;font:400 clamp(44px,9vw,132px)/.87 Georgia,serif;letter-spacing:-.08em;text-shadow:0 1px 5px #f6f2e8b3}
+main>a{position:absolute;top:calc(50% + clamp(32px,5vw,75px));left:50%;transform:translateX(-50%);z-index:5}
+main nav{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);margin:0;gap:8px;font-size:.8rem}
+main nav button{padding:4px 11px;background:#eee3cfcf}
+body.uname-carnet-kraft{
+  background-color:#e8ddc8;
+  background-image:var(--kraft-grain),radial-gradient(ellipse at 18% 72%,#f3ead7 0%,transparent 55%),radial-gradient(ellipse at 89% 19%,#bea07866,transparent 58%),linear-gradient(112deg,#d9c6a9,#f0e7d5 47%,#d1ba98);
+}
+body.uname-carnet-kraft::before{
+  background:var(--kraft-grain),radial-gradient(ellipse at 3% 5%,#98734340,transparent 36%),radial-gradient(ellipse at 98% 87%,#98734344,transparent 32%);
+}
+.uname-carnet-kraft .book{border-radius:1px 3px 4px 0;box-shadow:-1px 2px 0 #b8a484,1px 4px 0 #e1d1b5,-2px 6px 0 #cbb698,3px 14px 32px #39261332}
+@media(max-width:749px){.book{width:min(94vw,calc((100svh - 52px) * 1.777))}main h1{font-size:clamp(42px,11vw,76px)}main>a{top:calc(50% + clamp(27px,6.6vw,48px));font-size:.875rem}}
+</style>
