@@ -1,0 +1,29 @@
+<script>
+(() => {
+  if (location.hash !== '#carnet') return;
+  const section = document.currentScript.closest('.shopify-section');
+  if (!section) return;
+  window.unameCarnetParts = [];
+  const sources = [
+    {% for index in (0..9) %}
+      {% assign filename = 'uname-carnet-media-' | append: index | append: '.js' %}
+      {{ filename | asset_url | json }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ];
+  Promise.all(sources.map((source, index) => new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = source;
+    script.onload = () => resolve(window.unameCarnetParts[index]);
+    script.onerror = reject;
+    document.head.append(script);
+  }))).then(parts => {
+    if (parts.some(part => typeof part !== 'string')) return;
+    const decoder = new TextDecoder();
+    const frame = document.createElement('iframe');
+    frame.title = 'Carnet UNAMÉ';
+    frame.style.cssText = 'display:block;width:100%;height:100svh;border:0;background:#ded0b7';
+    frame.srcdoc = parts.map(part => decoder.decode(Uint8Array.from(atob(part), char => char.charCodeAt(0)), {stream:true})).join('') + decoder.decode();
+    section.replaceChildren(frame);
+  }).catch(error => console.warn('Le carnet UNAMÉ n’a pas pu être chargé.', error));
+})();
+</script>
