@@ -1,0 +1,11 @@
+<style>
+html{overflow:hidden}
+body.uname-carnet-kraft{min-height:0;height:100svh;overflow:hidden}
+main{width:100%;height:100%;padding:0;position:relative;display:grid;place-items:center}
+.book{width:min(80vw,calc((100svh - 72px) * 1.777));touch-action:none}
+h1{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:5;margin:0;pointer-events:none;color:#231b16;text-shadow:0 1px 5px #f6f2e8b3}
+nav{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);z-index:5;margin:0;white-space:nowrap}
+main>a{position:absolute;top:calc(50% + clamp(24px,4vw,48px));left:50%;transform:translateX(-50%);white-space:nowrap;z-index:5}
+.leaf .back{background-color:#b9905e;background-image:var(--kraft-grain),linear-gradient(100deg,#987043,#d5b68b 25%,#c5a173 78%,#9f7649);box-shadow:inset 0 0 35px #60411f66}
+@media(max-width:749px){.book{width:min(94vw,calc((100svh - 70px) * 1.777))}}
+</style>
