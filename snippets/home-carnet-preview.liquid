@@ -23,6 +23,7 @@
     frame.title = 'Carnet UNAMÉ';
     frame.style.cssText = 'display:block;width:100%;height:100svh;border:0;background:#ded0b7';
     frame.srcdoc = parts.map(part => decoder.decode(Uint8Array.from(atob(part), char => char.charCodeAt(0)), {stream:true})).join('') + decoder.decode();
+    {% render 'home-carnet-kraft-style' %}
     section.replaceChildren(frame);
   }).catch(error => console.warn('Le carnet UNAMÉ n’a pas pu être chargé.', error));
 })();

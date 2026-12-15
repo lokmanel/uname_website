@@ -1,0 +1,2 @@
+const kraftStyle = {{ 'uname-kraft.css' | asset_url | json }};
+frame.srcdoc = frame.srcdoc.replace('<main>', '<link rel="stylesheet" href="' + kraftStyle + '"><body class="uname-carnet-kraft"><main>');
