@@ -18,3 +18,20 @@ main>a{position:static;transform:none}
 @media(max-width:749px){.book{width:min(90vw,calc((100svh - 175px) * 1.777))}}
 @media(max-height:400px){main{gap:4px;padding:4px 0}main h1{font-size:26px}.book{width:min(70vw,calc((100svh - 126px) * 1.777))}main nav button,main>a{padding:4px 10px}}
 </style>
+<style>
+body.uname-carnet-kraft{
+  background-color:#dfcfb4;
+  background-image:var(--kraft-grain),radial-gradient(ellipse at 42% 34%,#f0e5cf 0%,#e6d6ba 54%,#c7ae88 100%);
+}
+body.uname-carnet-kraft::before{
+  content:"";position:fixed;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 8% 12%,#8d643126,transparent 37%),radial-gradient(ellipse at 92% 87%,#8d643129,transparent 42%),var(--kraft-grain);
+  mix-blend-mode:multiply;
+}
+main h1{font-size:clamp(34px,6.6svh,78px)}
+.uname-carnet-kraft .book{box-shadow:0 2px 0 #b8a484,0 5px 0 #e1d1b5,0 6px 0 #b8a484,0 22px 50px #39261345}
+.book .page.panorama{animation:carnet-editorial-drift 4.7s ease-out both}
+@keyframes carnet-editorial-drift{from{transform:scale(1)}to{transform:scale(1.026) translateY(-.15%)}}
+@media(max-height:400px){main h1{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.book .page.panorama{animation:none}}
+</style>
